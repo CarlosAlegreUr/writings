@@ -185,15 +185,15 @@ Estas reglas de financiación se aplican a todas las elecciones reguladas por es
 
 - Financiación pública:
 
-Si existe financiación pública para campañas electorales, su cuantía debe ser idéntica para todos los candidatos sin excepción. Toda financiación electoral pública debe ser transparente y registrarse en un sistema público auditable, y cualquier ciudadano tiene derecho a verificar el origen y el destino de esos fondos.
+Si existe financiación pública para campañas electorales, su cuantía deberá ser idéntica para todos los candidatos sin excepción. Toda financiación electoral pública deberá ser transparente y registrarse en un sistema público auditable, y cualquier ciudadano tiene derecho a verificar el origen y el destino de esos fondos.
 
 - Donaciones privadas:
 
-Solo los ciudadanos con derecho a voto pueden donar a un candidato; ninguna persona jurídica puede hacerlo. Cada ciudadano con derecho a voto solo puede realizar 1 donación en cada proceso electoral, es decir, 1 para cada elección presidencial y 1 para cada elección de su distrito, y su cuantía máxima es el 10% de la renta anual correspondiente al percentil 25 de renta de la nación. Cada donación cuenta para la siguiente elección de su tipo y puede realizarse en cualquier momento desde que termina la anterior; una vez realizada, no puede realizarse otra del mismo tipo hasta que termine la elección para la que cuenta. El origen, el destino y la cuantía de toda donación privada deben ser públicos y auditables.
+Solo los ciudadanos con derecho a voto podrán donar a un candidato; ninguna persona jurídica podrá hacerlo. Cada ciudadano con derecho a voto solo podrá realizar 1 donación en cada proceso electoral, es decir, 1 para cada elección presidencial y 1 para cada elección de su distrito, y su cuantía máxima es el 10% de la renta anual correspondiente al percentil 25 de renta de la nación. Cada donación podrá hacerse en cualquier momento desde que termina la elección anterior del mismo tipo hasta que termina la elección a la que se destina. El origen, el destino y la cuantía de toda donación privada deberán ser públicos y auditables.
 
 - Financiación ilegal:
 
-Toda donación que incumpla las reglas de donación de este artículo será expropiada. Quien haya financiado a un candidato incumpliendo esas reglas será condenado a 8 años de prisión. Esta pena solo puede imponerse por acción, nunca por omisión.
+Toda donación que incumpla las reglas de donación de este artículo será expropiada. Quien haya financiado a un candidato incumpliendo esas reglas será condenado a 8 años de prisión. Esta pena solo podrá imponerse por acción, nunca por omisión.
 
 - Protección de los donantes:
 
@@ -201,26 +201,25 @@ Quien amenace ó cause daño a una persona por motivo de sus donaciones electora
 
 - Configurabilidad:
 
-Los parámetros numéricos de este artículo pueden modificarse mediante consenso de Nivel N6, salvo las penas de prisión, que solo pueden modificarse mediante el procedimiento del artículo 86. Estos son: 10% de la renta del percentil 25 como donación máxima individual y 1 donación por ciudadano y proceso electoral.
+Los parámetros numéricos de este artículo podrán modificarse mediante consenso de Nivel N6, salvo las penas de prisión, que solo podrán modificarse mediante el procedimiento del artículo 86. Estos son: 10% de la renta del percentil 25 como donación máxima individual y 1 donación por ciudadano y proceso electoral.
 
 ---
 
 ### Artículo 11: Publicidad Electoral
-<!-- TODO (27/11/2026): artículo a medio revisar. Falta confirmar si son dos plazos de 3 días (uno para denunciar y otro para que el juez declare) ó uno solo para todo, y releer el artículo entero. -->
 
-Durante los 7 días previos a la primera vuelta de las elecciones generales y de la elección presidencial, y, en las demás elecciones de distrito, desde su convocatoria hasta la votación, queda prohibida toda forma de campaña electoral. Es campaña electoral publicar ó difundir al público cualquier mensaje sobre las opciones de la votación, sea a favor, en contra ó neutro, mediante cualquier tecnología que lo lleve más allá de la propia voz. La conversación en persona y la comunicación privada no lo son.
+Queda prohibida toda forma de campaña electoral durante el periodo de reflexión, que son los 7 días previos a cada votación. Es campaña electoral publicar ó difundir al público cualquier mensaje sobre las opciones de la votación, sea a favor, en contra ó neutro, mediante cualquier tecnología que lo lleve más allá de la propia voz. La conversación en persona y la comunicación privada no lo son.
 
-Durante este periodo, los candidatos solo pueden dirigirse al electorado mediante actos públicos en espacios previamente acordados, con la misma cantidad de tiempo y las mismas condiciones para cada candidato. Estos actos y su retransmisión íntegra y en directo son la única campaña electoral permitida.
+Durante el periodo de reflexión, los candidatos solo podrán dirigirse al electorado mediante actos públicos en espacios previamente acordados, con la misma cantidad de tiempo y las mismas condiciones para cada candidato. Estos actos y su retransmisión íntegra y en directo son la única campaña electoral permitida.
 
-Quien haga campaña electoral fuera de los límites de esta Constitución, ó cobre ó pague por ella, podrá y deberá ser condenado a 1 año de prisión como mínimo si alguien lo denuncia dentro de los 3 días siguientes. Pasado ese plazo sin denuncia, ya no puede ser perseguido por ello.
+Quien, durante el periodo de reflexión, haga campaña electoral fuera de los límites de esta Constitución, ó cobre ó pague por ella, podrá y deberá ser condenado a 1 año de prisión como mínimo si alguien lo denuncia dentro de los 3 días siguientes. Pasado ese plazo sin denuncia, ya no podrá ser perseguido por ello.
 
 El candidato que la haga él mismo pierde además su candidatura ó, si ya ha sido elegido, el cargo. Deberá declararlo un juez en el plazo máximo de 3 días desde la denuncia, y el motivo deberá constar en un registro público. Si pierde el cargo, la nueva elección queda convocada ese mismo día, en el plazo del artículo 33 si es la presidencial y en el del artículo 19 si es de distrito. Esta pérdida no conlleva la inhabilitación del artículo 8.
 
-La ley electoral debe establecer los detalles organizativos.
+La ley electoral deberá establecer los detalles organizativos.
 
 - Configurabilidad:
 
-La pena mínima de prisión de este artículo solo puede modificarse mediante el procedimiento del artículo 86. Los demás parámetros numéricos pueden modificarse mediante consenso de Nivel N6. Estos son: 7 días de periodo de reflexión previo a la primera vuelta de las elecciones generales y de la elección presidencial, 3 días para denunciar y 3 días máximo para declarar la pérdida de la candidatura ó del cargo.
+La pena mínima de prisión de este artículo solo podrá modificarse mediante el procedimiento del artículo 86. Los demás parámetros numéricos podrán modificarse mediante consenso de Nivel N6. Estos son: 7 días de periodo de reflexión previo a cada votación, 3 días para denunciar y 3 días máximo para declarar la pérdida de la candidatura ó del cargo.
 
 ---
 
@@ -346,7 +345,7 @@ Las elecciones de representantes de distrito del Poder Legislativo se rigen por 
 
 Las elecciones generales se celebran el mismo día en todos los distritos, 21 días después del fin del mandato del Poder Legislativo. Estos 21 días están compuestos por dos semanas de campaña electoral desde que concluye el mandato y una semana de reflexión conforme al artículo 11. Terminan cuando todos los distritos cuentan con representante, incluidas las elecciones resolutorias del artículo 21. Todo día en que se celebre una elección es festivo en los distritos que votan en ella, incluidas las elecciones resolutorias. En las elecciones generales se vota también el umbral de revocación del distrito conforme al artículo 23.
 
-Las elecciones de distrito convocadas tras una revocación, por vacante, por anulación ó como resolutorias del artículo 21 se celebran 7 días después de su convocatoria. En las elecciones generales, la inscripción de candidaturas está abierta desde que comienza la campaña hasta que comienza el periodo de reflexión del artículo 11; en las demás elecciones, desde su convocatoria hasta 2 días antes de la votación.
+Fuera de las elecciones generales, las elecciones de distrito se celebran 14 días después de su convocatoria. Estos 14 días están compuestos por una semana de campaña electoral y una semana de reflexión conforme al artículo 11. Como excepción, las elecciones resolutorias del artículo 21 se celebran 7 días después de su convocatoria. La inscripción de candidaturas está abierta desde que comienza la campaña hasta que comienza el periodo de reflexión del artículo 11; en las resolutorias, desde su convocatoria hasta 2 días antes de la votación.
 
 Un mínimo de participación del 51% del censo del distrito es necesario para que la votación sea válida. Si no se alcanza, la votación se repite una sola vez, dentro de 7 días. Si tampoco se alcanza entonces, el cargo queda vacante.
 
@@ -356,7 +355,7 @@ Si al cierre de la inscripción no hay ningún candidato, no se celebra la votac
 
 Un cargo vacante se cubre mediante el procedimiento de revocación del artículo 23, aplicado a la vacante. Un escaño de representante vacante computa conforme al artículo 30.
 
-Los parámetros numéricos de este artículo pueden modificarse mediante consenso de nivel N6. Estos son: 51% de participación mínima del censo del distrito, 1 repetición y 7 días máximo para repetirla si no se alcanza la participación mínima, 2 semanas de plazo para nuevas candidaturas, 21 días desde el fin del mandato hasta las elecciones generales, 2 semanas de campaña electoral, 7 días entre la convocatoria y la votación en las elecciones no generales y 2 días de cierre de la inscripción de candidaturas antes de la votación.
+Los parámetros numéricos de este artículo pueden modificarse mediante consenso de nivel N6. Estos son: 51% de participación mínima del censo del distrito, 1 repetición y 7 días máximo para repetirla si no se alcanza la participación mínima, 2 semanas de plazo para nuevas candidaturas, 21 días desde el fin del mandato hasta las elecciones generales, 2 semanas de campaña electoral, 14 días entre la convocatoria y la votación en las elecciones no generales, con 1 semana de campaña electoral, 7 días en las resolutorias y 2 días de cierre de la inscripción de candidaturas antes de la votación en las resolutorias.
 
 ---
 
