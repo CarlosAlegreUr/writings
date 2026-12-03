@@ -183,25 +183,29 @@ La designación de una lengua oficial no prohíbe el uso de otras lenguas en el 
 
 Estas reglas de financiación se aplican a todas las elecciones reguladas por esta Constitución.
 
+La ley podrá regular la financiación electoral para limitar la influencia desigual del capital y de los recursos entre los candidatos, pero ninguna ley podrá eliminar ni rebajar las reglas de este artículo. Toda ley de este tipo deberá aprobarse, reformarse ó derogarse mediante consenso de Nivel N4.
+
 - Financiación pública:
 
 Si existe financiación pública para campañas electorales, su cuantía deberá ser idéntica para todos los candidatos sin excepción. Toda financiación electoral pública deberá ser transparente y registrarse en un sistema público auditable, y cualquier ciudadano tiene derecho a verificar el origen y el destino de esos fondos.
 
-- Donaciones privadas:
+El Estado no podrá financiar ni subvencionar a los partidos políticos, ni a ninguna otra organización que aspire a ocupar cargos del Estado ó que tenga entre sus fines movilizar a la población para exigirle algo al Estado.
 
-Solo los ciudadanos con derecho a voto podrán donar a un candidato; ninguna persona jurídica podrá hacerlo. Cada ciudadano con derecho a voto solo podrá realizar 1 donación en cada proceso electoral, es decir, 1 para cada elección presidencial y 1 para cada elección de su distrito, y su cuantía máxima es el 10% de la renta anual correspondiente al percentil 25 de renta de la nación. Cada donación podrá hacerse en cualquier momento desde que termina la elección anterior del mismo tipo hasta que termina la elección a la que se destina. El origen, el destino y la cuantía de toda donación privada deberán ser públicos y auditables.
+Quien, desde un cargo público, ordene ó apruebe una financiación que incumpla estas reglas será condenado a 10 años de prisión y quedará inhabilitado permanentemente para ejercer cualquier cargo público.
 
-- Financiación ilegal:
+- Financiación privada:
 
-Toda donación que incumpla las reglas de donación de este artículo será expropiada. Quien haya financiado a un candidato incumpliendo esas reglas será condenado a 8 años de prisión. Esta pena solo podrá imponerse por acción, nunca por omisión.
+Solo los ciudadanos con derecho a voto podrán aportar dinero, bienes ó servicios a un candidato. Ninguna persona jurídica podrá hacerlo, y nadie podrá aportar en nombre de otro ni a través de intermediarios que oculten quién paga.
 
-- Protección de los donantes:
+Toda aportación deberá ser pública. Quien la realice deberá presentarla ante un juez, con su cuantía, su destino y su propio nombre, en un plazo máximo de 2 semanas y siempre antes de la votación a la que se presente el candidato. Quien no la presente en ese plazo será condenado a 1 año de prisión. El juez deberá registrarla en un sistema público auditable en un plazo máximo de 1 semana y siempre antes de esa votación. El juez que no la registre en ese plazo será condenado a 1 año de prisión.
 
-Quien amenace ó cause daño a una persona por motivo de sus donaciones electorales será condenado a 4 años de prisión.
+Toda aportación que incumpla estas reglas será expropiada. Quien realice una aportación en nombre de otro ú oculte quién la paga será condenado a 8 años de prisión. Esta pena solo podrá imponerse por acción, nunca por omisión.
+
+Quien amenace ó cause daño físico a una persona por motivo de sus aportaciones será condenado a 4 años de prisión.
 
 - Configurabilidad:
 
-Los parámetros numéricos de este artículo podrán modificarse mediante consenso de Nivel N6, salvo las penas de prisión, que solo podrán modificarse mediante el procedimiento del artículo 86. Estos son: 10% de la renta del percentil 25 como donación máxima individual y 1 donación por ciudadano y proceso electoral.
+Los parámetros numéricos de este artículo podrán modificarse mediante consenso de Nivel N6, salvo las penas de prisión, que solo podrán modificarse mediante el procedimiento del artículo 86. Estos son: 2 semanas para presentar una aportación ante un juez y 1 semana para que el juez la registre.
 
 ---
 
