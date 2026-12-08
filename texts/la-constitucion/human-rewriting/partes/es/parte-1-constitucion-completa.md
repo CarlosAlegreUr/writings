@@ -183,7 +183,7 @@ La designación de una lengua oficial no prohíbe el uso de otras lenguas en el 
 
 Estas reglas de financiación se aplican a todas las elecciones reguladas por esta Constitución.
 
-La ley podrá regular la financiación electoral para limitar la influencia desigual del capital y de los recursos entre los candidatos, pero ninguna ley podrá eliminar ni rebajar las reglas de este artículo. Toda ley de este tipo deberá aprobarse, reformarse ó derogarse mediante consenso de Nivel N4.
+La ley podrá regular la financiación electoral para limitar la influencia desigual del capital y de los recursos entre los candidatos, pero ninguna ley podrá eliminar ni rebajar las reglas de este artículo. Toda ley que regule cualquier aspecto de la financiación electoral, incluidos los que este artículo encarga a la ley, deberá aprobarse, reformarse ó derogarse mediante consenso de Nivel N4. Las leyes que este artículo encarga deberán aprobarse durante el Proceso de Arranque, mediante consenso de Nivel N3.
 
 - Financiación pública:
 
@@ -197,7 +197,12 @@ Quien, desde un cargo público, ordene ó apruebe una financiación que incumpla
 
 Solo los ciudadanos con derecho a voto podrán aportar dinero, bienes ó servicios a un candidato. Ninguna persona jurídica podrá hacerlo, y nadie podrá aportar en nombre de otro ni a través de intermediarios que oculten quién paga.
 
-Toda aportación deberá ser pública. Quien la realice deberá presentarla ante un juez, con su cuantía, su destino y su propio nombre, en un plazo máximo de 2 semanas y siempre antes de la votación a la que se presente el candidato. Quien no la presente en ese plazo será condenado a 1 año de prisión. El juez deberá registrarla en un sistema público auditable en un plazo máximo de 1 semana y siempre antes de esa votación. El juez que no la registre en ese plazo será condenado a 1 año de prisión.
+Toda aportación deberá ser pública. Quien la realice deberá presentarla ante un juez, con su cuantía, su destino, bajo su propio nombre y con una prueba de que la aportación es real y conforme a la cuantía declarada, en un plazo máximo de 2 semanas desde el momento de la aportación y siempre al menos 14 días antes de la votación a la que se presente el candidato. La ley deberá fijar qué pruebas son válidas. Quien no la presente en ese plazo será condenado a 1 año de prisión.
+
+La aportación deberá presentarse en el lugar de trabajo del juez y dentro de su horario de atención, que durante el plazo de inscripción de candidaturas no podrá ser inferior a 4 horas cada día laborable ni a 2 horas cada día no laborable. El juez solo podrá rechazarla por dos motivos: que le falte alguno de esos datos ó que la prueba no sea válida. Si la rechaza, el motivo del rechazo deberá constar en un registro público, y la aportación podrá volver a presentarse ante el mismo ó ante cualquier otro juez. Si no se da ninguno de esos motivos, el juez deberá registrarla en un sistema público auditable en un plazo máximo de 3 días. El juez que no la registre en ese plazo será condenado a 1 año de prisión.
+
+El Estado deberá publicar, en un plazo máximo de 1 semana desde la inscripción de cada candidato, el dinero, los bienes y los servicios que ese candidato haya recibido durante el año anterior a su inscripción, y el origen de cada uno. El candidato deberá entregar, en ese mismo plazo, los datos de los que el Estado no tenga la información completa, y el Estado deberá publicarlos en un plazo máximo de 1 semana desde que los reciba. La ley deberá designar al responsable estatal de esta publicación y fijar las penas para ese responsable y para el candidato que incumplan esta obligación ó den información falsa. Esas penas deberán incluir tiempo de prisión.
+<!-- TODO: limitar cuándo puede inscribirse un candidato (arts. 19 y 24), por transparencia de la financiación electoral. Hoy quien se inscribe el último día puede ver publicados sus datos después de la votación. Decidido el 8/12/2026; falta fijar el límite. -->
 
 Toda aportación que incumpla estas reglas será expropiada. Quien realice una aportación en nombre de otro ú oculte quién la paga será condenado a 8 años de prisión. Esta pena solo podrá imponerse por acción, nunca por omisión.
 
@@ -205,7 +210,7 @@ Quien amenace ó cause daño físico a una persona por motivo de sus aportacione
 
 - Configurabilidad:
 
-Los parámetros numéricos de este artículo podrán modificarse mediante consenso de Nivel N6, salvo las penas de prisión, que solo podrán modificarse mediante el procedimiento del artículo 86. Estos son: 2 semanas para presentar una aportación ante un juez y 1 semana para que el juez la registre.
+Los siguientes parámetros numéricos podrán modificarse mediante consenso de Nivel N6: 2 semanas para presentar una aportación ante un juez, 14 días de antelación mínima a la votación, 4 horas de atención del juez cada día laborable y 2 cada día no laborable, 3 días para que el juez la registre, 1 año de datos de cada candidato, 1 semana para que el Estado los publique, 1 semana para que el candidato entregue los que falten y 1 semana para que el Estado publique estos últimos. Las penas de prisión de este artículo solo podrán modificarse mediante el procedimiento del artículo 86.
 
 ---
 
@@ -349,7 +354,7 @@ Las elecciones de representantes de distrito del Poder Legislativo se rigen por 
 
 Las elecciones generales se celebran el mismo día en todos los distritos, 21 días después del fin del mandato del Poder Legislativo. Estos 21 días están compuestos por dos semanas de campaña electoral desde que concluye el mandato y una semana de reflexión conforme al artículo 11. Terminan cuando todos los distritos cuentan con representante, incluidas las elecciones resolutorias del artículo 21. Todo día en que se celebre una elección es festivo en los distritos que votan en ella, incluidas las elecciones resolutorias. En las elecciones generales se vota también el umbral de revocación del distrito conforme al artículo 23.
 
-Fuera de las elecciones generales, las elecciones de distrito se celebran 14 días después de su convocatoria. Estos 14 días están compuestos por una semana de campaña electoral y una semana de reflexión conforme al artículo 11. Como excepción, las elecciones resolutorias del artículo 21 se celebran 7 días después de su convocatoria. La inscripción de candidaturas está abierta desde que comienza la campaña hasta que comienza el periodo de reflexión del artículo 11; en las resolutorias, desde su convocatoria hasta 2 días antes de la votación.
+Fuera de las elecciones generales, las elecciones de distrito se celebran 21 días después de su convocatoria. Estos 21 días están compuestos por dos semanas de campaña electoral y una semana de reflexión conforme al artículo 11. Como excepción, las elecciones resolutorias del artículo 21 se celebran 7 días después de su convocatoria. La inscripción de candidaturas está abierta desde que comienza la campaña hasta que comienza el periodo de reflexión del artículo 11; en las resolutorias, desde su convocatoria hasta 2 días antes de la votación.
 
 Un mínimo de participación del 51% del censo del distrito es necesario para que la votación sea válida. Si no se alcanza, la votación se repite una sola vez, dentro de 7 días. Si tampoco se alcanza entonces, el cargo queda vacante.
 
@@ -359,7 +364,7 @@ Si al cierre de la inscripción no hay ningún candidato, no se celebra la votac
 
 Un cargo vacante se cubre mediante el procedimiento de revocación del artículo 23, aplicado a la vacante. Un escaño de representante vacante computa conforme al artículo 30.
 
-Los parámetros numéricos de este artículo pueden modificarse mediante consenso de nivel N6. Estos son: 51% de participación mínima del censo del distrito, 1 repetición y 7 días máximo para repetirla si no se alcanza la participación mínima, 2 semanas de plazo para nuevas candidaturas, 21 días desde el fin del mandato hasta las elecciones generales, 2 semanas de campaña electoral, 14 días entre la convocatoria y la votación en las elecciones no generales, con 1 semana de campaña electoral, 7 días en las resolutorias y 2 días de cierre de la inscripción de candidaturas antes de la votación en las resolutorias.
+Los parámetros numéricos de este artículo pueden modificarse mediante consenso de nivel N6. Estos son: 51% de participación mínima del censo del distrito, 1 repetición y 7 días máximo para repetirla si no se alcanza la participación mínima, 2 semanas de plazo para nuevas candidaturas, 21 días desde el fin del mandato hasta las elecciones generales, 2 semanas de campaña electoral, 21 días entre la convocatoria y la votación en las elecciones no generales, con 2 semanas de campaña electoral, 7 días en las resolutorias y 2 días de cierre de la inscripción de candidaturas antes de la votación en las resolutorias.
 
 ---
 
