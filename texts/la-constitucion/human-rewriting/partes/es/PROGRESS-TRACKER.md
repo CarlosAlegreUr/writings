@@ -4,7 +4,7 @@
 
 Revisión manual del autor del texto de cada artículo en la parte 1. Se marca [x] cuando el artículo está revisado.
 
-**Completado: 8/93 (8.6%)** · actualizado 22/11/2026
+**Completado: 8/94 (8.5%)** · actualizado 24/12/2026
 
 - [ ] art1
 - [x] art2
@@ -14,12 +14,12 @@ Revisión manual del autor del texto de cada artículo en la parte 1. Se marca [
 - [x] art6
 - [ ] art7
 - [x] art8
-- [x] art9
+- [ ] art9
 - [x] art10
 - [x] art11
-- [ ] art12
-- [x] art13
-- [ ] art14
+- [x] art12
+- [ ] art13
+- [x] art14
 - [ ] art15
 - [ ] art16
 - [ ] art17
@@ -27,8 +27,8 @@ Revisión manual del autor del texto de cada artículo en la parte 1. Se marca [
 - [ ] art19
 - [ ] art20
 - [ ] art21
-- [x] art22
-- [ ] art23
+- [ ] art22
+- [x] art23
 - [ ] art24
 - [ ] art25
 - [ ] art26
@@ -99,12 +99,13 @@ Revisión manual del autor del texto de cada artículo en la parte 1. Se marca [
 - [ ] art91
 - [ ] art92
 - [ ] art93
+- [ ] art94
 
 ## Parte 2: argumentación
 
 Revisión manual del autor de cada sección de la parte 2-2. Se marca [x] cuando la sección está revisada.
 
-**Completado: 0/46 (0.0%)** · actualizado 22/11/2026
+**Completado: 0/47 (0.0%)** · actualizado 24/12/2026
 
 - [ ] Artículo 1: Soberanía Popular y Jerarquía de Legitimidad
 - [ ] Artículo 2: Niveles de Consenso
@@ -114,23 +115,24 @@ Revisión manual del autor de cada sección de la parte 2-2. Se marca [x] cuando
 - [ ] Artículo 6: Propiedades Obligatorias del Voto
 - [ ] Artículo 7: Derecho a la Autodeterminación Territorial
 - [ ] Artículo 8: Igualdad ante la Ley y Responsabilidad Pública
-- [ ] Artículo 9: Lengua Oficial
-- [ ] Artículos 10 y 11: Financiación y Publicidad Electoral
-- [ ] Artículos 12, 13 y 19 a 23: Representación, Elección y Revocación de Representantes Distritales
-- [ ] Artículos 14 a 18: Tamaño, Delimitación y Actualización de los Distritos
-- [ ] Artículos 24 a 26: Elección del Presidente
-- [ ] Artículo 27: Separación de Poderes
-- [ ] Artículos 28-30: Poder Legislativo
-- [ ] Artículos 31-32: Poder Ejecutivo
-- [ ] Artículo 33: Sucesión Presidencial
-- [ ] Artículos 35-38: Ministerios y Presupuesto
-- [ ] Artículos 39-45: Poder Judicial
-- [ ] Artículos 46-47: Autodestrucción Mutua
+- [ ] Artículo 9: Límites de las Penas Constitucionales
+- [ ] Artículo 10: Lengua Oficial
+- [ ] Artículos 11 y 12: Financiación y Publicidad Electoral
+- [ ] Artículos 13, 14 y 20 a 24: Representación, Elección y Revocación de Representantes Distritales
+- [ ] Artículos 15 a 19: Tamaño, Delimitación y Actualización de los Distritos
+- [ ] Artículos 25 a 27: Elección del Presidente
+- [ ] Artículo 28: Separación de Poderes
+- [ ] Artículos 29-31: Poder Legislativo
+- [ ] Artículos 32-33: Poder Ejecutivo
+- [ ] Artículo 34: Sucesión Presidencial
+- [ ] Artículos 36-39: Ministerios y Presupuesto
+- [ ] Artículos 40-46: Poder Judicial
+- [ ] Artículos 47-48: Autodestrucción Mutua
 - [ ] Incumplimiento Grave del Presidente
 - [ ] ¿Por qué control difuso y no un Tribunal Constitucional centralizado?
 - [ ] Responsabilidad penal bidireccional
-- [ ] Anulación Popular de decisiones judiciales (artículo 53)
-- [ ] Artículo 54: Anulación Popular de Decisiones Legislativas
+- [ ] Anulación Popular de decisiones judiciales (artículo 54)
+- [ ] Artículo 55: Anulación Popular de Decisiones Legislativas
 - [ ] ¿Por qué la transparencia presupuestaria es constitucional?
 - [ ] Derecho de auditoría ciudadana
 - [ ] Control civil del ejército
@@ -148,7 +150,7 @@ Revisión manual del autor de cada sección de la parte 2-2. Se marca [x] cuando
 - [ ] Prohibición de decretos fuera de estados de excepción
 - [ ] ¿Por qué estas doce cláusulas pétreas específicas?
 - [ ] Asimetría temporal
-- [ ] Artículo 89: Los mecanismos prevalecen sobre los derechos
-- [ ] Artículo 87: Reforma ordinaria y protección contra bypass
-- [ ] Artículo 92: Transición Institucional
-- [ ] Artículo 93: Proceso de Arranque
+- [ ] Artículo 90: Los mecanismos prevalecen sobre los derechos
+- [ ] Artículo 88: Reforma ordinaria y protección contra bypass
+- [ ] Artículo 93: Transición Institucional
+- [ ] Artículo 94: Proceso de Arranque
