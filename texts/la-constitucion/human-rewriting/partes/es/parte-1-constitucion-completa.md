@@ -1181,7 +1181,7 @@ La finalización no requiere acto positivo adicional: opera automáticamente. Tr
 
 ## SUBTÍTULO 1: SECESIÓN
 
-### Artículo 75: Límites del Procedimiento de Secesión [AI GENERATED, REVISAR]
+### Artículo 75: Límites del Procedimiento de Secesión
 
 Un procedimiento de secesión comienza con su declaración formal conforme al artículo 76. Su duración mínima, desde la declaración formal hasta la primera vuelta de la votación del artículo 77, es de 84 años, cuatro generaciones de 21 años. Alcanzada la duración mínima, el territorio a independizarse dispone de 21 años para celebrar la votación y cumplir las condiciones establecidas por la ley.
 
@@ -1192,7 +1192,7 @@ La ley podrá establecer requisitos y condiciones para el procedimiento de seces
 
 ---
 
-### Artículo 76: Iniciativa y Declaración Formal de Secesión [AI GENERATED, REVISAR]
+### Artículo 76: Iniciativa y Declaración Formal de Secesión
 
 Cualquier ciudadano con derecho a voto que resida en el territorio a independizarse y no esté inhabilitado conforme al artículo 8 puede iniciar un procedimiento de secesión. La declaración formal debe fijar la delimitación geográfica del territorio a independizarse, que no puede modificarse durante el procedimiento. El censo del territorio a independizarse lo forman, en cada votación, los ciudadanos con derecho a voto que residan en él conforme al criterio de residencia del artículo 19.
 
@@ -1211,19 +1211,19 @@ Mientras un procedimiento de secesión esté en curso, no puede iniciarse otro s
 
 ---
 
-### Artículo 77: Votación de Secesión [AI GENERATED, REVISAR]
+### Artículo 77: Votación de Secesión
 
 La secesión debe aprobarse mediante una votación a doble vuelta en la que solo participan los ciudadanos del censo del territorio a independizarse. La primera vuelta no tiene umbral y su resultado debe hacerse público. Entre la primera vuelta y la segunda debe transcurrir un periodo de reflexión de 1 año. La secesión queda aprobada en la segunda vuelta si los votos a favor alcanzan el 75% del censo del territorio a independizarse, con independencia del resultado de la primera. Ambas vueltas deben cumplir las propiedades del artículo 6.
 
 ---
 
-### Artículo 78: Resolución del Procedimiento de Secesión [AI GENERATED, REVISAR]
+### Artículo 78: Resolución del Procedimiento de Secesión
 
 Un procedimiento de secesión queda resuelto como aprobado cuando la segunda vuelta alcanza el 75% y el territorio a independizarse cumple las condiciones establecidas por la ley. Queda resuelto como fallido cuando la segunda vuelta no alcanza el 75%, ó cuando transcurren los 21 años posteriores a la duración mínima sin haber sido aprobado. Un procedimiento fallido no impide iniciar uno nuevo al día siguiente, pero la duración mínima del nuevo procedimiento es el producto de 84 años por la fracción del censo del territorio a independizarse que no votó a favor en la última vuelta celebrada del procedimiento anterior; si no se celebró ninguna, es de 84 años.
 
 ---
 
-### Artículo 79: Libertad Política Colectiva [AI GENERATED, REVISAR]
+### Artículo 79: Libertad Política Colectiva
 
 Aprobada la secesión, se abre en el territorio a independizarse un proceso de libertad política colectiva, durante el cual un gobierno provisional debe garantizar el orden y la paz mientras sus ciudadanos se organizan libre y pacíficamente para definir las instituciones de su nuevo Estado. El gobierno provisional lo forman los representantes de los distritos del territorio a independizarse, que siguen sujetos a la revocabilidad del artículo 23, y cesa cuando toman posesión las instituciones del nuevo Estado. La ley debe regular el resto de este proceso, incluida su duración máxima.
 

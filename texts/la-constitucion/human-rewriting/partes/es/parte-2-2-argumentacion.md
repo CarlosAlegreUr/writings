@@ -198,7 +198,7 @@ Cualquier ciudadano con derecho a voto puede instar el procedimiento ante el Pod
 ## Artículo 7: Derecho a la Autodeterminación Territorial
 
 <!-- ANOTACIONES DE REDACCIÓN:
-- Esta sección explicará juntos el artículo 7 y los del 75 al 85. Siguen marcados como AI GENERATED los de la secesión (75 a 79) y los de la unión desintegrante (83 a 85); los de la unión integrante (80 a 82) ya no, desde el 26/12/2026.
+- Esta sección explicará juntos el artículo 7 y los del 75 al 85. Solo siguen marcados como AI GENERATED los de la unión desintegrante (83 a 85); los de la secesión (75 a 79) y los de la unión integrante (80 a 82) ya no, desde el 26/12/2026.
 - Qué entiendo por pueblo, Estado y nación, y por qué secesión y no "derecho de autodeterminación".
 - Por qué el soberano puede regular cómo amputarse una parte de sí mismo.
 - Por qué garantizar el camino legal: el riesgo terrorista y la válvula de escape, incluso ante movimientos manipulados desde fuera.
