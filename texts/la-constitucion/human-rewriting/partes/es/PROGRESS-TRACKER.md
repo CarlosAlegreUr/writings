@@ -10,28 +10,28 @@ Revisión manual del autor del texto de cada artículo en la parte 1. Se marca [
 - [x] art2
 - [ ] art3
 - [ ] art4
-- [ ] art5
-- [x] art6
+- [x] art5
+- [ ] art6
 - [ ] art7
-- [x] art8
+- [ ] art8
 - [ ] art9
 - [x] art10
-- [ ] art11
+- [x] art11
 - [ ] art12
 - [ ] art13
-- [x] art14
+- [ ] art14
 - [ ] art15
 - [ ] art16
-- [ ] art17
+- [x] art17
 - [ ] art18
 - [ ] art19
 - [ ] art20
 - [ ] art21
 - [ ] art22
-- [x] art23
+- [ ] art23
 - [ ] art24
 - [ ] art25
-- [ ] art26
+- [x] art26
 - [ ] art27
 - [ ] art28
 - [ ] art29
@@ -105,34 +105,35 @@ Revisión manual del autor del texto de cada artículo en la parte 1. Se marca [
 
 Revisión manual del autor de cada sección de la parte 2-2. Se marca [x] cuando la sección está revisada.
 
-**Completado: 0/47 (0.0%)** · actualizado 24/12/2026
+**Completado: 0/47 (0.0%)** · actualizado 26/12/2026
 
 - [ ] Artículo 1: Soberanía Popular y Jerarquía de Legitimidad
 - [ ] Artículo 2: Niveles de Consenso
 - [ ] Artículo 3: Sujetos Constitucionales
 - [ ] Artículo 4: Nacionalidad
-- [ ] Artículo 5: Derecho al Sufragio
-- [ ] Artículo 6: Propiedades Obligatorias del Voto
-- [ ] Artículo 7: Derecho a la Autodeterminación Territorial
-- [ ] Artículo 8: Igualdad ante la Ley y Responsabilidad Pública
-- [ ] Artículo 9: Límites de las Penas Constitucionales
-- [ ] Artículo 10: Lengua Oficial
-- [ ] Artículos 11 y 12: Financiación y Publicidad Electoral
-- [ ] Artículos 13, 14 y 20 a 24: Representación, Elección y Revocación de Representantes Distritales
-- [ ] Artículos 15 a 19: Tamaño, Delimitación y Actualización de los Distritos
-- [ ] Artículos 25 a 27: Elección del Presidente
-- [ ] Artículo 28: Separación de Poderes
-- [ ] Artículos 29-31: Poder Legislativo
-- [ ] Artículos 32-33: Poder Ejecutivo
-- [ ] Artículo 34: Sucesión Presidencial
-- [ ] Artículos 36-39: Ministerios y Presupuesto
-- [ ] Artículos 40-46: Poder Judicial
-- [ ] Artículos 47-48: Autodestrucción Mutua
+- [ ] Artículo 5: Lengua Oficial
+- [ ] Artículo 6: Los mecanismos prevalecen sobre los derechos
+- [ ] Artículo 9: Derecho al Sufragio
+- [ ] Artículo 10: Propiedades Obligatorias del Voto
+- [ ] Artículo 11: Igualdad ante la Ley y Responsabilidad Pública
+- [ ] Artículo 12: Límites de las Penas Constitucionales
+- [ ] Artículo 13: Derecho a la Autodeterminación Territorial
+- [ ] Artículos 14 y 15: Financiación y Publicidad Electoral
+- [ ] Artículos 16, 17 y 23 a 27: Representación, Elección y Revocación de Representantes Distritales
+- [ ] Artículos 18 a 22: Tamaño, Delimitación y Actualización de los Distritos
+- [ ] Artículos 28 a 30: Elección del Presidente
+- [ ] Artículo 31: Separación de Poderes
+- [ ] Artículos 32-34: Poder Legislativo
+- [ ] Artículos 35-36: Poder Ejecutivo
+- [ ] Artículo 37: Sucesión Presidencial
+- [ ] Artículos 39-42: Ministerios y Presupuesto
+- [ ] Artículos 43-49: Poder Judicial
+- [ ] Artículos 50-51: Autodestrucción Mutua
 - [ ] Incumplimiento Grave del Presidente
 - [ ] ¿Por qué control difuso y no un Tribunal Constitucional centralizado?
 - [ ] Responsabilidad penal bidireccional
-- [ ] Anulación Popular de decisiones judiciales (artículo 54)
-- [ ] Artículo 55: Anulación Popular de Decisiones Legislativas
+- [ ] Anulación Popular de decisiones judiciales (artículo 57)
+- [ ] Artículo 58: Anulación Popular de Decisiones Legislativas
 - [ ] ¿Por qué la transparencia presupuestaria es constitucional?
 - [ ] Derecho de auditoría ciudadana
 - [ ] Control civil del ejército
@@ -150,7 +151,6 @@ Revisión manual del autor de cada sección de la parte 2-2. Se marca [x] cuando
 - [ ] Prohibición de decretos fuera de estados de excepción
 - [ ] ¿Por qué estas doce cláusulas pétreas específicas?
 - [ ] Asimetría temporal
-- [ ] Artículo 90: Los mecanismos prevalecen sobre los derechos
-- [ ] Artículo 88: Reforma ordinaria y protección contra bypass
+- [ ] Artículo 80: Reforma ordinaria y protección contra bypass
 - [ ] Artículo 93: Transición Institucional
 - [ ] Artículo 94: Proceso de Arranque
