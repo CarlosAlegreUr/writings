@@ -303,7 +303,7 @@ Un jurista puro puede objetar que una Constitución no debe dictar penas, que es
 - Debilidad conocida: si el Arranque acaba sin fijar una pena, ese delito queda sin ella; y las primeras elecciones se celebran en la Transición, antes del Arranque.
 - Por qué este artículo es pétreo.
 - Ojo: la sección del artículo 8 todavía defiende que la Constitución fije ella misma el mínimo de cada pena (párrafo que empieza "Un jurista puro puede objetar"); hay que cuadrarla con este artículo.
-- Ojo: las penas de los demás artículos aún tienen sus números escritos; falta adaptarlos a este artículo.
+- Adaptadas el 26/12/2026 las penas de los artículos 11, 12, 17, 18, 22, 24, 25, 27, 29, 52, 53, 55, 64 y 76: sus números se han quedado como el mínimo que no se puede rebajar, y como máximo donde lo había. El único número que ha salido del texto es el del artículo 64: 10 años de prisión por defecto por declarar un estado de excepción sin crisis real.
 -->
 
 ## Artículo 10: Lengua Oficial
@@ -348,7 +348,7 @@ La cooficialidad por legislación ordinaria permite adaptar el sistema a realida
 - Por qué hay que presentarla al menos 14 días antes de la votación y el juez la registra en 3 días: que queden días libres de prensa antes de la reflexión; 1 año de prisión para cada uno si no cumple.
 - Por qué el juez tiene lugar y horario de atención, 4 horas los días laborables y 2 los no laborables, por qué no puede registrar lo suyo, y sus tres motivos de rechazo.
 - Por qué un mínimo por aportación (1% del salario mínimo mensual) y un máximo de 10 al día por juez: solo hacen falta donde la tecnología no lo automatiza; por qué se ajustan con N1 y sus límites con N4.
-- Por qué aportar por debajo del mínimo y dar un dato falso son delito con la pena fijada por la ley. Ojo: todas las penas de esta sección se van a rehacer con el principio general de penas (un mínimo y un máximo entre los que elige el juez, sin números de años en la Constitución).
+- Por qué aportar por debajo del mínimo y dar un dato falso son delito con la pena fijada por la ley.
 - Por qué en los 14 días previos a la votación nadie puede aportar nada, tampoco trabajo voluntario: debilidad reconocida, consecuencia lógica de los plazos.
 - Por qué el Estado publica lo que cada candidato recibió el año anterior a inscribirse y su origen, por qué un año, y por qué sus penas las fija la ley pero deben incluir prisión.
 - Por qué un candidato no puede impedir una aportación hecha para perjudicarle, y qué debe hacer: rechazarla públicamente.
@@ -371,6 +371,7 @@ La cooficialidad por legislación ordinaria permite adaptar el sistema a realida
 - Por qué los actos iguales y su retransmisión íntegra y en directo son la única campaña permitida.
 - Por qué la pena es 1 año de prisión como mínimo para todos, sin multas, y por qué solo si alguien denuncia en 3 días.
 - Por qué el candidato que la hace pierde la candidatura ó el cargo, y por qué lo declara un juez en 3 días.
+- Ojo: desde el 26/12/2026 las cifras de las penas de estos artículos ya no son penas fijas: son el mínimo que no se puede rebajar, y el juez impone la pena por encima de él (artículo 9). La prosa de esta sección todavía las da como fijas.
 -->
 
 Estos dos artículos existen para evitar que la democracia degenere en plutocracia, que es el dominio del poder en base a la riqueza. Pues si se permiten medios ilimitados, los más ricos se anuncian y se escuchan más, opacando a cualquier oposición.
@@ -451,6 +452,7 @@ La naturaleza de este periodo es para que, por lo menos, si la influencia del ca
 - Por qué la inscripción solo puede rechazarse por los motivos escritos, y por qué el rechazo consta en un registro público.
 - Por qué se presenta en el lugar de trabajo y en horario de atención, con 4 horas mínimas, y todos los días del plazo en las candidaturas.
 - Por qué las candidaturas del 22 son pétreas.
+- Ojo: desde el 26/12/2026 las cifras de las penas de estos artículos ya no son penas fijas: son el mínimo que no se puede rebajar y, en los artículos 22 y 24, también el máximo que no se puede superar, y el juez impone la pena entre ellos (artículo 9). La prosa de esta sección todavía las da como fijas.
 -->
 
 La representación uninominal (un distrito, un representante) proviene del modelo de Trevijano. ¿Por qué no listas de partido? Porque las listas convierten al representante en servidor del partido y de la burocracia que ahí le hizo llegar, no del electorado. En un sistema de listas, el votante elige un partido; en un sistema uninominal, elige a una persona concreta a la que le puede exigir cuentas de forma mucho más directa y fácil.
@@ -553,6 +555,7 @@ Dos cosas más para cerrar la revocación. La primera ya está en el artículo 2
 - Por qué una revocación tras una actualización revisa los votos con todos en contra.
 - El ejemplo del algoritmo aplicado a España y sus limitaciones.
 - Cómo adaptar las subdivisiones territoriales a otros países.
+- Ojo: desde el 26/12/2026 las cifras de las penas de estos artículos ya no son penas fijas: son el mínimo que no se puede rebajar, y el juez impone la pena por encima de él (artículo 9). La prosa de esta sección todavía las da como fijas.
 -->
 
 El mínimo del rango viene de Trevijano. En su libro Teoría pura de la república solo da el argumento lingüístico, pero en una entrevista contó de dónde salía la cifra, pues le influyó la Atenas clásica, donde situaba una población de 100.000 personas, y sus estudios de lingüística la corroboraron después, ya que "la conclusión de los lingüistas era que cuando se baja de los 100.000 desaparece el idioma". Una comunidad que no llega a ese tamaño no se sostiene como comunidad política. Pero el argumento más fuerte es otro. Entre 95.000 y 120.000 habitantes es un número lo suficientemente grande como para que un país grande como España tenga un congreso no muy grande, unos 450 representantes, y lo suficientemente pequeño como para que el representante esté físicamente cerca de los representados, es decir, vive en el distrito, la gente lo conoce ó por lo menos se lo encuentra por la calle. Ese roce es un factor fundamental contra la corrupción descarada, por miedo a las represalias sociales. La excepción por imposibilidad geográfica permite que distritos aislados, islas pequeñas ó zonas montañosas, se desvíen del rango cuando la contigüidad y la coherencia lo impidan, siempre con la desviación mínima necesaria para no percer la cercanía que debilita la corrupción.
@@ -602,6 +605,7 @@ Este artículo está escrito pensando en las divisiones territoriales actuales d
 - Problema abierto: qué pasa si un candidato muere ó se retira durante la elección, y por qué no se repite, no hay sustituto de partido ni pena especial.
 - Por qué quien ejerce la Presidencia es un usurpador si una elección presidencial no se celebra en su plazo, por qué 15 años mínimo, y la excepción del estado de excepción.
 - Por qué es pétreo y sin parámetros configurables aunque el método seguramente cambie, igual que el 21.
+- Ojo: desde el 26/12/2026 las cifras de las penas de estos artículos ya no son penas fijas: son el mínimo que no se puede rebajar, y el juez impone la pena por encima de él (artículo 9). La prosa de esta sección todavía las da como fijas.
 -->
 
 Estos tres artículos regulan cómo se elige al Presidente y siguen a propósito el esquema de la elección de los distritos, con un artículo para el procedimiento, otro para el método de recuento y otro para las candidaturas, para que quien entienda una elección entienda la otra. Casi todas las diferencias salen de dos hechos. La Presidencia no puede quedar vacante como un escaño, y al Presidente el pueblo no lo puede revocar directamente como a su representante.
@@ -814,6 +818,10 @@ Todos los parámetros numéricos del artículo 51 están protegidos a N5. No se 
 
 ## Responsabilidad penal bidireccional
 
+<!-- ANOTACIONES DE REDACCIÓN:
+- Ojo: desde el 26/12/2026 las penas de los artículos 52 y 53 ya no están escritas como cifra fija ni "por defecto": los 20 años de los magistrados del Supremo son el mínimo que no se puede rebajar, y los 10 años de salario de los legisladores, el mínimo de una multa (artículo 9). La prosa de esta sección todavía dice otra cosa.
+-->
+
 El artículo 52 centraliza las responsabilidades penales derivadas del proceso de constitucionalidad. Es bidireccional en dos sentidos: sanciona tanto a legisladores que aprueban leyes inconstitucionales como a jueces que se equivocan al resolver sobre constitucionalidad — en cualquier dirección. Un juez que declara inconstitucional una ley que era constitucional y un juez que deja pasar una ley inconstitucional asumen la misma responsabilidad. Un juez está obligado a resolver; no puede eludir la decisión, así que debe responder por equivocarse en cualquier sentido.
 
 La revisión del error judicial se realiza mediante el procedimiento del artículo 51 pero aplicando el texto constitucional y las configuraciones vigentes en el momento en que la decisión fue emitida. Esto es fundamental: si la Constitución se reforma entre la decisión y la revisión, el juez no puede ser castigado por aplicar correctamente la Constitución de su momento.
@@ -926,6 +934,10 @@ La lógica es sencilla: una crisis legítima genera consenso fácilmente. Una ps
 
 ## Declaración falsa de estado de excepción
 
+<!-- ANOTACIONES DE REDACCIÓN:
+- Ojo: desde el 26/12/2026 el artículo 64 ya no dice "10 años de prisión por defecto": dice "pena de prisión", y su mínimo y su máximo se fijan en el Arranque (artículo 9). La prosa de esta sección todavía da los 10 años.
+-->
+
 Declarar un estado de excepción sin crisis real es un delito grave (10 años de prisión por defecto). La razón es obvia: un estado de excepción concentra temporalmente poder en el Ejecutivo. Si no hay consecuencias por declararlo falsamente, se convierte en una herramienta de concentración de poder bajo pretexto de crisis. La sanción por defecto es alta pero modificable (N2 durante Arranque, N3 después) porque es un parámetro operativo cuyo valor óptimo depende del contexto.
 
 ## Activación automática
@@ -1022,6 +1034,7 @@ Por eso ningún derecho puede invocarse para bloquear los mecanismos: sería usa
 - Por qué la reforma entra en vigor aunque el juicio no haya terminado, y por qué, si se anula, se elimina y caen las leyes y actos aprobados a su amparo.
 - Por qué se castiga a los legisladores que la votaron, igual que con una ley inconstitucional.
 - Por qué añadir un artículo solo puede hacerse por el procedimiento del artículo 87.
+- Ojo: la frase sobre las sanciones a los legisladores se reescribió el 26/12/2026: el mínimo y el máximo de sus penas son los escritos en cada artículo y solo cambian por el artículo 87.
 -->
 
 La reforma ordinaria es el mecanismo por defecto para modificar cualquier artículo no pétreo: N4 legislativo o N1 popular con participación de N2, el 60% del censo. Es deliberadamente accesible para permitir que la Constitución evolucione.

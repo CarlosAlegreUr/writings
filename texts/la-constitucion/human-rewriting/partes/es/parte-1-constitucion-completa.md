@@ -203,26 +203,29 @@ Si existe financiación pública para campañas electorales, su cuantía deberá
 
 El Estado no podrá financiar ni subvencionar a los partidos políticos, ni a ninguna otra organización que aspire a ocupar cargos del Estado ó que tenga entre sus fines movilizar a la población para exigirle algo al Estado.
 
-Quien, desde un cargo público, ordene ó apruebe una financiación que incumpla estas reglas será condenado a 10 años de prisión y quedará inhabilitado permanentemente para ejercer cualquier cargo público.
+Quien, desde un cargo público, ordene ó apruebe una financiación que incumpla estas reglas será condenado a pena de prisión, cuyo mínimo no podrá ser inferior a 3.650 días (10 años), y quedará inhabilitado permanentemente para ejercer cualquier cargo público.
+<!-- TODO (26/12/2026): "desde un cargo público" incluye a los legisladores; decidir si esta pena debe seguir la regla de las penas a legisladores del artículo 88, con el mínimo y el máximo escritos aquí. -->
 
 - Financiación privada:
 
 Solo los ciudadanos con derecho a voto podrán aportar dinero, bienes ó servicios a un candidato. Ninguna persona jurídica podrá hacerlo, y nadie podrá aportar en nombre de otro ni a través de intermediarios que oculten quién paga. Ninguna aportación podrá ser inferior al 1% del salario mínimo mensual.
 
-Toda aportación deberá ser pública. Quien la realice deberá presentarla ante un juez, con su cuantía, su destino, bajo su propio nombre y con una prueba de que la aportación es real y conforme a la cuantía declarada, en un plazo máximo de 2 semanas desde el momento de la aportación y siempre al menos 14 días antes de la votación a la que se presente el candidato. La ley deberá fijar qué pruebas son válidas. Quien no la presente en ese plazo será condenado a 1 año de prisión.
+Toda aportación deberá ser pública. Quien la realice deberá presentarla ante un juez, con su cuantía, su destino, bajo su propio nombre y con una prueba de que la aportación es real y conforme a la cuantía declarada, en un plazo máximo de 2 semanas desde el momento de la aportación y siempre al menos 14 días antes de la votación a la que se presente el candidato. La ley deberá fijar qué pruebas son válidas. Quien no la presente en ese plazo será condenado a pena de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año).
 
-La aportación deberá presentarse en el lugar de trabajo del juez y dentro de su horario de atención, que durante el plazo de inscripción de candidaturas no podrá ser inferior a 4 horas cada día laborable ni a 2 horas cada día no laborable. El juez deberá rechazar la aportación que realice él mismo ó que se destine a su propia candidatura. Además, solo podrá rechazarla por tres motivos: que le falte alguno de esos datos, que la prueba no sea válida, ó que ya haya recibido 10 aportaciones ese día. Si la rechaza, el motivo del rechazo deberá constar en un registro público, y la aportación podrá volver a presentarse ante el mismo ó ante cualquier otro juez. Si no se da ninguno de esos motivos, el juez deberá registrarla en un sistema público auditable en un plazo máximo de 3 días. El juez que no la registre en ese plazo será condenado a 1 año de prisión.
+La aportación deberá presentarse en el lugar de trabajo del juez y dentro de su horario de atención, que durante el plazo de inscripción de candidaturas no podrá ser inferior a 4 horas cada día laborable ni a 2 horas cada día no laborable. El juez deberá rechazar la aportación que realice él mismo ó que se destine a su propia candidatura. Además, solo podrá rechazarla por tres motivos: que le falte alguno de esos datos, que la prueba no sea válida, ó que ya haya recibido 10 aportaciones ese día. Si la rechaza, el motivo del rechazo deberá constar en un registro público, y la aportación podrá volver a presentarse ante el mismo ó ante cualquier otro juez. Si no se da ninguno de esos motivos, el juez deberá registrarla en un sistema público auditable en un plazo máximo de 3 días. El juez que no la registre en ese plazo será condenado a pena de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año).
 
 El Estado deberá publicar, en un plazo máximo de 1 semana desde la inscripción de cada candidato, el dinero, los bienes y los servicios que ese candidato haya recibido durante el año anterior a su inscripción, y el origen de cada uno. El candidato deberá entregar, en ese mismo plazo, los datos de los que el Estado no tenga la información completa, y el Estado deberá publicarlos en un plazo máximo de 1 semana desde que los reciba. La ley deberá designar al responsable estatal de esta publicación y fijar las penas para ese responsable y para el candidato que incumplan esta obligación ó den información falsa. Esas penas deberán incluir tiempo de prisión.
 <!-- TODO: limitar cuándo puede inscribirse un candidato (arts. 20 y 25), por transparencia de la financiación electoral. Hoy quien se inscribe el último día puede ver publicados sus datos después de la votación. Decidido el 8/12/2026; falta fijar el límite. -->
 
-Toda aportación que incumpla estas reglas será expropiada. Quien realice una aportación en nombre de otro ú oculte quién la paga será condenado a 8 años de prisión. Esta pena solo podrá imponerse por acción, nunca por omisión. Realizar una aportación inferior al mínimo será delito, y la ley fijará su pena, que deberá incluir tiempo de prisión ó trabajos comunitarios. Dar un dato falso al presentar una aportación, sea de manera intencionada ó accidental, será delito, y la ley fijará su pena.
+Toda aportación que incumpla estas reglas será expropiada. Quien realice una aportación en nombre de otro ú oculte quién la paga será condenado a pena de prisión, cuyo mínimo no podrá ser inferior a 2.920 días (8 años). Esta pena solo podrá imponerse por acción, nunca por omisión. Realizar una aportación inferior al mínimo será delito, y la ley fijará su pena, que deberá incluir tiempo de prisión ó trabajos comunitarios. Dar un dato falso al presentar una aportación, sea de manera intencionada ó accidental, será delito, y la ley fijará su pena.
+<!-- TODO (26/12/2026): falta decir la naturaleza de la pena del dato falso; el artículo 9 obliga a indicarla. -->
 
-Quien amenace ó cause daño físico a una persona por motivo de sus aportaciones será condenado a 4 años de prisión.
+Quien amenace ó cause daño físico a una persona por motivo de sus aportaciones será condenado a pena de prisión, cuyo mínimo no podrá ser inferior a 1.460 días (4 años).
+<!-- TODO (26/12/2026): las penas de este artículo solo tienen escrito el mínimo que no se puede rebajar; decidir si alguna necesita también un máximo que no se pueda superar (artículo 9). -->
 
 - Configurabilidad:
 
-Los siguientes parámetros numéricos podrán modificarse mediante consenso de Nivel N6: 2 semanas para presentar una aportación ante un juez, 14 días de antelación mínima a la votación, 4 horas de atención del juez cada día laborable y 2 cada día no laborable, 3 días para que el juez la registre, 1 año de datos de cada candidato, 1 semana para que el Estado los publique, 1 semana para que el candidato entregue los que falten y 1 semana para que el Estado publique estos últimos. El mínimo de una aportación y el máximo de 10 aportaciones al día por juez podrán modificarse mediante consenso de Nivel N1; este último, solo entre 5 y 35. Esos dos límites podrán modificarse mediante consenso de Nivel N4; durante el Proceso de Arranque, de Nivel N3. Las penas de prisión de este artículo solo podrán modificarse mediante el procedimiento del artículo 87.
+Los siguientes parámetros numéricos podrán modificarse mediante consenso de Nivel N6: 2 semanas para presentar una aportación ante un juez, 14 días de antelación mínima a la votación, 4 horas de atención del juez cada día laborable y 2 cada día no laborable, 3 días para que el juez la registre, 1 año de datos de cada candidato, 1 semana para que el Estado los publique, 1 semana para que el candidato entregue los que falten y 1 semana para que el Estado publique estos últimos. El mínimo de una aportación y el máximo de 10 aportaciones al día por juez podrán modificarse mediante consenso de Nivel N1; este último, solo entre 5 y 35. Esos dos límites podrán modificarse mediante consenso de Nivel N4; durante el Proceso de Arranque, de Nivel N3.
 
 ---
 
@@ -234,7 +237,8 @@ Toda campaña electoral deberá ser transparente. Cada mensaje deberá indicar q
 
 Durante el periodo de reflexión, los candidatos solo podrán dirigirse al electorado mediante actos públicos en espacios previamente acordados, con la misma cantidad de tiempo y las mismas condiciones para cada candidato. Estos actos y su retransmisión íntegra y en directo son la única campaña electoral permitida.
 
-Quien, durante el periodo de reflexión, haga campaña electoral fuera de los límites de esta Constitución, ó cobre ó pague por ella, podrá y deberá ser condenado a 1 año de prisión como mínimo si alguien lo denuncia dentro de los 3 días siguientes. Pasado ese plazo sin denuncia, ya no podrá ser perseguido por ello.
+Quien, durante el periodo de reflexión, haga campaña electoral fuera de los límites de esta Constitución, ó cobre ó pague por ella, podrá y deberá ser condenado a pena de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año), si alguien lo denuncia dentro de los 3 días siguientes. Pasado ese plazo sin denuncia, ya no podrá ser perseguido por ello.
+<!-- TODO (26/12/2026): las penas de este artículo solo tienen escrito el mínimo que no se puede rebajar; decidir si alguna necesita también un máximo que no se pueda superar (artículo 9). -->
 
 El candidato que la haga él mismo pierde además su candidatura ó, si ya ha sido elegido, el cargo. Deberá declararlo un juez en el plazo máximo de 3 días desde la denuncia, y el motivo deberá constar en un registro público. Si pierde el cargo, la nueva elección queda convocada ese mismo día, en el plazo del artículo 34 si es la presidencial y en el del artículo 20 si es de distrito. Esta pérdida no conlleva la inhabilitación del artículo 8.
 
@@ -242,7 +246,7 @@ La ley electoral deberá establecer los detalles organizativos.
 
 - Configurabilidad:
 
-La pena mínima de prisión de este artículo solo podrá modificarse mediante el procedimiento del artículo 87. Los demás parámetros numéricos podrán modificarse mediante consenso de Nivel N6. Estos son: 7 días de periodo de reflexión previo a cada votación, 3 días para denunciar y 3 días máximo para declarar la pérdida de la candidatura ó del cargo.
+Los parámetros numéricos de este artículo podrán modificarse mediante consenso de Nivel N6. Estos son: 7 días de periodo de reflexión previo a cada votación, 3 días para denunciar y 3 días máximo para declarar la pérdida de la candidatura ó del cargo.
 
 ---
 
@@ -314,11 +318,13 @@ El algoritmo establecido en este artículo puede sustituirse ó modificarse medi
 
 Los distritos electorales deben actualizarse cada 21 años mediante el algoritmo de delimitación del artículo 16, respetando las restricciones del artículo 15. Las especificaciones completas del algoritmo deben establecerse en esta Constitución y ser públicas y auditables. Cada actualización periódica debe aplicar el algoritmo del artículo 16 vigente en el momento en que corresponde realizarla; una modificación del algoritmo no puede provocar ninguna delimitación nueva hasta la siguiente actualización, salvo la actualización por iniciativa popular, que surte efecto conforme al artículo 18.
 
-La actualización periódica debe ser ejecutada por una comisión de representantes del Poder Legislativo. La comisión tiene 5 miembros por defecto; este número puede fijarse entre 5 y 10 mediante consenso de Nivel N3. Los miembros deben elegirse por sorteo aleatorio entre todos los representantes 3 años antes de la fecha de actualización. Si un miembro de la comisión es revocado por su distrito mientras forma parte de ella, pierde el puesto y su sustituto debe elegirse por el mismo sorteo al día siguiente de la revocación. Si cualquiera de estos sorteos no se realiza a tiempo, quien ó quienes coordinen la cámara de representantes pierden el 30% de su salario de ese año.
+La actualización periódica debe ser ejecutada por una comisión de representantes del Poder Legislativo. La comisión tiene 5 miembros por defecto; este número puede fijarse entre 5 y 10 mediante consenso de Nivel N3. Los miembros deben elegirse por sorteo aleatorio entre todos los representantes 3 años antes de la fecha de actualización. Si un miembro de la comisión es revocado por su distrito mientras forma parte de ella, pierde el puesto y su sustituto debe elegirse por el mismo sorteo al día siguiente de la revocación. Si cualquiera de estos sorteos no se realiza a tiempo, quien ó quienes coordinen la cámara de representantes incurren en una multa con un mínimo del 30% de su salario de ese año.
+<!-- TODO (26/12/2026): pena a miembros del Poder Legislativo. El artículo debe escribir él mismo el mínimo y el máximo (artículo 88); falta que el autor fije el máximo. -->
 
 La comisión debe presentar su propuesta de delimitación 1 año antes de la fecha de actualización. Desde esa primera presentación, el Poder Legislativo dispone de un máximo de 45 días para ratificar una propuesta mediante consenso de Nivel N1; debe votar cada propuesta en un plazo máximo de 1 mes desde su presentación, con prioridad absoluta sobre cualquier otra tramitación, y, si la rechaza, la comisión podrá presentar otra, siguiendo el mismo algoritmo con datos corregidos ó actualizados, sin límite de propuestas dentro de esos 45 días. Si al terminar los 45 días no hay ninguna propuesta ratificada, debe mantenerse la distribución de distritos vigente hasta la siguiente actualización programada. Si hay una delimitación ratificada, entra en vigor en las primeras elecciones generales posteriores a su ratificación.
 
-No votar una propuesta en el plazo de 1 mes desde su presentación conlleva la pérdida del 30% del salario anual de todos los representantes del Poder Legislativo. No presentar la primera propuesta 1 año antes de la fecha de actualización conlleva la pérdida del 30% del salario anual como representantes de los miembros de la comisión.
+No votar una propuesta en el plazo de 1 mes desde su presentación conlleva, para todos los representantes del Poder Legislativo, una multa con un mínimo del 30% de su salario anual. No presentar la primera propuesta 1 año antes de la fecha de actualización conlleva, para los miembros de la comisión, una multa con un mínimo del 30% de su salario anual como representantes.
+<!-- TODO (26/12/2026): pena a miembros del Poder Legislativo. El artículo debe escribir él mismo el mínimo y el máximo (artículo 88); falta que el autor fije el máximo. -->
 
 ---
 
@@ -335,9 +341,10 @@ La recogida de firmas se rige por el artículo 13 con los siguientes parámetros
 - Umbral de firmas requeridas para la aceptación: un tercio del censo nacional.
 - Plazo máximo de recogida: 1 año desde el anuncio.
 - Plazo para volver a presentar un anuncio rechazado ó no registrado a tiempo: al día siguiente, sin que cuente como nuevo anuncio del año.
-- Plazo máximo para registrar el anuncio: 1 semana, bajo pena del 25% de un salario anual para el juez ante el que se presente.
-- Plazo máximo para registrar la presentación de firmas: 1 semana, bajo pena del 50% de un salario anual para el juez ante el que se presente.
-- Plazo máximo de verificación: 3 meses desde la presentación, bajo pena del 50% de un salario anual para todas las autoridades competentes en el procedimiento si se incumple el plazo ó la verificación no se realiza correctamente.
+- Plazo máximo para registrar el anuncio: 1 semana, bajo pena de multa, cuyo mínimo no podrá ser inferior al 25% de un salario anual, para el juez ante el que se presente.
+- Plazo máximo para registrar la presentación de firmas: 1 semana, bajo pena de multa, cuyo mínimo no podrá ser inferior al 50% de un salario anual, para el juez ante el que se presente.
+- Plazo máximo de verificación: 3 meses desde la presentación, bajo pena de multa, cuyo mínimo no podrá ser inferior al 50% de un salario anual, para todas las autoridades competentes en el procedimiento si se incumple el plazo ó la verificación no se realiza correctamente.
+<!-- TODO (26/12/2026): las penas de este artículo solo tienen escrito el mínimo que no se puede rebajar; decidir si alguna necesita también un máximo que no se pueda superar (artículo 9). -->
 
 Certificadas las firmas, queda convocado un referéndum nacional que debe celebrarse a los 7 días. Si la propuesta obtiene consenso de Nivel N1 del censo nacional, su algoritmo sustituye al del artículo 16 y la delimitación resultante entra en vigor en las primeras elecciones generales posteriores. La actualización por iniciativa popular no altera el calendario de la actualización periódica ni los procesos que de él derivan; si prospera mientras una actualización periódica está en curso, la periódica en curso queda sin efecto y la siguiente debe realizarse en su fecha programada.
 
@@ -401,7 +408,7 @@ El sorteo debe ser determinista, no manipulable y públicamente verificable, y s
 
 Puede presentarse como candidato cualquier ciudadano con derecho a voto que pertenezca al censo del distrito.
 
-La candidatura se inscribe de forma individual ante la autoridad competente del distrito, por defecto cualquier juez local, dentro del plazo de inscripción que establece el artículo 20. La inscripción debe presentarse en el lugar de trabajo de la autoridad y dentro de su horario de atención, que no puede ser inferior a 4 horas cada día del plazo de inscripción, sea laborable ó no. Lo único que puede exigirse al candidato es un documento de identidad oficial que permita verificar que es ciudadano con derecho a voto, que pertenece al censo del distrito y que cumple las condiciones de los artículos 5 y 8; nada más puede pedírsele. La autoridad solo puede rechazar la inscripción por cuatro motivos: que el documento sea inválido ó incompleto, que el candidato no pertenezca al censo del distrito, que no cumpla las condiciones de los artículos 5 y 8, ó que se presente fuera del plazo de inscripción. Si la rechaza, el motivo del rechazo debe constar en un registro público, y el candidato puede volver a presentarla pasadas 2 horas, ante la misma ó ante cualquier otra autoridad competente del distrito. Si no se da ninguno de esos motivos, la autoridad debe inscribir la candidatura en menos de un día. Si no lo hace, incurre en sentencia penal de un año de prisión por defecto y dos como máximo. La única excepción a esta obligación es la siguiente causa de fuerza mayor: que la autoridad sufra un accidente físico que requiera atención hospitalaria en menos de un día.
+La candidatura se inscribe de forma individual ante la autoridad competente del distrito, por defecto cualquier juez local, dentro del plazo de inscripción que establece el artículo 20. La inscripción debe presentarse en el lugar de trabajo de la autoridad y dentro de su horario de atención, que no puede ser inferior a 4 horas cada día del plazo de inscripción, sea laborable ó no. Lo único que puede exigirse al candidato es un documento de identidad oficial que permita verificar que es ciudadano con derecho a voto, que pertenece al censo del distrito y que cumple las condiciones de los artículos 5 y 8; nada más puede pedírsele. La autoridad solo puede rechazar la inscripción por cuatro motivos: que el documento sea inválido ó incompleto, que el candidato no pertenezca al censo del distrito, que no cumpla las condiciones de los artículos 5 y 8, ó que se presente fuera del plazo de inscripción. Si la rechaza, el motivo del rechazo debe constar en un registro público, y el candidato puede volver a presentarla pasadas 2 horas, ante la misma ó ante cualquier otra autoridad competente del distrito. Si no se da ninguno de esos motivos, la autoridad debe inscribir la candidatura en menos de un día. Si no lo hace, incurre en pena de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año) ni su máximo superior a 730 días (2 años). La única excepción a esta obligación es la siguiente causa de fuerza mayor: que la autoridad sufra un accidente físico que requiera atención hospitalaria en menos de un día.
 
 Las candidaturas son públicas desde su inscripción y quien se presenta es candidato a todos los cargos electos del distrito, incluidas las elecciones resolutorias de este artículo.
 
@@ -438,9 +445,10 @@ La recogida de firmas se rige por el artículo 13 con los siguientes parámetros
 - Umbral de firmas requeridas para la aceptación: el 10% del censo del distrito.
 - Plazo máximo de recogida: 31 días desde el anuncio.
 - Plazo para volver a presentar un anuncio rechazado: 2 horas.
-- Plazo máximo para tramitar el anuncio y la presentación de firmas: 1 día, bajo pena, para la autoridad ante la que se presenten, de un año de prisión por defecto y dos como máximo.
-- Plazo máximo de verificación: 14 días desde la presentación, bajo pena del 25% de un salario anual para todas las autoridades competentes en el procedimiento, incluidos el representante del distrito y sus suplentes.
+- Plazo máximo para tramitar el anuncio y la presentación de firmas: 1 día, bajo pena de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año) ni su máximo superior a 730 días (2 años), para la autoridad ante la que se presenten.
+- Plazo máximo de verificación: 14 días desde la presentación, bajo pena de multa con un mínimo del 25% de un salario anual para todas las autoridades competentes en el procedimiento, incluidos el representante del distrito y sus suplentes.
 - Colaboración del representante: el representante del distrito y sus suplentes pueden colaborar en la verificación, pero no pueden tramitar el anuncio ni la presentación ni certificar el resultado.
+<!-- TODO (26/12/2026): pena a miembros del Poder Legislativo. El artículo debe escribir él mismo el mínimo y el máximo (artículo 88); falta que el autor fije el máximo. Esta multa alcanza también a las demás autoridades del procedimiento, que no son legisladores. -->
 
 - Votación:
 
@@ -468,7 +476,7 @@ Si un procedimiento de revocación prospera después de la entrada en vigor de c
 
 - Configurabilidad:
 
-Los parámetros numéricos de este artículo pueden modificarse mediante consenso de nivel N6. Estos son: 10% de firmas del censo del distrito requerido para convocatoria, 31 días máximo para recogida de firmas, 2 horas para volver a presentar un anuncio rechazado, 1 día máximo para tramitar el anuncio, 1 y 2 años de prisión por no tramitarlo, 14 días para verificar las firmas presentadas, 14 días entre la convocatoria formal y la votación, 75% del censo del distrito como umbral de revocación por defecto, y 63% y 75% como límites del umbral de cada distrito.
+Los parámetros numéricos de este artículo pueden modificarse mediante consenso de nivel N6. Estos son: 10% de firmas del censo del distrito requerido para convocatoria, 31 días máximo para recogida de firmas, 2 horas para volver a presentar un anuncio rechazado, 1 día máximo para tramitar el anuncio, 14 días para verificar las firmas presentadas, 14 días entre la convocatoria formal y la votación, 75% del censo del distrito como umbral de revocación por defecto, y 63% y 75% como límites del umbral de cada distrito.
 
 Durante el Proceso de Arranque, estos parámetros numéricos pueden modificarse con consenso de Nivel N3, pero el mecanismo de revocación en sí no puede eliminarse.
 
@@ -496,7 +504,8 @@ Mientras dure la elección y hasta que el Presidente electo tome posesión, quie
 
 Si el Presidente electo fallece, renuncia ó es declarado incapaz antes de tomar posesión, la elección debe repetirse 14 días después. Estos 14 días están compuestos por una semana de campaña electoral y una semana de reflexión conforme al artículo 12.
 
-Si una elección presidencial no se celebra en su plazo, quien ejerza la Presidencia se considera usurpador del cargo y será condenado a 15 años de prisión como mínimo. La única excepción es que la elección esté pospuesta por imposibilidad física objetiva durante un estado de excepción, conforme al artículo 70.
+Si una elección presidencial no se celebra en su plazo, quien ejerza la Presidencia se considera usurpador del cargo y será condenado a pena de prisión, cuyo mínimo no podrá ser inferior a 5.475 días (15 años). La única excepción es que la elección esté pospuesta por imposibilidad física objetiva durante un estado de excepción, conforme al artículo 70.
+<!-- TODO (26/12/2026): las penas de este artículo solo tienen escrito el mínimo que no se puede rebajar; decidir si alguna necesita también un máximo que no se pueda superar (artículo 9). -->
 
 ---
 
@@ -521,7 +530,8 @@ Puede presentarse como candidato cualquier ciudadano con derecho a voto que no s
 
 La candidatura puede inscribirse de forma individual ante cualquier juez local del país, dentro del plazo de inscripción del artículo 25. La inscripción debe presentarse en el lugar de trabajo del juez y dentro de su horario de atención, que no puede ser inferior a 4 horas cada día del plazo de inscripción, sea laborable ó no. Lo único que puede exigírsele al candidato es un documento de identidad oficial que permita verificar que cumple las condiciones de los artículos 5, 8 y 32.
 
-El juez solo puede rechazar la inscripción por tres motivos: que el documento sea inválido ó incompleto, que el candidato no cumpla las condiciones de los artículos 5, 8 y 32, ó que se presente fuera del plazo de inscripción. Si la rechaza, el motivo del rechazo debe constar en un registro público, y el candidato puede volver a presentarla pasadas 2 horas, ante el mismo ó ante cualquier otro juez. Si no se da ninguno de esos motivos, el juez debe inscribir la candidatura en menos de un día. Si no lo hace, será condenado a un año de prisión. La única excepción a esta obligación es la siguiente causa de fuerza mayor: que el juez sufra un accidente físico que requiera atención hospitalaria en menos de un día.
+El juez solo puede rechazar la inscripción por tres motivos: que el documento sea inválido ó incompleto, que el candidato no cumpla las condiciones de los artículos 5, 8 y 32, ó que se presente fuera del plazo de inscripción. Si la rechaza, el motivo del rechazo debe constar en un registro público, y el candidato puede volver a presentarla pasadas 2 horas, ante el mismo ó ante cualquier otro juez. Si no se da ninguno de esos motivos, el juez debe inscribir la candidatura en menos de un día. Si no lo hace, será condenado a pena de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año). La única excepción a esta obligación es la siguiente causa de fuerza mayor: que el juez sufra un accidente físico que requiera atención hospitalaria en menos de un día.
+<!-- TODO (26/12/2026): las penas de este artículo solo tienen escrito el mínimo que no se puede rebajar; decidir si alguna necesita también un máximo que no se pueda superar (artículo 9). -->
 
 Todas las candidaturas deben ser públicas desde su inscripción.
 
@@ -554,7 +564,7 @@ La financiación de cada poder debe ser la descrita en los artículos del 38 al 
 
 El Poder Legislativo se compone de una cámara única de representantes elegidos por distritos territoriales conforme al artículo 14. Los representantes son elegidos por mandato de 4 años y son revocables directamente por el pueblo de su distrito conforme a los artículos 23 y 24. Los mandatos de todos los representantes concluyen en la misma fecha, con independencia de cuándo fueron elegidos.
 
-Al concluir su mandato, por la causa que sea, el representante, y el suplente que haya ocupado el escaño, quedan obligados a residir en su distrito durante 4 años. Incumplirlo conlleva sentencia penal de 4 años de prisión como mínimo y 8 como máximo, que se cumple en una prisión del distrito ó, si no la hay ó está a su capacidad máxima, en la del distrito más cercano que tenga capacidad. Los parámetros numéricos de este artículo pueden modificarse mediante consenso de Nivel N6, salvo la pena de prisión, que solo puede modificarse conforme al artículo 87.
+Al concluir su mandato, por la causa que sea, el representante, y el suplente que haya ocupado el escaño, quedan obligados a residir en su distrito durante 4 años. Incumplirlo conlleva pena de prisión de entre 1.460 días (4 años) y 2.920 días (8 años), que se cumple en una prisión del distrito ó, si no la hay ó está a su capacidad máxima, en la del distrito más cercano que tenga capacidad. Los parámetros numéricos de este artículo pueden modificarse mediante consenso de Nivel N6, salvo la pena de prisión, que solo puede modificarse conforme al artículo 87.
 
 ---
 
@@ -854,13 +864,15 @@ Responsabilidad penal de jueces por error en el análisis de constitucionalidad:
 El juez que resuelva sobre la constitucionalidad de una ley asume responsabilidad personal por su decisión, conforme a las siguientes reglas:
 1. Mecanismo de demostración: El error se demuestra mediante el procedimiento de revisión establecido en el artículo 51, sujeto a sus plazos y limitaciones, aplicado al texto constitucional y las configuraciones vigentes en el momento en que la decisión fue emitida.
 2. Ventana de responsabilidad: El juez responde si dentro de los 10 años siguientes a su decisión se demuestra que fue errónea. Un proceso de revisión iniciado dentro de esta ventana se resuelve aunque la ventana haya expirado al momento de la sentencia.
-3. Gravedad: Las sanciones serán de similar o mayor dureza que las aplicables a los legisladores, conforme al artículo 53. Para magistrados del Tribunal Supremo, la sanción mínima por error demostrado es de 20 años de prisión. Esta sanción es constitucional y puede modificarse durante el Proceso de Arranque mediante consenso de Nivel N3. Fuera del Arranque, su modificación requiere consenso de Nivel N5.
+3. Gravedad: Las sanciones serán de similar o mayor dureza que las aplicables a los legisladores, conforme al artículo 53. Para magistrados del Tribunal Supremo, la pena por error demostrado es de prisión, y su mínimo no podrá ser inferior a 7.300 días (20 años). Este límite es constitucional y puede modificarse durante el Proceso de Arranque mediante consenso de Nivel N3. Fuera del Arranque, su modificación requiere consenso de Nivel N5.
+<!-- TODO (26/12/2026): artículo sin revisar. Según el artículo 9, este límite solo cambiaría por la reforma pétrea salvo que el artículo diga otra cosa; aquí dice que puede modificarse en el Arranque con N3. Decidir si se mantiene. -->
 
 ---
 
 ### Artículo 53: Sanciones para Legisladores y Jueces
 
-Las sanciones concretas para legisladores y jueces de instancias inferiores al Tribunal Supremo se establecen durante el Proceso de Arranque mediante consenso de Nivel N3 y deben ser disuasorias. La sanción por defecto para legisladores es el pago de 10 años de su salario vigente en el momento de la sanción, como deuda. Las sanciones por anulación popular ordinaria se establecen del mismo modo pero deben ser de menor gravedad que las de inconstitucionalidad.
+Las sanciones concretas para legisladores y jueces de instancias inferiores al Tribunal Supremo se establecen durante el Proceso de Arranque mediante consenso de Nivel N3 y deben ser disuasorias. La pena para legisladores es una multa con un mínimo del 1.000% de su salario anual vigente en el momento de la sanción (10 años de salario), que se paga como deuda. Las sanciones por anulación popular ordinaria se establecen del mismo modo pero deben ser de menor gravedad que las de inconstitucionalidad.
+<!-- TODO (26/12/2026): artículo sin revisar. (1) Pena a miembros del Poder Legislativo: falta fijar el máximo (artículo 88). (2) La primera frase deja que las sanciones de legisladores y jueces se establezcan en el Arranque con N3, y eso choca con que las de los legisladores no dependan de un consenso de legisladores. (3) Falta decir la naturaleza de las sanciones de los jueces de instancias inferiores (artículo 9). (4) Se ha quitado "por defecto" de la sanción de los legisladores; en la parte 2 significaba "aplicable si el Arranque no define otra". -->
 
 Si la sanción es económica, la multa solo puede ser pagada mediante capital obtenido del salario de trabajos personales del sancionado; no se admite el pago mediante inversiones, donaciones, venta de activos ni ningún otro medio distinto del trabajo personal.
 
@@ -919,8 +931,9 @@ La recogida de firmas se rige por el artículo 13 con los siguientes parámetros
 - Umbral de firmas requeridas para la aceptación: el 10% del censo nacional.
 - Plazo máximo de recogida: 62 días desde el anuncio.
 - Plazo para volver a presentar un anuncio rechazado: 2 horas.
-- Plazo máximo para tramitar el anuncio y la presentación de firmas: 1 día, bajo pena, para la autoridad ante la que se presenten, de un año de prisión por defecto y dos como máximo. Una misma autoridad no está obligada a tramitar más de dos anuncios por día.
-- Plazo máximo de verificación: 14 días desde la presentación, bajo pena del 25% de un salario anual para todas las autoridades competentes en el procedimiento.
+- Plazo máximo para tramitar el anuncio y la presentación de firmas: 1 día, bajo pena de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año) ni su máximo superior a 730 días (2 años), para la autoridad ante la que se presenten. Una misma autoridad no está obligada a tramitar más de dos anuncios por día.
+- Plazo máximo de verificación: 14 días desde la presentación, bajo pena de multa, cuyo mínimo no podrá ser inferior al 25% de un salario anual, para todas las autoridades competentes en el procedimiento.
+<!-- TODO (26/12/2026): la multa de este artículo solo tiene escrito el mínimo que no se puede rebajar; decidir si necesita también un máximo que no se pueda superar (artículo 9). -->
 
 - Votación:
 
@@ -1032,7 +1045,8 @@ El Legislativo puede crear nuevas ramas mediante consenso de Nivel N3. Las tres 
 
 ### Artículo 64: Estados de Excepción - Principio
 
-Los estados de excepción solo pueden declararse, conforme al artículo 65, ante crisis graves que no puedan gestionarse mediante medios ordinarios. Declarar un estado de excepción sin que exista crisis real constituye delito grave, sancionado por defecto con 10 años de prisión. Este parámetro puede modificarse durante el Proceso de Arranque mediante consenso de Nivel N2 y posteriormente mediante consenso de Nivel N3. Por defecto existen tres tipos de estados de excepción, establecidos en el artículo 65. Todo estado de excepción está sujeto a los seis límites obligatorios establecidos en los artículos del 67 al 72 incluidos. Ninguna crisis, por grave que sea, autoriza la suspensión de estos seis límites.
+Los estados de excepción solo pueden declararse, conforme al artículo 65, ante crisis graves que no puedan gestionarse mediante medios ordinarios. Declarar un estado de excepción sin que exista crisis real constituye delito grave, sancionado con pena de prisión. El mínimo y el máximo de esta pena deberán fijarse durante el Proceso de Arranque mediante consenso de Nivel N2, y fuera de él solo podrán modificarse mediante consenso de Nivel N3. Por defecto existen tres tipos de estados de excepción, establecidos en el artículo 65. Todo estado de excepción está sujeto a los seis límites obligatorios establecidos en los artículos del 67 al 72 incluidos. Ninguna crisis, por grave que sea, autoriza la suspensión de estos seis límites.
+<!-- TODO (26/12/2026): artículo sin revisar. El número que había, 10 años de prisión por defecto, ha salido del texto y está apuntado en las anotaciones del artículo 9 de la parte 2. Decidir si esta pena necesita un mínimo que no se pueda rebajar, y si se mantienen sus niveles propios (N2 y N3), más bajos que los del artículo 9. Además, un tipo de estado de excepción lo declara el Legislativo (artículo 65): decidir si esta pena debe seguir la regla de las penas a legisladores del artículo 88. -->
 
 ---
 
@@ -1188,8 +1202,9 @@ La declaración formal queda hecha cuando se certifican las firmas que la apoyan
 - Umbral de firmas requeridas para la aceptación: el 10% del censo del territorio a independizarse.
 - Plazo máximo de recogida: 1 año desde el anuncio.
 - Plazo para volver a presentar un anuncio rechazado: 2 horas.
-- Plazo máximo para tramitar el anuncio y la presentación de firmas: 1 día, bajo pena, para la autoridad ante la que se presenten, de un año de prisión por defecto y dos como máximo.
-- Plazo máximo de verificación: 3 meses desde la presentación, bajo pena del 25% de un salario anual para todas las autoridades competentes en el procedimiento.
+- Plazo máximo para tramitar el anuncio y la presentación de firmas: 1 día, bajo pena de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año) ni su máximo superior a 730 días (2 años), para la autoridad ante la que se presenten.
+- Plazo máximo de verificación: 3 meses desde la presentación, bajo pena de multa, cuyo mínimo no podrá ser inferior al 25% de un salario anual, para todas las autoridades competentes en el procedimiento.
+<!-- TODO (26/12/2026): la multa de este artículo solo tiene escrito el mínimo que no se puede rebajar; decidir si necesita también un máximo que no se pueda superar (artículo 9). -->
 
 Mientras un procedimiento de secesión esté en curso, no puede iniciarse otro sobre un territorio que se solape con el suyo.
 
@@ -1333,7 +1348,7 @@ Toda parte de esta Constitución, salvo las cláusulas pétreas establecidas en 
 
 Cuando un artículo contiene parámetros con un nivel de protección específico, cualquier reforma de ese artículo, sea de una parte ó de su conjunto, requiere un consenso igual ó superior al mayor nivel de protección de los parámetros que contiene, y nunca inferior al establecido en este artículo. Como única excepción, un parámetro cuyo nivel de protección sea inferior a ese máximo puede modificarse, él solo, con su propio nivel.
 
-Las sanciones que esta Constitución impone a los miembros del Poder Legislativo, aunque figuren entre los parámetros numéricos de un artículo, solo pueden modificarse conforme al artículo 87.
+Las penas que esta Constitución impone a los miembros del Poder Legislativo solo pueden modificarse ó eliminarse conforme al artículo 87. Su mínimo y su máximo son los escritos en el artículo que las establece.
 <!-- TODO: osea, las sanciones pueden alterarse dentro del rango permitido, pero nunca quitarse sino es por el proceso del 86 -->
 
 La reforma ordinaria entra en vigor transcurridos 3 meses desde la aprobación.

@@ -4,7 +4,7 @@
 
 Revisión manual del autor del texto de cada artículo en la parte 1. Se marca [x] cuando el artículo está revisado.
 
-**Completado: 8/94 (8.5%)** · actualizado 24/12/2026
+**Completado: 6/94 (6.4%)** · actualizado 26/12/2026
 
 - [ ] art1
 - [x] art2
@@ -16,8 +16,8 @@ Revisión manual del autor del texto de cada artículo en la parte 1. Se marca [
 - [x] art8
 - [ ] art9
 - [x] art10
-- [x] art11
-- [x] art12
+- [ ] art11
+- [ ] art12
 - [ ] art13
 - [x] art14
 - [ ] art15
