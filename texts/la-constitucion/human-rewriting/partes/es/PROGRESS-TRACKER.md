@@ -4,7 +4,7 @@
 
 Revisión manual del autor del texto de cada artículo en la parte 1. Se marca [x] cuando el artículo está revisado.
 
-**Completado: 6/94 (6.4%)** · actualizado 26/12/2026
+**Completado: 6/100 (6.0%)** · actualizado 26/12/2026
 
 - [ ] art1
 - [x] art2
@@ -100,12 +100,18 @@ Revisión manual del autor del texto de cada artículo en la parte 1. Se marca [
 - [ ] art92
 - [ ] art93
 - [ ] art94
+- [ ] art95
+- [ ] art96
+- [ ] art97
+- [ ] art98
+- [ ] art99
+- [ ] art100
 
 ## Parte 2: argumentación
 
 Revisión manual del autor de cada sección de la parte 2-2. Se marca [x] cuando la sección está revisada.
 
-**Completado: 0/47 (0.0%)** · actualizado 26/12/2026
+**Completado: 0/49 (0.0%)** · actualizado 26/12/2026
 
 - [ ] Artículo 1: Soberanía Popular y Jerarquía de Legitimidad
 - [ ] Artículo 2: Niveles de Consenso
@@ -134,8 +140,10 @@ Revisión manual del autor de cada sección de la parte 2-2. Se marca [x] cuando
 - [ ] Responsabilidad penal bidireccional
 - [ ] Anulación Popular de decisiones judiciales (artículo 57)
 - [ ] Artículo 58: Anulación Popular de Decisiones Legislativas
+- [ ] Artículos 59 y 60: Anulación Popular de Decisiones Administrativas y Destitución Popular de Cargos Públicos
 - [ ] ¿Por qué la transparencia presupuestaria es constitucional?
 - [ ] Derecho de auditoría ciudadana
+- [ ] Artículos 63 a 66: Organismos Monetarios
 - [ ] Control civil del ejército
 - [ ] ¿Por qué el 85% (N5) para declarar guerra?
 - [ ] Amputación de una mano por operaciones secretas desastrosas
@@ -151,6 +159,6 @@ Revisión manual del autor de cada sección de la parte 2-2. Se marca [x] cuando
 - [ ] Prohibición de decretos fuera de estados de excepción
 - [ ] ¿Por qué estas doce cláusulas pétreas específicas?
 - [ ] Asimetría temporal
-- [ ] Artículo 80: Reforma ordinaria y protección contra bypass
-- [ ] Artículo 93: Transición Institucional
-- [ ] Artículo 94: Proceso de Arranque
+- [ ] Artículo 86: Reforma ordinaria y protección contra bypass
+- [ ] Artículo 99: Transición Institucional
+- [ ] Artículo 100: Proceso de Arranque

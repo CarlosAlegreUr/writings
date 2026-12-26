@@ -2,7 +2,7 @@
 
 **Texto Constitucional Completo**
 
-**Total de artículos:** 94
+**Total de artículos:** 100
 **Estructura:** 6 Títulos
 
 ---
@@ -15,22 +15,23 @@
   - Subtítulo 2: Distritos (Arts. 17-22)
   - Subtítulo 3: Elección y Revocación de Representantes Distritales (Arts. 23-27)
   - Subtítulo 4: Elección del Presidente (Arts. 28-30)
-- **TÍTULO III:** SEPARACIÓN Y CONTRAPESOS DE LOS PODERES (Arts. 31-77)
+- **TÍTULO III:** SEPARACIÓN Y CONTRAPESOS DE LOS PODERES (Arts. 31-83)
   - Subtítulo 1: Poder Legislativo (Arts. 32-34)
   - Subtítulo 2: Poder Ejecutivo (Arts. 35-42)
   - Subtítulo 3: Poder Judicial (Arts. 43-49)
   - Subtítulo 4: Equilibrio entre Poderes (Arts. 50-52)
   - Subtítulo 5: Control de Legitimidad Judicial (Arts. 53-56)
-  - Subtítulo 6: Anulación Popular (Arts. 57-58)
-  - Subtítulo 7: Control Fiscal y Transparencia (Arts. 59-60)
-  - Subtítulo 8: Fuerzas Armadas (Arts. 61-66)
-  - Subtítulo 9: Estados de Excepción (Arts. 67-77)
-- **TÍTULO IV:** REFORMA Y PROTECCIÓN CONSTITUCIONAL (Arts. 78-81)
-- **TÍTULO V:** SECESIÓN Y UNIÓN (Arts. 82-92)
-  - Subtítulo 1: Secesión (Arts. 82-86)
-  - Subtítulo 2: Unión Integrante (Arts. 87-89)
-  - Subtítulo 3: Unión Desintegrante (Arts. 90-92)
-- **TÍTULO VI:** PROCESO DE ARRANQUE (Arts. 93-94)
+  - Subtítulo 6: Anulación Popular (Arts. 57-60)
+  - Subtítulo 7: Control Fiscal y Transparencia (Arts. 61-62)
+  - Subtítulo 8: Organismos Monetarios (Arts. 63-66)
+  - Subtítulo 9: Fuerzas Armadas (Arts. 67-72)
+  - Subtítulo 10: Estados de Excepción (Arts. 73-83)
+- **TÍTULO IV:** REFORMA Y PROTECCIÓN CONSTITUCIONAL (Arts. 84-87)
+- **TÍTULO V:** SECESIÓN Y UNIÓN (Arts. 88-98)
+  - Subtítulo 1: Secesión (Arts. 88-92)
+  - Subtítulo 2: Unión Integrante (Arts. 93-95)
+  - Subtítulo 3: Unión Desintegrante (Arts. 96-98)
+- **TÍTULO VI:** PROCESO DE ARRANQUE (Arts. 99-100)
 
 ---
 ---
@@ -43,11 +44,12 @@ El pueblo nunca pierde su soberanía y la ejerce mediante los mecanismos estable
 
 Se establece la siguiente jerarquía de legitimidad democrática, de mayor a menor:
 
-1. Poder Popular, que se ejerce mediante la elección directa de representantes (artículos 17 y 23), la revocación de representantes legislativos (artículos 26 y 27), la anulación popular de decisiones judiciales (artículo 57) y legislativas (artículo 58), y la iniciativa y referéndum de reforma constitucional (artículos del 79 al 81 incluidos).
+1. Poder Popular, que se ejerce mediante la elección directa de representantes (artículos 17 y 23), la revocación de representantes legislativos (artículos 26 y 27), la anulación popular de decisiones judiciales (artículo 57) y legislativas (artículo 58), y la iniciativa y referéndum de reforma constitucional (artículos del 85 al 87 incluidos).
 
-2. Poderes delegados: Legislativo (Subtítulo 1 del Título III), Ejecutivo (Subtítulo 2 del Título III) y Judicial (Subtítulo 3 del Título III), iguales entre sí y sujetos a control recíproco conforme a los mecanismos establecidos en esta Constitución (Subtítulos 4-9 del Título III).
+2. Poderes delegados: Legislativo (Subtítulo 1 del Título III), Ejecutivo (Subtítulo 2 del Título III) y Judicial (Subtítulo 3 del Título III), iguales entre sí y sujetos a control recíproco conforme a los mecanismos establecidos en esta Constitución (Subtítulos 4-10 del Título III).
 
 El Poder Popular puede oponerse a las decisiones de cualquier poder delegado únicamente conforme a los procedimientos establecidos en esta Constitución. Ningún poder delegado prevalece sobre otro; sus conflictos se resuelven mediante los mecanismos de control mútuo que esta Constitución establece.
+<!-- TODO (26/12/2026): la lista del punto 1 no nombra la anulación popular de decisiones administrativas (artículo 59) ni la destitución popular de cargos públicos (artículo 60), que escribió una IA ese día; añadirlas aquí si se quedan. En el punto 2, "Subtítulos 4-9" pasó a "4-10" al añadirse el Subtítulo 8, Organismos Monetarios. -->
 
 ---
 
@@ -96,7 +98,7 @@ Tiene garantizada la nacionalidad toda persona que haya nacido en el territorio 
 
 La adquisición de la nacionalidad por nacionalización exigirá, como mínimo, haber vivido cinco años en el territorio nacional. Solo cuentan los días pasados en periodos de al menos cuatro meses consecutivos, con un máximo de siete días de ausencia por periodo. La ley podrá establecer requisitos adicionales pero ninguno podrá contradecir los mínimos establecidos en este artículo.
 
-Los parámetros numéricos de este artículo solo pueden modificarse mediante el procedimiento de reforma establecido en el artículo 79.
+Los parámetros numéricos de este artículo solo pueden modificarse mediante el procedimiento de reforma establecido en el artículo 85.
 
 ---
 
@@ -129,7 +131,7 @@ Los siguientes derechos son condiciones necesarias para el funcionamiento de los
 
 2. Información: Toda persona tiene derecho a acceder a información y a difundirla.
 
-3. Reunión y asociación política: Toda persona tiene derecho a reunirse y asociarse pacíficamente con fines políticos, incluyendo la organización necesaria para ejercer los mecanismos de revocación (artículos 26 y 27), anulación popular (artículo 57) e iniciativa de reforma (artículo 81).
+3. Reunión y asociación política: Toda persona tiene derecho a reunirse y asociarse pacíficamente con fines políticos, incluyendo la organización necesaria para ejercer los mecanismos de revocación (artículos 26 y 27), anulación popular (artículo 57) e iniciativa de reforma (artículo 87).
 
 4. Integridad personal: Ninguna persona puede ser sometida a daño físico por razón de su actividad política o su ejercicio del voto.
 
@@ -151,9 +153,9 @@ Solo los ciudadanos pueden tener derecho a voto, y todo ciudadano que alcance la
 
 Solo los ciudadanos con derecho a voto pueden ser elegidos ó nombrados para los siguientes cargos: representantes y suplentes del Poder Legislativo; Presidente, Vicepresidente y ministros del Poder Ejecutivo; y magistrados del Tribunal Supremo. Además, no podrá ser elegido ni nombrado para ninguno de ellos quien haya superado la edad máxima de este artículo en la fecha de la elección ó del nombramiento, ni quien esté inhabilitado conforme al artículo 11.
 
-La edad de voto es de 18 años por defecto. Este valor puede ajustarse entre 18 y 25 años mediante consenso de Nivel N5 del Poder Legislativo. Los límites de este rango solo pueden modificarse mediante el procedimiento de reforma establecido en el artículo 79.
+La edad de voto es de 18 años por defecto. Este valor puede ajustarse entre 18 y 25 años mediante consenso de Nivel N5 del Poder Legislativo. Los límites de este rango solo pueden modificarse mediante el procedimiento de reforma establecido en el artículo 85.
 
-La edad máxima para esos cargos es de 63 años por defecto. Este valor puede elevarse mediante consenso de Nivel N5 del Poder Legislativo, pero nunca reducirse por debajo de 63 años. Este límite inferior solo puede modificarse mediante el procedimiento de reforma establecido en el artículo 79.
+La edad máxima para esos cargos es de 63 años por defecto. Este valor puede elevarse mediante consenso de Nivel N5 del Poder Legislativo, pero nunca reducirse por debajo de 63 años. Este límite inferior solo puede modificarse mediante el procedimiento de reforma establecido en el artículo 85.
 
 ---
 
@@ -203,7 +205,7 @@ Toda pena de prisión, de trabajo forzado ó de multa tendrá un mínimo y un m�
 
 Por defecto, el mínimo y el máximo de cada pena deberán fijarse durante el Proceso de Arranque mediante consenso de Nivel N3, y fuera de él solo podrán modificarse mediante consenso de Nivel N5. El artículo que establece la pena podrá indicar otros niveles, que prevalecerán sobre los de esta regla por defecto.
 
-Sin embargo, el mínimo y el máximo de una pena deberán mantenerse siempre dentro de los límites que los propios artículos de esta Constitución les imponen. Esos límites solo podrán modificarse mediante el procedimiento del artículo 79, salvo que el artículo que los impone establezca otro.
+Sin embargo, el mínimo y el máximo de una pena deberán mantenerse siempre dentro de los límites que los propios artículos de esta Constitución les imponen. Esos límites solo podrán modificarse mediante el procedimiento del artículo 85, salvo que el artículo que los impone establezca otro.
 
 ---
 
@@ -212,8 +214,8 @@ Sin embargo, el mínimo y el máximo de una pena deberán mantenerse siempre den
 <!-- TODO ARG PARTE 2 (7/11/2026): argumentar por qué N4 en este caso. Más ó menos: porque es un límite entendible, 3 de 4 tienen ya la fuerza absoluta, y en situaciones tan probablemente bélicas como esta es mejor no dejarlas a una minoría.
 
 TODO 2: prohinir a un terrotirio es un sintentido, prohibi a  ciudadnos o indiviuo el deerecho a inical el proceso etc ya en cada caso conforme al procedicmiento que eliga como final, ahroa de moemnto esta AI generated -->
-Queda prohibido impedir por ley a cualquier territorio de la nación el ejercicio del derecho a iniciar un procedimiento de secesión conforme a los artículos 82 a 86, a cualquier territorio exterior el de iniciar un procedimiento de unión integrante conforme a los artículos 87 a 89, y al pueblo el de iniciar un procedimiento de unión desintegrante a otro Estado conforme a los artículos 90 a 92. Toda ley que regule ó afecte a estos procedimientos requiere, para su aprobación ó derogación, consenso de Nivel N4; durante el Proceso de Arranque, de Nivel N2. Sin embargo, bajo ninguna circunstancia pueden prohibirse ni suprimirse.
-<!-- TODO (26/12/2026): este artículo dice que no puede impedirse "a cualquier territorio exterior" iniciar una unión integrante; desde la reescritura del artículo 87 la inician un ciudadano de la nación y la autoridad del otro Estado. Cuadrar la frase. -->
+Queda prohibido impedir por ley a cualquier territorio de la nación el ejercicio del derecho a iniciar un procedimiento de secesión conforme a los artículos 88 a 92, a cualquier territorio exterior el de iniciar un procedimiento de unión integrante conforme a los artículos 93 a 95, y al pueblo el de iniciar un procedimiento de unión desintegrante a otro Estado conforme a los artículos 96 a 98. Toda ley que regule ó afecte a estos procedimientos requiere, para su aprobación ó derogación, consenso de Nivel N4; durante el Proceso de Arranque, de Nivel N2. Sin embargo, bajo ninguna circunstancia pueden prohibirse ni suprimirse.
+<!-- TODO (26/12/2026): este artículo dice que no puede impedirse "a cualquier territorio exterior" iniciar una unión integrante; desde la reescritura del artículo 93 la inician un ciudadano de la nación y la autoridad del otro Estado. Cuadrar la frase. -->
 
 ---
 
@@ -241,7 +243,7 @@ Si existe financiación pública para campañas electorales, su cuantía deberá
 El Estado no podrá financiar ni subvencionar a los partidos políticos, ni a ninguna otra organización que aspire a ocupar cargos del Estado ó que tenga entre sus fines movilizar a la población para exigirle algo al Estado.
 
 Quien, desde un cargo público, ordene ó apruebe una financiación que incumpla estas reglas será condenado a pena de prisión, cuyo mínimo no podrá ser inferior a 3.650 días (10 años), y quedará inhabilitado permanentemente para ejercer cualquier cargo público.
-<!-- TODO (26/12/2026): "desde un cargo público" incluye a los legisladores; decidir si esta pena debe seguir la regla de las penas a legisladores del artículo 80, con el mínimo y el máximo escritos aquí. -->
+<!-- TODO (26/12/2026): "desde un cargo público" incluye a los legisladores; decidir si esta pena debe seguir la regla de las penas a legisladores del artículo 86, con el mínimo y el máximo escritos aquí. -->
 
 - Financiación privada:
 
@@ -356,12 +358,12 @@ El algoritmo establecido en este artículo puede sustituirse ó modificarse medi
 Los distritos electorales deben actualizarse cada 21 años mediante el algoritmo de delimitación del artículo 19, respetando las restricciones del artículo 18. Las especificaciones completas del algoritmo deben establecerse en esta Constitución y ser públicas y auditables. Cada actualización periódica debe aplicar el algoritmo del artículo 19 vigente en el momento en que corresponde realizarla; una modificación del algoritmo no puede provocar ninguna delimitación nueva hasta la siguiente actualización, salvo la actualización por iniciativa popular, que surte efecto conforme al artículo 21.
 
 La actualización periódica debe ser ejecutada por una comisión de representantes del Poder Legislativo. La comisión tiene 5 miembros por defecto; este número puede fijarse entre 5 y 10 mediante consenso de Nivel N3. Los miembros deben elegirse por sorteo aleatorio entre todos los representantes 3 años antes de la fecha de actualización. Si un miembro de la comisión es revocado por su distrito mientras forma parte de ella, pierde el puesto y su sustituto debe elegirse por el mismo sorteo al día siguiente de la revocación. Si cualquiera de estos sorteos no se realiza a tiempo, quien ó quienes coordinen la cámara de representantes incurren en una multa con un mínimo del 30% de su salario de ese año.
-<!-- TODO (26/12/2026): pena a miembros del Poder Legislativo. El artículo debe escribir él mismo el mínimo y el máximo (artículo 80); falta que el autor fije el máximo. -->
+<!-- TODO (26/12/2026): pena a miembros del Poder Legislativo. El artículo debe escribir él mismo el mínimo y el máximo (artículo 86); falta que el autor fije el máximo. -->
 
 La comisión debe presentar su propuesta de delimitación 1 año antes de la fecha de actualización. Desde esa primera presentación, el Poder Legislativo dispone de un máximo de 45 días para ratificar una propuesta mediante consenso de Nivel N1; debe votar cada propuesta en un plazo máximo de 1 mes desde su presentación, con prioridad absoluta sobre cualquier otra tramitación, y, si la rechaza, la comisión podrá presentar otra, siguiendo el mismo algoritmo con datos corregidos ó actualizados, sin límite de propuestas dentro de esos 45 días. Si al terminar los 45 días no hay ninguna propuesta ratificada, debe mantenerse la distribución de distritos vigente hasta la siguiente actualización programada. Si hay una delimitación ratificada, entra en vigor en las primeras elecciones generales posteriores a su ratificación.
 
 No votar una propuesta en el plazo de 1 mes desde su presentación conlleva, para todos los representantes del Poder Legislativo, una multa con un mínimo del 30% de su salario anual. No presentar la primera propuesta 1 año antes de la fecha de actualización conlleva, para los miembros de la comisión, una multa con un mínimo del 30% de su salario anual como representantes.
-<!-- TODO (26/12/2026): pena a miembros del Poder Legislativo. El artículo debe escribir él mismo el mínimo y el máximo (artículo 80); falta que el autor fije el máximo. -->
+<!-- TODO (26/12/2026): pena a miembros del Poder Legislativo. El artículo debe escribir él mismo el mínimo y el máximo (artículo 86); falta que el autor fije el máximo. -->
 
 ---
 
@@ -485,7 +487,7 @@ La recogida de firmas se rige por el artículo 16 con los siguientes parámetros
 - Plazo máximo para tramitar el anuncio y la presentación de firmas: 1 día, bajo pena de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año) ni su máximo superior a 730 días (2 años), para la autoridad ante la que se presenten.
 - Plazo máximo de verificación: 14 días desde la presentación, bajo pena de multa con un mínimo del 25% de un salario anual para todas las autoridades competentes en el procedimiento, incluidos el representante del distrito y sus suplentes.
 - Colaboración del representante: el representante del distrito y sus suplentes pueden colaborar en la verificación, pero no pueden tramitar el anuncio ni la presentación ni certificar el resultado.
-<!-- TODO (26/12/2026): pena a miembros del Poder Legislativo. El artículo debe escribir él mismo el mínimo y el máximo (artículo 80); falta que el autor fije el máximo. Esta multa alcanza también a las demás autoridades del procedimiento, que no son legisladores. -->
+<!-- TODO (26/12/2026): pena a miembros del Poder Legislativo. El artículo debe escribir él mismo el mínimo y el máximo (artículo 86); falta que el autor fije el máximo. Esta multa alcanza también a las demás autoridades del procedimiento, que no son legisladores. -->
 
 - Votación:
 
@@ -541,7 +543,7 @@ Mientras dure la elección y hasta que el Presidente electo tome posesión, quie
 
 Si el Presidente electo fallece, renuncia ó es declarado incapaz antes de tomar posesión, la elección debe repetirse 14 días después. Estos 14 días están compuestos por una semana de campaña electoral y una semana de reflexión conforme al artículo 15.
 
-Si una elección presidencial no se celebra en su plazo, quien ejerza la Presidencia se considera usurpador del cargo y será condenado a pena de prisión, cuyo mínimo no podrá ser inferior a 5.475 días (15 años). La única excepción es que la elección esté pospuesta por imposibilidad física objetiva durante un estado de excepción, conforme al artículo 73.
+Si una elección presidencial no se celebra en su plazo, quien ejerza la Presidencia se considera usurpador del cargo y será condenado a pena de prisión, cuyo mínimo no podrá ser inferior a 5.475 días (15 años). La única excepción es que la elección esté pospuesta por imposibilidad física objetiva durante un estado de excepción, conforme al artículo 79.
 <!-- TODO (26/12/2026): las penas de este artículo solo tienen escrito el mínimo que no se puede rebajar; decidir si alguna necesita también un máximo que no se pueda superar (artículo 12). -->
 
 ---
@@ -589,7 +591,7 @@ Los poderes Legislativo, Ejecutivo y Judicial deberán ser independientes entre 
 
 Ninguna persona puede ejercer simultáneamente más de un cargo público entre los establecidos en esta Constitución. La aceptación de un nuevo cargo implica la renuncia automática al anterior.
 
-La financiación de cada poder debe ser la descrita en los artículos del 41 al 43 incluidos y 59 de esta Constitución.
+La financiación de cada poder debe ser la descrita en los artículos del 41 al 43 incluidos y 61 de esta Constitución.
 
 ---
 
@@ -601,7 +603,7 @@ La financiación de cada poder debe ser la descrita en los artículos del 41 al 
 
 El Poder Legislativo se compone de una cámara única de representantes elegidos por distritos territoriales conforme al artículo 17. Los representantes son elegidos por mandato de 4 años y son revocables directamente por el pueblo de su distrito conforme a los artículos 26 y 27. Los mandatos de todos los representantes concluyen en la misma fecha, con independencia de cuándo fueron elegidos.
 
-Al concluir su mandato, por la causa que sea, el representante, y el suplente que haya ocupado el escaño, quedan obligados a residir en su distrito durante 4 años. Incumplirlo conlleva pena de prisión de entre 1.460 días (4 años) y 2.920 días (8 años), que se cumple en una prisión del distrito ó, si no la hay ó está a su capacidad máxima, en la del distrito más cercano que tenga capacidad. Los parámetros numéricos de este artículo pueden modificarse mediante consenso de Nivel N6, salvo la pena de prisión, que solo puede modificarse conforme al artículo 79.
+Al concluir su mandato, por la causa que sea, el representante, y el suplente que haya ocupado el escaño, quedan obligados a residir en su distrito durante 4 años. Incumplirlo conlleva pena de prisión de entre 1.460 días (4 años) y 2.920 días (8 años), que se cumple en una prisión del distrito ó, si no la hay ó está a su capacidad máxima, en la del distrito más cercano que tenga capacidad. Los parámetros numéricos de este artículo pueden modificarse mediante consenso de Nivel N6, salvo la pena de prisión, que solo puede modificarse conforme al artículo 85.
 
 ---
 
@@ -651,13 +653,13 @@ Los parámetros numéricos de este artículo pueden modificarse mediante consens
 El Presidente ejerce la totalidad del Poder Ejecutivo. Sus funciones incluyen:
 
 1. Jefatura del Estado.
-2. Defensa nacional y mando de las Fuerzas Armadas (artículo 61).
+2. Defensa nacional y mando de las Fuerzas Armadas (artículo 67).
 3. Relaciones exteriores y representación internacional.
-4. Declaración de estados de excepción (artículo 67).
+4. Declaración de estados de excepción (artículo 73).
 5. Política interior y coordinación gubernamental.
 6. Gestión del gasto público conforme al presupuesto aprobado por el Legislativo.
 7. Estructura y dirección de los ministerios.
-8. Declaración de guerra y decisiones militares establecidas en los artículos 62, 63 y 64.
+8. Declaración de guerra y decisiones militares establecidas en los artículos 68, 69 y 70.
 
 El Presidente puede delegar la preparación y propuesta de decisiones en los ministros nombrados conforme al artículo 40. Toda decisión del Poder Ejecutivo requiere la aprobación del Presidente para su ejecución.
 
@@ -667,7 +669,7 @@ El Presidente puede delegar la preparación y propuesta de decisiones en los min
 
 El Presidente nombra un Vicepresidente. Su mandato coincide con el del Presidente.
 
-Si el Presidente fallece, dimite o es declarado incapaz conforme al artículo 38, el Vicepresidente asume la Presidencia con carácter interino. Se convocan nuevas elecciones presidenciales en un plazo máximo de 45 días desde la asunción interina, salvo durante estados de excepción conforme al artículo 73. El Vicepresidente interino puede presentarse como candidato. Quien asuma la Presidencia interina queda sujeto a las mismas responsabilidades, obligaciones y consecuencias que el Presidente electo. Si las elecciones no se celebran dentro del plazo establecido, quien ocupe la Presidencia interina se considera usurpador del cargo, con todas las consecuencias legales aplicables.
+Si el Presidente fallece, dimite o es declarado incapaz conforme al artículo 38, el Vicepresidente asume la Presidencia con carácter interino. Se convocan nuevas elecciones presidenciales en un plazo máximo de 45 días desde la asunción interina, salvo durante estados de excepción conforme al artículo 79. El Vicepresidente interino puede presentarse como candidato. Quien asuma la Presidencia interina queda sujeto a las mismas responsabilidades, obligaciones y consecuencias que el Presidente electo. Si las elecciones no se celebran dentro del plazo establecido, quien ocupe la Presidencia interina se considera usurpador del cargo, con todas las consecuencias legales aplicables.
 <!-- TODO (26/11/2026): el artículo 28 ya fija 15 años de prisión como mínimo para el usurpador en toda elección presidencial; poner aquí lo mismo donde dice "con todas las consecuencias legales aplicables". -->
 
 Si el Presidente es cesado mediante el mecanismo de autodestrucción mutua conforme al artículo 50, el Vicepresidente asume la Presidencia con carácter interino hasta la celebración de las nuevas elecciones. Durante este periodo, el Vicepresidente interino ejerce exclusivamente funciones de mantenimiento del orden institucional: no puede aprobar nuevos presupuestos, nombrar ni cesar ministros, ni iniciar nuevas políticas.
@@ -698,7 +700,8 @@ Durante el Proceso de Arranque, este límite puede modificarse con consenso de N
 
 ### Artículo 40: Ministerios - Nombramiento
 
-Los ministros son nombrados y cesados exclusivamente por el Presidente salvo que un ministro sea condenado mediante sentencia penal firme cuya pena incluya la pérdida del cargo. En ese caso, el cese es automático e independiente de la voluntad del Presidente. La inhabilitación permanente se rige por el artículo 11.
+Los ministros son nombrados y cesados exclusivamente por el Presidente salvo que un ministro sea condenado mediante sentencia penal firme cuya pena incluya la pérdida del cargo, ó sea destituido por el pueblo conforme al artículo 60. En ambos casos, el cese es automático e independiente de la voluntad del Presidente. La inhabilitación permanente se rige por el artículo 11.
+<!-- TODO (26/12/2026): una IA añadió aquí la segunda excepción, la destitución popular del artículo 60, y cambió "En ese caso" por "En ambos casos", porque el autor decidió que el pueblo pueda destituir a un ministro. Revisar la frase. La inhabilitación permanente sigue siendo solo la del artículo 11, por condena penal firme. -->
 
 ---
 
@@ -823,7 +826,7 @@ El Legislativo puede cesar al Presidente mediante votación de consenso N1. El P
 
 Los parámetros numéricos de este artículo pueden modificarse mediante consenso de Nivel N6. No son modificables durante el Proceso de Arranque, salvo el plazo de convocatoria de nuevas elecciones, que puede fijarse dentro del rango de 7 a 30 días mediante consenso de Nivel N1. Fuera del Arranque, el plazo puede ajustarse dentro de este rango mediante consenso de Nivel N4.
 
-El mecanismo de autodestrucción mutua no puede activarse durante un estado de excepción declarado conforme al artículo 67. Si se produce un estado de excepción durante el periodo entre la activación de la autodestrucción mutua y la celebración de las nuevas elecciones, el Legislativo disuelto se reconvoca exclusivamente para ejercer las funciones de control establecidas en los artículos del 70 al 75 incluidos. Fuera de estas funciones, el Legislativo permanece disuelto.
+El mecanismo de autodestrucción mutua no puede activarse durante un estado de excepción declarado conforme al artículo 73. Si se produce un estado de excepción durante el periodo entre la activación de la autodestrucción mutua y la celebración de las nuevas elecciones, el Legislativo disuelto se reconvoca exclusivamente para ejercer las funciones de control establecidas en los artículos del 76 al 81 incluidos. Fuera de estas funciones, el Legislativo permanece disuelto.
 
 ---
 
@@ -909,11 +912,11 @@ El juez que resuelva sobre la constitucionalidad de una ley asume responsabilida
 ### Artículo 56: Sanciones para Legisladores y Jueces
 
 Las sanciones concretas para legisladores y jueces de instancias inferiores al Tribunal Supremo se establecen durante el Proceso de Arranque mediante consenso de Nivel N3 y deben ser disuasorias. La pena para legisladores es una multa con un mínimo del 1.000% de su salario anual vigente en el momento de la sanción (10 años de salario), que se paga como deuda. Las sanciones por anulación popular ordinaria se establecen del mismo modo pero deben ser de menor gravedad que las de inconstitucionalidad.
-<!-- TODO (26/12/2026): artículo sin revisar. (1) Pena a miembros del Poder Legislativo: falta fijar el máximo (artículo 80). (2) La primera frase deja que las sanciones de legisladores y jueces se establezcan en el Arranque con N3, y eso choca con que las de los legisladores no dependan de un consenso de legisladores. (3) Falta decir la naturaleza de las sanciones de los jueces de instancias inferiores (artículo 12). (4) Se ha quitado "por defecto" de la sanción de los legisladores; en la parte 2 significaba "aplicable si el Arranque no define otra". -->
+<!-- TODO (26/12/2026): artículo sin revisar. (1) Pena a miembros del Poder Legislativo: falta fijar el máximo (artículo 86). (2) La primera frase deja que las sanciones de legisladores y jueces se establezcan en el Arranque con N3, y eso choca con que las de los legisladores no dependan de un consenso de legisladores. (3) Falta decir la naturaleza de las sanciones de los jueces de instancias inferiores (artículo 12). (4) Se ha quitado "por defecto" de la sanción de los legisladores; en la parte 2 significaba "aplicable si el Arranque no define otra". -->
 
 Si la sanción es económica, la multa solo puede ser pagada mediante capital obtenido del salario de trabajos personales del sancionado; no se admite el pago mediante inversiones, donaciones, venta de activos ni ningún otro medio distinto del trabajo personal.
 
-La modificación posterior de las sanciones a jueces requiere consenso de Nivel N5; la de las sanciones a legisladores solo puede hacerse conforme al artículo 79.
+La modificación posterior de las sanciones a jueces requiere consenso de Nivel N5; la de las sanciones a legisladores solo puede hacerse conforme al artículo 85.
 
 ---
 
@@ -953,7 +956,7 @@ Los parámetros numéricos de este artículo (3 meses de reflexión, 10% y 30% d
 
 El pueblo puede anular directamente decisiones legislativas conforme a este artículo, incluso las conformes a la Constitución. Ninguna ley, reglamento ni decisión de ningún poder del Estado podrá suprimir ni obstaculizar este derecho.
 
-El nivel de apoyo ciudadano requerido para anular una decisión corresponde al nivel de consenso mínimo requerido para dicha decisión: las decisiones de Nivel N1 se anulan con el apoyo del 51% del censo nacional, las de Nivel N2 con el 60%, y así sucesivamente conforme a los niveles N1 a N6 del artículo 2. Como única excepción a esta regla, la legislación que desarrolle los supuestos concretos de los estados de excepción conforme al artículo 68 podrá anularse con el apoyo del 51% del censo nacional, independientemente del nivel de consenso con el que fue aprobada.
+El nivel de apoyo ciudadano requerido para anular una decisión corresponde al nivel de consenso mínimo requerido para dicha decisión: las decisiones de Nivel N1 se anulan con el apoyo del 51% del censo nacional, las de Nivel N2 con el 60%, y así sucesivamente conforme a los niveles N1 a N6 del artículo 2. Como única excepción a esta regla, la legislación que desarrolle los supuestos concretos de los estados de excepción conforme al artículo 74 podrá anularse con el apoyo del 51% del censo nacional, independientemente del nivel de consenso con el que fue aprobada.
 
 - Iniciativa:
 
@@ -986,14 +989,100 @@ Contra una misma decisión no puede haber más de un procedimiento en curso, ni 
 
 - Protección de Parámetros:
 
-Los parámetros numéricos de este artículo solo pueden modificarse mediante el procedimiento de reforma establecido en el artículo 79.
+Los parámetros numéricos de este artículo solo pueden modificarse mediante el procedimiento de reforma establecido en el artículo 85.
+
+---
+
+### Artículo 59: Anulación Popular de Decisiones Administrativas [AI GENERATED, REVISAR]
+
+El pueblo podrá anular directamente cualquier decisión administrativa conforme a este artículo, incluso las conformes a la Constitución y a la ley. Ninguna ley, reglamento ni decisión de ningún poder del Estado podrá suprimir ni obstaculizar este derecho.
+
+Es decisión administrativa toda decisión del Poder Ejecutivo y de cualquier organismo ó entidad pública, incluida la entidad monetaria del artículo 63. No lo son las decisiones del Poder Legislativo ni las decisiones judiciales.
+<!-- TODO (26/12/2026): el autor habló de "cualquier entidad ú organización estatal" y de anular "la medida que ha tomado". Se ha llamado "decisión administrativa" a toda decisión que no sea legislativa ni judicial, porque esas dos ya tienen su anulación en los artículos 57 y 58. Confirmar el nombre y el alcance. Falta decidir si quedan fuera algunas decisiones: las militares del Presidente (artículos 67 a 70), las de un estado de excepción, las que solo ejecutan una ley ó una sentencia, y los actos de gobierno interno del Poder Judicial. -->
+
+Una decisión administrativa quedará anulada con el apoyo del 51% del censo nacional, salvo que otro artículo de esta Constitución fije un apoyo distinto para una clase de decisiones.
+<!-- TODO (26/12/2026): el autor dijo "por defecto… un 51% a favor en referéndum". Se ha escrito sobre el censo nacional, como en los artículos 57 y 58; si debe ser sobre los votos válidos, cambiarlo aquí y en el artículo 60. El 51% coincide con el Nivel N1 que necesita el Poder Legislativo para una ley ordinaria (artículo 34). El único apoyo distinto que hay hoy es el del artículo 66, para las decisiones de la entidad monetaria. Falta decidir qué censo vota cuando la decisión es de un organismo de una parte del territorio: la Constitución solo tiene la nación y los distritos. Falta decidir también quién puede cambiar ese 51% y con qué nivel. -->
+
+- Iniciativa:
+
+Cualquier ciudadano con derecho a voto, de manera individual, podrá iniciar un procedimiento de anulación.
+
+Cada procedimiento se referirá a una sola decisión administrativa. Cada ciudadano podrá iniciar un procedimiento una vez cada 4 meses.
+
+La recogida de firmas se regirá por el artículo 16 con los siguientes parámetros.
+
+- Autoridad competente: cualquier juez. Solo en ausencia de jueces, el miembro de mayor rango del cuerpo policial y, en su ausencia, el siguiente en orden decreciente de rango.
+- Documento exigible a quien anuncia: el que acredite que es ciudadano con derecho a voto, además de la identificación de la decisión que se pretende anular.
+- Umbral de firmas requeridas para la aceptación: el 10% del censo nacional.
+- Plazo máximo de recogida: 62 días desde el anuncio.
+- Plazo para volver a presentar un anuncio rechazado: 2 horas.
+- Plazo máximo para tramitar el anuncio y la presentación de firmas: 1 día, bajo pena de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año) ni su máximo superior a 730 días (2 años), para la autoridad ante la que se presenten. Una misma autoridad no estará obligada a tramitar más de 2 anuncios por día.
+- Plazo máximo de verificación: 14 días desde la presentación, bajo pena de multa, cuyo mínimo no podrá ser inferior al 25% de un salario anual, para todas las autoridades competentes en el procedimiento.
+<!-- TODO (26/12/2026): la iniciativa, la lista de parámetros, la votación y el periodo de reflexión están copiados del artículo 58, con sus plazos y sus penas, para no remitir a él. Confirmar que son esos. La multa solo tiene escrito el mínimo que no se puede rebajar; decidir si necesita también un máximo (artículo 12). -->
+
+- Votación:
+
+Una vez convocada, la votación estará abierta a todo ciudadano con derecho a voto. El proceso completo, desde la convocatoria formal de la votación hasta el resultado, no podrá superar las 2 semanas de duración.
+
+- Efecto:
+
+Si los votos favorables alcanzan el apoyo del censo nacional que corresponda conforme a este artículo, la decisión quedará anulada.
+<!-- TODO (26/12/2026): falta decidir qué pasa con lo que la decisión ya hizo antes de ser anulada, y si quien la tomó puede volver a tomar otra igual al día siguiente; el artículo 58 tampoco lo dice. A diferencia de los artículos 57 y 58, aquí la anulación no lleva sanción para quien tomó la decisión (artículo 56): el autor no la ha pedido. -->
+
+- Periodo de Reflexión:
+
+Contra una misma decisión no podrá haber más de un procedimiento en curso, ni iniciarse uno nuevo hasta transcurridos 4 meses desde el resultado del anterior.
+<!-- TODO (26/12/2026): este artículo no es pétreo ni tiene cláusula de configurabilidad; el artículo 58, del que copia el procedimiento, es pétreo y sus parámetros solo cambian por reforma pétrea. Decidirlo. -->
+
+---
+
+### Artículo 60: Destitución Popular de Cargos Públicos [AI GENERATED, REVISAR]
+
+El pueblo podrá destituir directamente, conforme a este artículo, a cualquier persona que ejerza un cargo público por nombramiento. Ninguna ley, reglamento ni decisión de ningún poder del Estado podrá suprimir ni obstaculizar este derecho.
+
+No podrán ser destituidos por este procedimiento el Presidente, quien ejerza la Presidencia con carácter interino, los representantes del Poder Legislativo, ni los jueces y magistrados.
+<!-- TODO (26/12/2026): el autor dijo "excluyendo los que gestiona específicamente la Constitución, el diputado de distrito, el presidente, etc.", y que a los ministros sí. Se han excluido el Presidente y los representantes, que son electos y tienen sus propios mecanismos (artículos 26, 27, 50 y 52), y además el Presidente interino y los jueces y magistrados, por la independencia del artículo 43 y porque sus decisiones ya se anulan por el artículo 57. Quedan incluidos el Vicepresidente (artículo 37), los ministros (artículo 40), los jefes de rama de las Fuerzas Armadas (artículo 72) y quienes dirijan la entidad monetaria (artículo 64). Confirmar la lista. Falta decidir si "cargo público por nombramiento" alcanza a todo empleado público ó solo a quien dirige un organismo; se ha dejado general, confiando en que el 10% de firmas del censo nacional filtre los casos pequeños. -->
+
+La destitución requerirá el apoyo del 51% del censo nacional, salvo que otro artículo de esta Constitución fije un apoyo distinto para un cargo.
+<!-- TODO (26/12/2026): mismo 51% por defecto que en el artículo 59, también sobre el censo nacional. El único apoyo distinto que hay hoy es el del artículo 64, para quienes dirijan la entidad monetaria. A los jefes de rama de las Fuerzas Armadas el Poder Legislativo solo puede revocarlos con Nivel N4 (artículo 72) y aquí el pueblo puede con el 51%: decidir si se iguala. Falta decidir qué censo vota cuando el cargo es de una parte del territorio. -->
+
+- Iniciativa:
+
+Cualquier ciudadano con derecho a voto, de manera individual, podrá iniciar un procedimiento de destitución.
+
+Cada procedimiento se referirá a una sola persona y a un solo cargo. Cada ciudadano podrá iniciar un procedimiento una vez cada 4 meses.
+
+La recogida de firmas se regirá por el artículo 16 con los siguientes parámetros.
+
+- Autoridad competente: cualquier juez. Solo en ausencia de jueces, el miembro de mayor rango del cuerpo policial y, en su ausencia, el siguiente en orden decreciente de rango.
+- Documento exigible a quien anuncia: el que acredite que es ciudadano con derecho a voto, además de la identificación de la persona y del cargo.
+- Umbral de firmas requeridas para la aceptación: el 10% del censo nacional.
+- Plazo máximo de recogida: 62 días desde el anuncio.
+- Plazo para volver a presentar un anuncio rechazado: 2 horas.
+- Plazo máximo para tramitar el anuncio y la presentación de firmas: 1 día, bajo pena de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año) ni su máximo superior a 730 días (2 años), para la autoridad ante la que se presenten. Una misma autoridad no estará obligada a tramitar más de 2 anuncios por día.
+- Plazo máximo de verificación: 14 días desde la presentación, bajo pena de multa, cuyo mínimo no podrá ser inferior al 25% de un salario anual, para todas las autoridades competentes en el procedimiento.
+<!-- TODO (26/12/2026): la iniciativa, la lista de parámetros, la votación y el periodo de reflexión están copiados del artículo 58, con sus plazos y sus penas, para no remitir a él. Confirmar que son esos. La multa solo tiene escrito el mínimo que no se puede rebajar; decidir si necesita también un máximo (artículo 12). -->
+
+- Votación:
+
+Una vez convocada, la votación estará abierta a todo ciudadano con derecho a voto. El proceso completo, desde la convocatoria formal de la votación hasta el resultado, no podrá superar las 2 semanas de duración.
+
+- Efecto:
+
+Si los votos favorables alcanzan el apoyo del censo nacional que corresponda conforme a este artículo, la persona quedará destituida de ese cargo. Quien tenga la facultad de nombrar para ese cargo deberá nombrar a otra persona. La persona destituida no podrá volver a ser nombrada para ese cargo.
+<!-- TODO (26/12/2026): el autor dijo "que lo destituyan y que tengan que poner otro". Se ha añadido que la persona destituida no pueda volver a ser nombrada para ese cargo, para que el nombramiento no se repita al día siguiente, como hace el artículo 72 con los jefes de rama; falta decidir durante cuánto tiempo y si alcanza a otros cargos. Falta decidir también el plazo para nombrar a otra persona y quién ejerce el cargo mientras tanto. -->
+
+- Periodo de Reflexión:
+
+Contra una misma persona en un mismo cargo no podrá haber más de un procedimiento en curso, ni iniciarse uno nuevo hasta transcurridos 4 meses desde el resultado del anterior.
+<!-- TODO (26/12/2026): este artículo no es pétreo ni tiene cláusula de configurabilidad. Decidirlo. Por este artículo se ha añadido una excepción en el artículo 40, que decía que a los ministros los cesa exclusivamente el Presidente. -->
 
 ---
 ---
 
 ## SUBTÍTULO 7: CONTROL FISCAL Y TRANSPARENCIA
 
-### Artículo 59: Transparencia Presupuestaria
+### Artículo 61: Transparencia Presupuestaria
 
 Todos los presupuestos públicos se publican en un sistema público auditable. La publicación incluye:
 
@@ -1002,11 +1091,11 @@ Todos los presupuestos públicos se publican en un sistema público auditable. L
 3. Comparación entre presupuestado y ejecutado.
 4. Justificación de desviaciones significativas.
 
-Cualquier ciudadano o persona con residencia fiscal en el país puede consultar esta información gratuitamente. La transparencia presupuestaria no admite excepciones salvo las establecidas expresamente en el artículo 65.
+Cualquier ciudadano o persona con residencia fiscal en el país puede consultar esta información gratuitamente. La transparencia presupuestaria no admite excepciones salvo las establecidas expresamente en el artículo 71.
 
 ---
 
-### Artículo 60: Auditoría Pública
+### Artículo 62: Auditoría Pública
 
 Cualquier ciudadano tiene derecho a auditar los datos públicos registrados en los sistemas establecidos en esta Constitución. El Estado debe proporcionar un proceso de consulta accesible, gratuito y comprensible. Como máximo 30 días después de la consulta, la información solicitada debe haber llegado al ciudadano. El incumplimiento de este plazo siempre habilitará al solicitante a recurrir ante el Poder Judicial.
 
@@ -1014,23 +1103,79 @@ Cualquier ciudadano tiene derecho a auditar los datos públicos registrados en l
 
 ---
 
-## SUBTÍTULO 8: FUERZAS ARMADAS
+## SUBTÍTULO 8: ORGANISMOS MONETARIOS
 
-### Artículo 61: Comandante en Jefe
+### Artículo 63: Entidad Monetaria - Principio y Alcance [AI GENERATED, REVISAR]
 
-El Presidente de la República es el Comandante en Jefe de las Fuerzas Armadas. Ejerce el mando operativo directo de todas las ramas militares. Este mando está sujeto a los límites constitucionales establecidos en los artículos del 62 al 66 incluidos.
+Es entidad monetaria toda entidad pública, sea cual sea su nombre ó su forma, que regule la masa monetaria en circulación ó los tipos de interés. Este subtítulo se aplicará siempre que exista una entidad monetaria.
+<!-- TODO (26/12/2026): el autor lo planteó en condicional: "en el caso de que exista una organización que regule y controle la masa monetaria en circulación y los tipos de interés", porque la nación puede no tener soberanía monetaria y porque no tiene por qué ser un banco central. Falta decidir si la Constitución debe decir algo sobre tener ó ceder la moneda propia, por ejemplo al entrar en una unión monetaria. -->
+
+Una entidad monetaria solo podrá crearse, modificarse ó suprimirse por ley. Toda ley que regule ó afecte a una entidad monetaria requerirá, para su aprobación ó derogación, consenso de Nivel N4; durante el Proceso de Arranque, de Nivel N2.
+<!-- TODO (26/12/2026): el autor no ha dicho cómo se crea la entidad ni con qué nivel se aprueban sus leyes; dijo que crear dinero "requiere de un consenso" y que "tiene que pasar por el Legislativo". Se ha supuesto N4, y N2 en el Arranque, con la misma frase que usan los artículos 16 y 88. Motivo: es el mismo nivel del artículo 66, y con un nivel menor el Poder Legislativo podría imponer una decisión a la entidad cambiando la ley de límites en vez de usar el artículo 66. Además, una ley de N4 solo la anula el pueblo con el 75% del censo nacional (artículo 58), que encaja con el "referéndum con fuerte apoyo" que pidió para lo monetario. Confirmar. -->
+
+El Poder Ejecutivo no podrá regular la masa monetaria en circulación ni los tipos de interés, ni dar órdenes ó instrucciones a la entidad monetaria.
+
+La entidad monetaria decidirá con libertad dentro de los límites del artículo 65, y solo deberá ejecutar una decisión ajena cuando se le imponga conforme al artículo 66.
 
 ---
 
-### Artículo 62: Declaración de Guerra
+### Artículo 64: Entidad Monetaria - Dirección y Requisitos [AI GENERATED, REVISAR]
 
-La declaración de guerra es propuesta por el Presidente y requiere la aprobación del Poder Legislativo mediante consenso de Nivel N5. La defensa inmediata ante ataque o invasión no requiere declaración de guerra previa (artículo 63). La declaración de guerra puede revocarse por iniciativa del Presidente o del Poder Legislativo, siempre que el territorio nacional no se encuentre bajo ataque. En ambos casos, la revocación requiere la aprobación del Poder Legislativo mediante consenso de Nivel N3.
+Quienes dirijan la entidad monetaria deberán acreditar conocimiento técnico en materia monetaria. La ley fijará qué conocimiento se exige y cómo se acredita, y la acreditación de cada persona deberá constar en un registro público.
+<!-- TODO (26/12/2026): el autor dijo que esto "es una ciencia, y eso justifica el requerimiento de un conocimiento base y una técnica". No ha dicho qué conocimiento ni quién lo comprueba; se ha dejado a la ley, que por el artículo 63 requiere N4. Para los jueces, el artículo 46 fija titulación y examen. La ley fijará también cuántas personas dirigen la entidad y cuánto dura su mandato: el autor no lo ha dicho y no se ha rellenado. -->
+
+Quienes dirijan la entidad monetaria serán nombrados por el Poder Legislativo mediante consenso de Nivel N3. Solo podrán ser cesados por el Poder Legislativo mediante consenso de Nivel N4, ó destituidos por el pueblo conforme al artículo 60 con el apoyo del 75% del censo nacional.
+<!-- TODO (26/12/2026): el autor no ha dicho quién nombra ni quién cesa; solo que "el Ejecutivo ni pincha ni corta" y que el Legislativo "algo tiene que pinchar y cortar". Se ha supuesto que nombra el Poder Legislativo con N3 y que cesa con N4, más difícil que nombrar para que la entidad tenga la "libertad de operación" que pidió; el N4 es el mismo con el que el Legislativo revoca a un jefe militar (artículo 72). Para la destitución popular se ha puesto el 75% del censo nacional en vez del 51% por defecto, igual que el nivel que necesita el Legislativo. Debe decidir los tres números. -->
+
+El Presidente, el Vicepresidente, los ministros y las personas nombradas por ellos no podrán proponer, nombrar ni cesar a quienes dirijan la entidad monetaria.
 
 ---
 
-### Artículo 63: Operaciones Militares sin Declaración de Guerra
+### Artículo 65: Entidad Monetaria - Límites del Legislativo [AI GENERATED, REVISAR]
 
-1. Defensa del territorio nacional ante ataque armado actual o inminente: El Presidente puede y debe ordenar la defensa inmediata sin aprobación previa del Legislativo. El Presidente debe notificar al Legislativo inmediatamente tras ordenar la defensa. Ordenar una defensa sin que exista ataque real constituye un acto de igual gravedad que los descritos en el artículo 64 y se castiga conforme al mismo.
+El Poder Legislativo deberá fijar por ley el mínimo y el máximo de los tipos de interés, y el mínimo y el máximo de la masa monetaria en circulación. La ley deberá decir cómo se mide la masa monetaria en circulación.
+<!-- TODO (26/12/2026): el autor dijo para los tipos de interés "un mínimo y un máximo", y para la masa monetaria "una cantidad de dinero en circulación emitido que se tenga que pasar por el Parlamento", que es "algo medible y por ende controlable". Se ha escrito mínimo y máximo para las dos, y que la ley diga cómo se mide. Esa ley requiere N4 por el artículo 63. -->
+
+La entidad monetaria no podrá fijar un tipo de interés fuera de esos límites ni llevar la masa monetaria en circulación fuera de ellos. Mientras la ley no los haya fijado, no podrá modificar los tipos de interés ni la masa monetaria en circulación.
+<!-- TODO (26/12/2026): la segunda frase no la ha dicho el autor; se ha añadido para que una entidad sin límites fijados no pueda operar. Confirmar. -->
+
+La entidad monetaria no podrá entregar moneda al Estado, prestarle ni comprar su deuda, salvo para ejecutar una decisión impuesta conforme al artículo 66.
+<!-- TODO (26/12/2026): esta regla no la ha dictado el autor. Se ha deducido de que el Ejecutivo "es un manager del dinero, no un dios del dinero" y de que solo el Legislativo, con consenso alto, puede decidir imprimir: sin ella, el Ejecutivo recibiría dinero recién creado pidiéndoselo prestado a la entidad. Confirmar. Ojo: la deuda del Estado no está regulada en ningún artículo. El autor creía que iba con los presupuestos (artículos 33 y 42), pero ni "deuda" ni "déficit" están escritos: nada dice quién puede endeudar al Estado ni hasta cuánto. -->
+
+Toda decisión de la entidad monetaria sobre los tipos de interés ó sobre la masa monetaria en circulación deberá constar en un registro público, que indicará la cantidad de moneda creada ó retirada y a quién se entrega.
+<!-- TODO (26/12/2026): el registro no lo ha pedido el autor. Se ha añadido porque el pueblo no puede anular una decisión que no conoce (artículo 59), por la transparencia de los artículos 61 y 62, y porque dijo que crear masa monetaria "y distribuirla como te dé la gana" es decidir quién es rico y quién es pobre. Confirmar. -->
+
+---
+
+### Artículo 66: Decisión Monetaria del Poder Legislativo [AI GENERATED, REVISAR]
+
+El Poder Legislativo podrá, mediante consenso de Nivel N4, imponer a la entidad monetaria una decisión sobre los tipos de interés ó sobre la masa monetaria en circulación, ó anular una decisión que la entidad monetaria haya adoptado. La decisión impuesta deberá respetar los límites del artículo 65, y la entidad monetaria deberá ejecutarla.
+<!-- TODO (26/12/2026): el autor dijo que el Legislativo "debería ser capaz de sobreescribir su voluntad a la de la entidad, con un porcentaje de consenso alto", por ejemplo imprimir dinero aunque la entidad no quiera. No dijo qué nivel; se ha supuesto N4. Se ha añadido que la decisión impuesta respete los límites del artículo 65: como cambiarlos requiere el mismo N4, quien puede imponer puede también cambiarlos antes, y así nunca se crea moneda fuera de unos límites publicados. Confirmar las dos cosas. -->
+
+La anulación popular de una decisión de la entidad monetaria conforme al artículo 59 requerirá el apoyo del 75% del censo nacional.
+<!-- TODO (26/12/2026): el autor pidió para lo monetario "un referéndum con fuerte apoyo", porque es una cuestión técnica, y después dijo que por defecto las anulaciones populares requieren el 51%. Se ha puesto el 75% del censo nacional: es el porcentaje con el que el pueblo anula una decisión de Nivel N4 del Poder Legislativo (artículo 58), y N4 es lo que necesita el Legislativo para anular una decisión de la entidad. Debe decidir si se queda así ó en el 51% por defecto. -->
+
+---
+
+---
+
+## SUBTÍTULO 9: FUERZAS ARMADAS
+
+### Artículo 67: Comandante en Jefe
+
+El Presidente de la República es el Comandante en Jefe de las Fuerzas Armadas. Ejerce el mando operativo directo de todas las ramas militares. Este mando está sujeto a los límites constitucionales establecidos en los artículos del 68 al 72 incluidos.
+
+---
+
+### Artículo 68: Declaración de Guerra
+
+La declaración de guerra es propuesta por el Presidente y requiere la aprobación del Poder Legislativo mediante consenso de Nivel N5. La defensa inmediata ante ataque o invasión no requiere declaración de guerra previa (artículo 69). La declaración de guerra puede revocarse por iniciativa del Presidente o del Poder Legislativo, siempre que el territorio nacional no se encuentre bajo ataque. En ambos casos, la revocación requiere la aprobación del Poder Legislativo mediante consenso de Nivel N3.
+
+---
+
+### Artículo 69: Operaciones Militares sin Declaración de Guerra
+
+1. Defensa del territorio nacional ante ataque armado actual o inminente: El Presidente puede y debe ordenar la defensa inmediata sin aprobación previa del Legislativo. El Presidente debe notificar al Legislativo inmediatamente tras ordenar la defensa. Ordenar una defensa sin que exista ataque real constituye un acto de igual gravedad que los descritos en el artículo 70 y se castiga conforme al mismo.
 
 2. Rescate de ciudadanos en situación de peligro inmediato en el extranjero: El Presidente puede ordenar la operación sin aprobación previa del Legislativo. El Presidente debe notificar al Legislativo inmediatamente tras ordenar la operación. Si la operación se extiende más allá de 30 días e implica un uso significativo de fuerza, requiere ratificación legislativa con consenso de Nivel N3.
 
@@ -1038,7 +1183,7 @@ Los parámetros numéricos de este artículo (30 días, N3) pueden modificarse m
 
 ---
 
-### Artículo 64: Rendición de Cuentas por Operaciones Secretas
+### Artículo 70: Rendición de Cuentas por Operaciones Secretas
 
 El Presidente puede ordenar operaciones militares secretas sin aprobación legislativa previa. Si dicha operación resulta en:
 
@@ -1051,7 +1196,7 @@ El castigo por defecto puede modificarse durante el Proceso de Arranque mediante
 
 ---
 
-### Artículo 65: Presupuesto Militar
+### Artículo 71: Presupuesto Militar
 
 El presupuesto de las Fuerzas Armadas es aprobado anualmente por el Legislativo mediante el procedimiento ordinario de aprobación presupuestaria. Todo gasto militar se registra en un sistema público auditable, permitiendo auditoría ciudadana permanente.
 
@@ -1062,7 +1207,7 @@ Excepciones:
 
 ---
 
-### Artículo 66: Separación de Fuerzas
+### Artículo 72: Separación de Fuerzas
 
 Las Fuerzas Armadas se organizan en ramas separadas:
 
@@ -1078,18 +1223,18 @@ El Legislativo puede crear nuevas ramas mediante consenso de Nivel N3. Las tres 
 
 ---
 
-## SUBTÍTULO 9: ESTADOS DE EXCEPCIÓN
+## SUBTÍTULO 10: ESTADOS DE EXCEPCIÓN
 
-### Artículo 67: Estados de Excepción - Principio
+### Artículo 73: Estados de Excepción - Principio
 
-Los estados de excepción solo pueden declararse, conforme al artículo 68, ante crisis graves que no puedan gestionarse mediante medios ordinarios. Declarar un estado de excepción sin que exista crisis real constituye delito grave, sancionado con pena de prisión. El mínimo y el máximo de esta pena deberán fijarse durante el Proceso de Arranque mediante consenso de Nivel N2, y fuera de él solo podrán modificarse mediante consenso de Nivel N3. Por defecto existen tres tipos de estados de excepción, establecidos en el artículo 68. Todo estado de excepción está sujeto a los seis límites obligatorios establecidos en los artículos del 70 al 75 incluidos. Ninguna crisis, por grave que sea, autoriza la suspensión de estos seis límites.
-<!-- TODO (26/12/2026): artículo sin revisar. El número que había, 10 años de prisión por defecto, ha salido del texto y está apuntado en las anotaciones del artículo 12 de la parte 2. Decidir si esta pena necesita un mínimo que no se pueda rebajar, y si se mantienen sus niveles propios (N2 y N3), más bajos que los del artículo 12. Además, un tipo de estado de excepción lo declara el Legislativo (artículo 68): decidir si esta pena debe seguir la regla de las penas a legisladores del artículo 80. -->
+Los estados de excepción solo pueden declararse, conforme al artículo 74, ante crisis graves que no puedan gestionarse mediante medios ordinarios. Declarar un estado de excepción sin que exista crisis real constituye delito grave, sancionado con pena de prisión. El mínimo y el máximo de esta pena deberán fijarse durante el Proceso de Arranque mediante consenso de Nivel N2, y fuera de él solo podrán modificarse mediante consenso de Nivel N3. Por defecto existen tres tipos de estados de excepción, establecidos en el artículo 74. Todo estado de excepción está sujeto a los seis límites obligatorios establecidos en los artículos del 76 al 81 incluidos. Ninguna crisis, por grave que sea, autoriza la suspensión de estos seis límites.
+<!-- TODO (26/12/2026): artículo sin revisar. El número que había, 10 años de prisión por defecto, ha salido del texto y está apuntado en las anotaciones del artículo 12 de la parte 2. Decidir si esta pena necesita un mínimo que no se pueda rebajar, y si se mantienen sus niveles propios (N2 y N3), más bajos que los del artículo 12. Además, un tipo de estado de excepción lo declara el Legislativo (artículo 74): decidir si esta pena debe seguir la regla de las penas a legisladores del artículo 86. -->
 
 ---
 
-### Artículo 68: Tipos de Estados de Excepción
+### Artículo 74: Tipos de Estados de Excepción
 
-Se establecen tres tipos de estados de excepción, clasificados según el ámbito de la crisis. Cada tipo especifica los derechos restringibles temporalmente y en la zona afectada. Fuera de los derechos expresamente mencionados, todos los demás permanecen vigentes. Todos los poderes excepcionales cesan automáticamente con la finalización del estado de excepción, retornando toda situación al estado anterior. En todos los casos están sujetos a los seis límites de los artículos del 70 al 75 incluidos.
+Se establecen tres tipos de estados de excepción, clasificados según el ámbito de la crisis. Cada tipo especifica los derechos restringibles temporalmente y en la zona afectada. Fuera de los derechos expresamente mencionados, todos los demás permanecen vigentes. Todos los poderes excepcionales cesan automáticamente con la finalización del estado de excepción, retornando toda situación al estado anterior. En todos los casos están sujetos a los seis límites de los artículos del 76 al 81 incluidos.
 
 1. Ámbito Natural y Tecnológico:
 - Causas: Catástrofe natural, crisis sanitaria, desastre tecnológico (accidente nuclear, apagón de más de 48h de duración, vertido tóxico u otros de impacto equivalente en gravedad).
@@ -1111,9 +1256,9 @@ Se establecen tres tipos de estados de excepción, clasificados según el ámbit
 
 ---
 
-### Artículo 69: Configurabilidad de los Estados de Excepción
+### Artículo 75: Configurabilidad de los Estados de Excepción
 
-Todas las variables del artículo 68 se definen durante el Proceso de Arranque (Título VI) con consenso N1, salvo aquellas explícitamente excluidas.
+Todas las variables del artículo 74 se definen durante el Proceso de Arranque (Título VI) con consenso N1, salvo aquellas explícitamente excluidas.
 
 Tras el Arranque: la modificación de derechos restringibles requiere consenso de Nivel N4; la modificación de causas, declaración, poderes temporales y la creación de nuevos tipos de estado de excepción requiere consenso de Nivel N5. La legislación que desarrolle los supuestos concretos de cada causa requiere consenso de Nivel N3 para ser aprobada y está sujeta a la excepción de anulación popular establecida en el artículo 58.
 
@@ -1121,7 +1266,7 @@ La restricción de todos los derechos fundamentales a atacantes de la nación (�
 
 ---
 
-### Artículo 70: Límite 1 - Límite Temporal
+### Artículo 76: Límite 1 - Límite Temporal
 
 Por defecto, el estado de excepción finaliza cuando desaparece la condición que lo motivó. Si la condición desaparece, el estado de excepción cesa automáticamente e inmediatamente, sin necesidad de votación legislativa.
 
@@ -1137,42 +1282,42 @@ Si en cualquier renovación no se alcanza el consenso requerido, el estado de ex
 
 ---
 
-### Artículo 71: Límite 2 - Límite Territorial
+### Artículo 77: Límite 2 - Límite Territorial
 
 El estado de excepción solo puede aplicarse en la zona geográfica directamente afectada por la crisis que lo motiva. El resto del territorio nacional mantiene normalidad constitucional plena. Si la crisis es nacional en alcance, la declaración de estado de excepción aplica a todo el territorio nacional.
 
 ---
 
-### Artículo 72: Límite 3 - Límite Material y Prohibición de Decretos
+### Artículo 78: Límite 3 - Límite Material y Prohibición de Decretos
 
-Los poderes excepcionales están limitados a una lista cerrada específica para cada tipo de estado de excepción conforme al artículo 68. Esta lista se establece y modifica conforme a los niveles de consenso del artículo 69. Cualquier medida que exceda los poderes establecidos en la lista cerrada es nula de pleno derecho y constituye abuso de autoridad. En caso de abuso de autoridad, el Legislativo puede revocar el estado de excepción en cualquier momento mediante consenso de Nivel N1.
+Los poderes excepcionales están limitados a una lista cerrada específica para cada tipo de estado de excepción conforme al artículo 74. Esta lista se establece y modifica conforme a los niveles de consenso del artículo 75. Cualquier medida que exceda los poderes establecidos en la lista cerrada es nula de pleno derecho y constituye abuso de autoridad. En caso de abuso de autoridad, el Legislativo puede revocar el estado de excepción en cualquier momento mediante consenso de Nivel N1.
 
-El Poder Ejecutivo puede emitir decretos exclusivamente durante un estado de excepción declarado conforme al artículo 67. Fuera de un estado de excepción, los decretos están absolutamente prohibidos. Los decretos emitidos durante un estado de excepción son estrictamente temporales, cesan automáticamente con la finalización del estado de excepción, y bajo ningún concepto pueden anular o modificar ningún artículo de esta Constitución.
+El Poder Ejecutivo puede emitir decretos exclusivamente durante un estado de excepción declarado conforme al artículo 73. Fuera de un estado de excepción, los decretos están absolutamente prohibidos. Los decretos emitidos durante un estado de excepción son estrictamente temporales, cesan automáticamente con la finalización del estado de excepción, y bajo ningún concepto pueden anular o modificar ningún artículo de esta Constitución.
 
 ---
 
-### Artículo 73: Límite 4 - Control Parlamentario
+### Artículo 79: Límite 4 - Control Parlamentario
 
-Durante cualquier estado de excepción, el Poder Legislativo funciona con normalidad. El mecanismo de autodestrucción mutua (artículos 50 y 51) queda suspendido durante el estado de excepción. Las elecciones previstas se posponen únicamente en caso de imposibilidad física objetiva conforme al artículo 75. Esta suspensión aplica también al plazo de 45 días para nuevas elecciones presidenciales establecido en el artículo 37 (sucesión presidencial); mientras dure la suspensión, la penalización por usurpación del artículo 37 no es aplicable. El Poder Legislativo determina mediante consenso de Nivel N1 cuándo ha cesado la imposibilidad física objetiva. Una vez determinado, las elecciones se celebran en un plazo máximo de 45 días conforme al artículo 37 y la penalización por usurpación se reactiva.
+Durante cualquier estado de excepción, el Poder Legislativo funciona con normalidad. El mecanismo de autodestrucción mutua (artículos 50 y 51) queda suspendido durante el estado de excepción. Las elecciones previstas se posponen únicamente en caso de imposibilidad física objetiva conforme al artículo 81. Esta suspensión aplica también al plazo de 45 días para nuevas elecciones presidenciales establecido en el artículo 37 (sucesión presidencial); mientras dure la suspensión, la penalización por usurpación del artículo 37 no es aplicable. El Poder Legislativo determina mediante consenso de Nivel N1 cuándo ha cesado la imposibilidad física objetiva. Una vez determinado, las elecciones se celebran en un plazo máximo de 45 días conforme al artículo 37 y la penalización por usurpación se reactiva.
 <!-- TODO (26/11/2026): (1) este artículo solo cita la usurpación del artículo 37; el 28 la generaliza a toda elección presidencial y también debe citarse. (2) Analizar si el concepto de usurpación merece un artículo propio: está repartido entre el 28, el 37 y este, con muchas referencias cruzadas. (3) Discrepancia rara: el 28 es pétreo y apunta a algo importante de este artículo, que no lo es. A lo mejor este artículo debería ser pétreo, ó a lo mejor la usurpación debe ir en un artículo aparte, que tiene toda la pinta; decidirlo al llegar aquí. -->
 
 ---
 
-### Artículo 74: Límite 5 - Control Judicial
+### Artículo 80: Límite 5 - Control Judicial
 
 El Poder Judicial mantiene todas sus funciones durante los estados de excepción. En particular:
 
 1. Puede revisar la legalidad de cualquier medida adoptada durante la excepción, incluida la legalidad y constitucionalidad de la propia declaración del estado de excepción.
-2. Cualquier persona cuyos derechos aplicables al contexto del estado de excepción (conforme al artículo 68) sean violados puede solicitar un proceso judicial.
+2. Cualquier persona cuyos derechos aplicables al contexto del estado de excepción (conforme al artículo 74) sean violados puede solicitar un proceso judicial.
 3. Cualquier ciudadano con derecho a voto puede solicitar ante un juez de primera instancia la revisión de la legalidad y constitucionalidad de la declaración del estado de excepción.
 
 ---
 
-### Artículo 75: Límite 6 - Prohibiciones Absolutas
+### Artículo 81: Límite 6 - Prohibiciones Absolutas
 
 Durante cualquier estado de excepción está absolutamente prohibido:
 
-1. Modificar esta Constitución mediante los procedimientos de reforma (artículos del 79 al 81 incluidos).
+1. Modificar esta Constitución mediante los procedimientos de reforma (artículos del 85 al 87 incluidos).
 2. Modificar la ley electoral o las reglas de celebración de elecciones.
 3. Posponer elecciones salvo imposibilidad física objetiva (ej: zona de guerra activa, destrucción de infraestructura electoral).
 4. Posponer el comienzo de procesos judiciales salvo imposibilidad física objetiva. (ej: zona de guerra activa, destrucción de infraestructura judicial).
@@ -1181,26 +1326,26 @@ Cualquier acto que viole estas prohibiciones es nulo de pleno derecho, sin neces
 
 ---
 
-### Artículo 76: Rendición de Cuentas Post-Excepción
+### Artículo 82: Rendición de Cuentas Post-Excepción
 
 Tras la finalización de cualquier estado de excepción:
 
 1. El Ejecutivo debe presentar un informe público en un plazo máximo de 60 días, detallando todas las medidas adoptadas, su justificación, resultados y costes. Cualquier ciudadano puede acceder a este informe.
 2. Si un ciudadano denuncia irregularidades, un juez de primera instancia debe ordenar una auditoría independiente de las medidas adoptadas.
-3. Funcionarios que hayan abusado de poderes excepcionales o violado los seis límites (artículos del 70 al 75 incluidos) pueden ser procesados penalmente. El estado de excepción no exime de responsabilidad por abusos.
+3. Funcionarios que hayan abusado de poderes excepcionales o violado los seis límites (artículos del 76 al 81 incluidos) pueden ser procesados penalmente. El estado de excepción no exime de responsabilidad por abusos.
 
 El incumplimiento del plazo de presentación del informe constituye por sí mismo una irregularidad que deberá ser procesada.
 
 ---
 
-### Artículo 77: Finalización Automática del Estado de Excepción
+### Artículo 83: Finalización Automática del Estado de Excepción
 
 El estado de excepción finaliza automáticamente cuando se produce cualquiera de las siguientes circunstancias:
 
-1. Desaparición de la condición que lo motivó (artículo 70).
-2. No renovación por el Legislativo en cualquiera de las revisiones obligatorias (artículo 70).
-3. Revocación por el Legislativo en caso de abuso de autoridad (artículo 72).
-4. Declaración judicial firme de que el estado de excepción fue declarado sin crisis real conforme al artículo 67.
+1. Desaparición de la condición que lo motivó (artículo 76).
+2. No renovación por el Legislativo en cualquiera de las revisiones obligatorias (artículo 76).
+3. Revocación por el Legislativo en caso de abuso de autoridad (artículo 78).
+4. Declaración judicial firme de que el estado de excepción fue declarado sin crisis real conforme al artículo 73.
 
 La finalización no requiere acto positivo adicional: opera automáticamente. Tras la finalización, todas las medidas excepcionales cesan inmediatamente y se restaura la normalidad constitucional plena.
 
@@ -1215,9 +1360,9 @@ La finalización no requiere acto positivo adicional: opera automáticamente. Tr
 
 # TÍTULO IV: REFORMA Y PROTECCIÓN CONSTITUCIONAL
 <!-- TODO: no sé si he escrito cosas para evitar el expandir, añadir, el numero de articulos. Es peligroso ya que podrian ser contradictorios con existentes y demás, pensar si deberia añadir la capacidad de añadir articulos, ó simplemente negarla. -->
-### Artículo 78: Cláusulas Pétreas - Núcleo Intangible
+### Artículo 84: Cláusulas Pétreas - Núcleo Intangible
 
-Los siguientes principios constitucionales son cláusulas pétreas: no pueden ser eliminados mediante el procedimiento de reforma ordinaria establecido en los artículos 80 y 81. Solo pueden modificarse mediante el procedimiento especial establecido en el artículo 79:
+Los siguientes principios constitucionales son cláusulas pétreas: no pueden ser eliminados mediante el procedimiento de reforma ordinaria establecido en los artículos 86 y 87. Solo pueden modificarse mediante el procedimiento especial establecido en el artículo 85:
 
 1. Soberanía Popular (artículo 1): El poder reside en el pueblo y lo ejerce mediante los mecanismos establecidos en esta Constitución.
 2. Jerarquía de Legitimidad Democrática (artículo 1): El pueblo puede oponerse a decisiones de cualquier poder delegado conforme a los procedimientos establecidos en esta Constitución. Los poderes delegados son iguales entre sí y sujetos a control recíproco.
@@ -1232,7 +1377,7 @@ Los siguientes principios constitucionales son cláusulas pétreas: no pueden se
 11. Separación de Poderes (artículo 31): Independencia de poderes Legislativo, Ejecutivo y Judicial.
 12. Equilibrio de Poderes (artículo 50): El mecanismo de autodestrucción mutua entre Legislativo y Ejecutivo no puede ser eliminado.
 13. Supremacía Constitucional (artículo 53): Esta Constitución es la norma suprema del ordenamiento jurídico.
-14. Derecho y Procedimientos de Reforma Constitucional (artículos del 79 al 81 incluidos): El pueblo conserva siempre el derecho de reformar esta Constitución mediante los procedimientos establecidos. Los procedimientos de reforma no pueden ser suprimidos.
+14. Derecho y Procedimientos de Reforma Constitucional (artículos del 85 al 87 incluidos): El pueblo conserva siempre el derecho de reformar esta Constitución mediante los procedimientos establecidos. Los procedimientos de reforma no pueden ser suprimidos.
 15. Derechos Fundamentales del Sistema Democrático (artículo 7): Los derechos establecidos como condiciones necesarias para el funcionamiento democrático no pueden ser eliminados.
 16. Actualización de los Distritos (artículos 20 y 21): El periodo de actualización de los distritos, la comisión que la ejecuta y la iniciativa popular de actualización no pueden ser alterados.
 17. Censo Distrital (artículo 22): Las reglas de pertenencia al censo de cada distrito no pueden ser alteradas.
@@ -1245,9 +1390,9 @@ Los siguientes principios constitucionales son cláusulas pétreas: no pueden se
 
 ---
 
-### ARTÍCULO 79: Procedimiento de Reforma de Cláusulas Pétreas
+### ARTÍCULO 85: Procedimiento de Reforma de Cláusulas Pétreas
 
-La reforma de cualquiera de las cláusulas pétreas establecidas en el artículo 78 requiere aprobación mediante referéndum popular con consenso de Nivel N5 de votos válidos favorables y participación mínima del 75% del censo nacional. El referéndum puede convocarse por dos vías:
+La reforma de cualquiera de las cláusulas pétreas establecidas en el artículo 84 requiere aprobación mediante referéndum popular con consenso de Nivel N5 de votos válidos favorables y participación mínima del 75% del censo nacional. El referéndum puede convocarse por dos vías:
 
 1. Vía legislativa: Aprobación por consenso de Nivel N6 del Poder Legislativo.
 2. Vía popular: Iniciativa de Nivel N1 de los ciudadanos con derecho a voto.
@@ -1279,17 +1424,17 @@ Los parámetros de este artículo pueden modificarse mediante los procedimientos
 
 ---
 
-### ARTÍCULO 80: Derecho de Reforma Ordinaria
+### ARTÍCULO 86: Derecho de Reforma Ordinaria
 
-Toda parte de esta Constitución, salvo las cláusulas pétreas establecidas en el artículo 78, puede reformarse mediante el siguiente procedimiento:
+Toda parte de esta Constitución, salvo las cláusulas pétreas establecidas en el artículo 84, puede reformarse mediante el siguiente procedimiento:
 
 1. Vía legislativa: Aprobación por consenso de Nivel N4 del Poder Legislativo.
 2. Vía popular: Aprobación mediante referéndum con consenso de Nivel N1 de votos válidos y participación mínima de Nivel N2 del censo nacional.
 
 Cuando un artículo contiene parámetros con un nivel de protección específico, cualquier reforma de ese artículo, sea de una parte ó de su conjunto, requiere un consenso igual ó superior al mayor nivel de protección de los parámetros que contiene, y nunca inferior al establecido en este artículo. Como única excepción, un parámetro cuyo nivel de protección sea inferior a ese máximo puede modificarse, él solo, con su propio nivel.
 
-Las penas que esta Constitución impone a los miembros del Poder Legislativo solo pueden modificarse ó eliminarse conforme al artículo 79. Su mínimo y su máximo son los escritos en el artículo que las establece.
-<!-- TODO: osea, las sanciones pueden alterarse dentro del rango permitido, pero nunca quitarse sino es por el proceso del 78 -->
+Las penas que esta Constitución impone a los miembros del Poder Legislativo solo pueden modificarse ó eliminarse conforme al artículo 85. Su mínimo y su máximo son los escritos en el artículo que las establece.
+<!-- TODO: osea, las sanciones pueden alterarse dentro del rango permitido, pero nunca quitarse sino es por el proceso del 84 -->
 
 La reforma ordinaria entra en vigor transcurridos 3 meses desde la aprobación.
 
@@ -1298,18 +1443,18 @@ Ninguna reforma ordinaria deberá contravenir una cláusula pétrea. Cualquier c
 La reforma declarada contraria a una cláusula pétrea es nula y queda eliminada de esta Constitución, y el texto anterior a ella recupera su vigencia. Los legisladores que votaron a favor de ella serán sancionados conforme a los artículos 55 y 56. Si se declara nula después de haber entrado en vigor, toda ley y todo acto aprobados a su amparo son nulos también y quedan eliminados del ordenamiento jurídico.
 <!-- TODO (26/11/2026): al revisar los artículos 54 a 56, decidir si es adecuado referenciarlos aquí, y cuadrar quién puede impugnar y recurrir (aquí cualquier ciudadano; en el 54, ciudadano con derecho a voto). -->
 
-Añadir un artículo a esta Constitución solo puede hacerse mediante el procedimiento del artículo 79.
+Añadir un artículo a esta Constitución solo puede hacerse mediante el procedimiento del artículo 85.
 
 ---
 
-### ARTÍCULO 81: Iniciativa de Reforma Ordinaria
+### ARTÍCULO 87: Iniciativa de Reforma Ordinaria
 
-La iniciativa para proponer reformas ordinarias conforme al artículo 80 puede provenir de:
+La iniciativa para proponer reformas ordinarias conforme al artículo 86 puede provenir de:
 
 1. Iniciativa legislativa: El 33% de los miembros del Poder Legislativo.
 2. Iniciativa popular: El 10% del censo nacional mediante solicitud en un sistema público auditable.
 
-Ambas vías de iniciativa requieren la aprobación final conforme a las mayorías establecidas en el artículo 80.
+Ambas vías de iniciativa requieren la aprobación final conforme a las mayorías establecidas en el artículo 86.
 
 ---
 
@@ -1324,9 +1469,9 @@ Ambas vías de iniciativa requieren la aprobación final conforme a las mayoría
 
 ## SUBTÍTULO 1: SECESIÓN
 
-### Artículo 82: Límites del Procedimiento de Secesión
+### Artículo 88: Límites del Procedimiento de Secesión
 
-Un procedimiento de secesión comienza con su declaración formal conforme al artículo 83. Su duración mínima, desde la declaración formal hasta la primera vuelta de la votación del artículo 84, es de 84 años, cuatro generaciones de 21 años. Alcanzada la duración mínima, el territorio a independizarse dispone de 21 años para celebrar la votación y cumplir las condiciones establecidas por la ley.
+Un procedimiento de secesión comienza con su declaración formal conforme al artículo 89. Su duración mínima, desde la declaración formal hasta la primera vuelta de la votación del artículo 90, es de 84 años, cuatro generaciones de 21 años. Alcanzada la duración mínima, el territorio a independizarse dispone de 21 años para celebrar la votación y cumplir las condiciones establecidas por la ley.
 
 La ley podrá establecer requisitos y condiciones para el procedimiento de secesión. Podrán ser exigentes, pero deben poder cumplirse dentro de los plazos de este artículo y no pueden impedir ni retrasar la declaración formal ni la votación. Bajo ninguna circunstancia puede establecerse un número mínimo ni máximo de personas, ni de población del territorio, para iniciar ó aprobar una secesión.
 
@@ -1335,7 +1480,7 @@ La ley podrá establecer requisitos y condiciones para el procedimiento de seces
 
 ---
 
-### Artículo 83: Iniciativa y Declaración Formal de Secesión
+### Artículo 89: Iniciativa y Declaración Formal de Secesión
 
 Cualquier ciudadano con derecho a voto que resida en el territorio a independizarse y no esté inhabilitado conforme al artículo 11 puede iniciar un procedimiento de secesión. La declaración formal debe fijar la delimitación geográfica del territorio a independizarse, que no puede modificarse durante el procedimiento. El censo del territorio a independizarse lo forman, en cada votación, los ciudadanos con derecho a voto que residan en él conforme al criterio de residencia del artículo 22.
 
@@ -1354,19 +1499,19 @@ Mientras un procedimiento de secesión esté en curso, no puede iniciarse otro s
 
 ---
 
-### Artículo 84: Votación de Secesión
+### Artículo 90: Votación de Secesión
 
 La secesión debe aprobarse mediante una votación a doble vuelta en la que solo participan los ciudadanos del censo del territorio a independizarse. La primera vuelta no tiene umbral y su resultado debe hacerse público. Entre la primera vuelta y la segunda debe transcurrir un periodo de reflexión de 1 año. La secesión queda aprobada en la segunda vuelta si los votos a favor alcanzan el 75% del censo del territorio a independizarse, con independencia del resultado de la primera. Ambas vueltas deben cumplir las propiedades del artículo 10.
 
 ---
 
-### Artículo 85: Resolución del Procedimiento de Secesión
+### Artículo 91: Resolución del Procedimiento de Secesión
 
 Un procedimiento de secesión queda resuelto como aprobado cuando la segunda vuelta alcanza el 75% y el territorio a independizarse cumple las condiciones establecidas por la ley. Queda resuelto como fallido cuando la segunda vuelta no alcanza el 75%, ó cuando transcurren los 21 años posteriores a la duración mínima sin haber sido aprobado. Un procedimiento fallido no impide iniciar uno nuevo al día siguiente, pero la duración mínima del nuevo procedimiento es el producto de 84 años por la fracción del censo del territorio a independizarse que no votó a favor en la última vuelta celebrada del procedimiento anterior; si no se celebró ninguna, es de 84 años.
 
 ---
 
-### Artículo 86: Libertad Política Colectiva
+### Artículo 92: Libertad Política Colectiva
 
 Aprobada la secesión, se abre en el territorio a independizarse un proceso de libertad política colectiva, durante el cual un gobierno provisional debe garantizar el orden y la paz mientras sus ciudadanos se organizan libre y pacíficamente para definir las instituciones de su nuevo Estado. El gobierno provisional lo forman los representantes de los distritos del territorio a independizarse, que siguen sujetos a la revocabilidad del artículo 26, y cesa cuando toman posesión las instituciones del nuevo Estado. La ley debe regular el resto de este proceso, incluida su duración máxima.
 
@@ -1374,13 +1519,13 @@ Aprobada la secesión, se abre en el territorio a independizarse un proceso de l
 
 ## SUBTÍTULO 2: UNIÓN INTEGRANTE
 
-### Artículo 87: Iniciativa y Condiciones de Unión Integrante
+### Artículo 93: Iniciativa y Condiciones de Unión Integrante
 
 Un territorio exterior a la nación solo podrá incorporarse a ella mediante un procedimiento de unión integrante.
 
 Un procedimiento de unión integrante comienza con su declaración formal, que deberá hacerse en la nación. Podrá hacerla cualquier ciudadano con derecho a voto que, en la fecha de la declaración formal, no esté inhabilitado conforme al artículo 11.
 <!-- TODO (26/12/2026): "sufragio activo y pasivo" se ha escrito como derecho a voto y no estar inhabilitado conforme al artículo 11, sin la edad máxima del artículo 9, porque el motivo del autor es la corrupción. Confirmar. -->
-<!-- TODO (26/12/2026): no se piden firmas en la nación para iniciar el procedimiento, porque el autor no las ha pedido. Debe decidir si hacen falta, como en la unión desintegrante (10% del censo nacional, artículo 90). -->
+<!-- TODO (26/12/2026): no se piden firmas en la nación para iniciar el procedimiento, porque el autor no las ha pedido. Debe decidir si hacen falta, como en la unión desintegrante (10% del censo nacional, artículo 96). -->
 
 Si el territorio es un Estado, el jefe de ese Estado, ó quien tenga en él la autoridad para decidir la unión, deberá hacer la declaración formal junto con el ciudadano. Si el territorio pertenece a un Estado, la unión requerirá el consentimiento de ese Estado, y el jefe de ese Estado, ó quien tenga en él la autoridad para consentirla, deberá hacer la declaración formal junto con el ciudadano. Si el territorio no pertenece a ningún Estado, la declaración formal la hará solo el ciudadano.
 <!-- TODO (26/12/2026): se conserva del texto anterior que pueda unirse un territorio que no pertenece a ningún Estado. En ese caso no hay autoridad extranjera y la declaración formal la hace solo el ciudadano. Confirmar. -->
@@ -1393,7 +1538,7 @@ Bajo ninguna circunstancia podrá establecerse un número mínimo ni máximo de 
 
 ---
 
-### Artículo 88: Votación y Resolución de la Unión Integrante
+### Artículo 94: Votación y Resolución de la Unión Integrante
 
 Tras la declaración formal, en cada uno de 4 mandatos consecutivos del Poder Legislativo deberán celebrarse una votación nacional y una votación del territorio, ambas a la mitad del mandato.
 <!-- TODO (26/12/2026): se ha usado el mandato del Poder Legislativo, de 4 años (artículo 32). El autor dijo "a mitad de legislatura del presidente", y el mandato del Presidente es de 5 años (artículo 35). Debe decidir cuál de los dos. -->
@@ -1409,11 +1554,11 @@ Todas las votaciones de este artículo deberán cumplir las propiedades del art�
 
 La unión integrante quedará aprobada cuando las 4 votaciones nacionales y las 4 votaciones del territorio hayan alcanzado su umbral. Si una sola de ellas no lo alcanza, el procedimiento quedará fallido y no podrá iniciarse otro sobre el mismo territorio hasta transcurridos 21 años.
 <!-- TODO (26/12/2026): se ha supuesto que las 8 votaciones deben alcanzar su umbral, y que una sola que no lo alcance deja el procedimiento fallido. Confirmar. Falta decidir también qué pasa si una votación no llega a celebrarse. -->
-<!-- TODO (26/12/2026): se conserva la regla del texto anterior: tras un procedimiento fallido, 21 años sin poder iniciar otro sobre el mismo territorio. Confirmar. Ni el texto anterior ni este dicen desde cuándo se cuentan los 21 años, y "el mismo territorio" no cubre un territorio que se solape con él (el artículo 83 sí habla de solape). -->
+<!-- TODO (26/12/2026): se conserva la regla del texto anterior: tras un procedimiento fallido, 21 años sin poder iniciar otro sobre el mismo territorio. Confirmar. Ni el texto anterior ni este dicen desde cuándo se cuentan los 21 años, y "el mismo territorio" no cubre un territorio que se solape con él (el artículo 89 sí habla de solape). -->
 
 ---
 
-### Artículo 89: Efectos de la Unión Integrante
+### Artículo 95: Efectos de la Unión Integrante
 
 Aprobada la unión integrante, esta Constitución entrará en vigor en el territorio unido. Sus residentes podrán adquirir la nacionalidad conforme al artículo 4, contando la residencia en el territorio unido como residencia en el territorio nacional. Antes de las primeras elecciones generales posteriores, el territorio unido deberá dividirse en distritos conforme a los artículos 18 y 19, sin alterar los distritos existentes, y hasta entonces un gobierno provisional establecido por ley deberá garantizar en él el orden y la paz.
 
@@ -1421,7 +1566,7 @@ Aprobada la unión integrante, esta Constitución entrará en vigor en el territ
 
 ## SUBTÍTULO 3: UNIÓN DESINTEGRANTE
 
-### Artículo 90: Iniciativa y Condiciones de Unión Desintegrante [AI GENERATED, REVISAR]
+### Artículo 96: Iniciativa y Condiciones de Unión Desintegrante [AI GENERATED, REVISAR]
 
 La nación solo podrá integrarse en un Estado que ya existe, ó fundirse con otros Estados en un Estado nuevo, sea una confederación ú otra forma de unión, mediante un procedimiento de unión desintegrante.
 
@@ -1439,7 +1584,7 @@ La declaración formal requerirá las firmas del 10% del censo nacional y quedar
 - Plazo para volver a presentar un anuncio rechazado: 2 horas.
 - Plazo máximo para tramitar el anuncio y la presentación de firmas: 1 día, bajo pena de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año) ni su máximo superior a 730 días (2 años), para la autoridad ante la que se presenten. Una misma autoridad no estará obligada a tramitar más de 2 anuncios por día.
 - Plazo máximo de verificación: 14 días desde la presentación, bajo pena de multa, cuyo mínimo no podrá ser inferior al 25% de un salario anual, para todas las autoridades competentes en el procedimiento.
-<!-- TODO (26/12/2026): el texto anterior remitía a "los parámetros del artículo 58" con 1 año de recogida. Se ha copiado aquí la lista del artículo 58, con ese plazo y con sus penas. Al documento exigible se le ha añadido lo que pide este artículo: no estar inhabilitado y el contenido de la declaración formal. Confirmar que son esos parámetros: la verificación queda en 14 días, como en el artículo 58, y en la secesión (artículo 83) son 3 meses. Se ha copiado también del artículo 83 que la declaración formal queda hecha cuando se certifican las firmas. -->
+<!-- TODO (26/12/2026): el texto anterior remitía a "los parámetros del artículo 58" con 1 año de recogida. Se ha copiado aquí la lista del artículo 58, con ese plazo y con sus penas. Al documento exigible se le ha añadido lo que pide este artículo: no estar inhabilitado y el contenido de la declaración formal. Confirmar que son esos parámetros: la verificación queda en 14 días, como en el artículo 58, y en la secesión (artículo 89) son 3 meses. Se ha copiado también del artículo 89 que la declaración formal queda hecha cuando se certifican las firmas. -->
 <!-- TODO (26/12/2026): la multa de este artículo solo tiene escrito el mínimo que no se puede rebajar; decidir si necesita también un máximo que no se pueda superar (artículo 12). -->
 
 Las condiciones de la unión deberán acordarse con el otro Estado ó Estados y publicarse íntegramente antes de la primera vuelta de la votación. Ninguna condición podrá mantenerse secreta.
@@ -1447,38 +1592,38 @@ Las condiciones de la unión deberán acordarse con el otro Estado ó Estados y 
 
 ---
 
-### Artículo 91: Duración, Votación y Resolución de la Unión Desintegrante [AI GENERATED, REVISAR]
+### Artículo 97: Duración, Votación y Resolución de la Unión Desintegrante [AI GENERATED, REVISAR]
 
 La duración mínima de un procedimiento de unión desintegrante, desde la declaración formal hasta la primera vuelta de la votación, será de 84 años.
 
-La duración mínima será de 42 años solo si las condiciones de la unión, acordadas y publicadas conforme al artículo 90, garantizan todo lo siguiente:
+La duración mínima será de 42 años solo si las condiciones de la unión, acordadas y publicadas conforme al artículo 96, garantizan todo lo siguiente:
 
 1. Que la nación podrá separarse del Estado resultante por decisión propia, mediante un procedimiento que dure como máximo 14 años.
 2. Que la nación conservará, durante al menos 14 años, el mando de sus Fuerzas Armadas y el mantenimiento de sus infraestructuras.
 3. Si la nación pretende fundirse con otros Estados en un Estado nuevo, que las instituciones de ese Estado se definirán mediante un proceso de libertad política colectiva de al menos 2 años, en el que los ciudadanos de la nación podrán hacer propuestas y votarlas.
 <!-- TODO (26/12/2026): falta decidir quién comprueba que las condiciones de la unión garantizan lo que pide esta lista, y en qué momento. El autor no lo ha dicho y no se ha rellenado. -->
 <!-- TODO (26/12/2026): el autor dijo que la nación conservaría el mando militar y el mantenimiento de sus infraestructuras "durante mínimo ese tiempo". Se ha entendido "durante al menos 14 años", el mismo plazo de la condición 1. Confirmar, y confirmar que son 14 años (dos tercios de una generación de 21) y no 21. Falta decidir también desde cuándo se cuentan: si la nación inicia su salida más tarde, el procedimiento de la condición 1 puede acabar cuando ya no conserva ese mando. -->
-<!-- TODO (26/12/2026): el artículo 86 regula el proceso de libertad política colectiva para la secesión, con un gobierno provisional. Aquí solo es una condición de la duración reducida y no se ha copiado el gobierno provisional. Decidir si hace falta decir algo más, por ejemplo cómo se vota en ese proceso. -->
+<!-- TODO (26/12/2026): el artículo 92 regula el proceso de libertad política colectiva para la secesión, con un gobierno provisional. Aquí solo es una condición de la duración reducida y no se ha copiado el gobierno provisional. Decidir si hace falta decir algo más, por ejemplo cómo se vota en ese proceso. -->
 
 Ninguna condición de la unión podrá reducir la duración mínima por debajo de 42 años.
 
 Alcanzada la duración mínima, la nación dispondrá de 21 años para celebrar la votación.
-<!-- TODO (26/12/2026): la secesión deja a la ley fijar requisitos y condiciones para el procedimiento (artículo 82). El autor no ha dicho si aquí también, y no se ha puesto. Tampoco se dice, ni aquí ni en la secesión, quién convoca las 2 vueltas ni quién fija su fecha dentro de los 21 años. -->
+<!-- TODO (26/12/2026): la secesión deja a la ley fijar requisitos y condiciones para el procedimiento (artículo 88). El autor no ha dicho si aquí también, y no se ha puesto. Tampoco se dice, ni aquí ni en la secesión, quién convoca las 2 vueltas ni quién fija su fecha dentro de los 21 años. -->
 
 La unión desintegrante deberá aprobarse mediante una votación a doble vuelta en la que podrán votar todos los ciudadanos con derecho a voto. La primera vuelta no tendrá umbral y su resultado deberá hacerse público. Entre la primera vuelta y la segunda deberá transcurrir un periodo de reflexión de 1 año. Ambas vueltas deberán cumplir las propiedades del artículo 10.
 
 El otro Estado ó Estados deberán aprobar la unión conforme a sus propias normas antes de la segunda vuelta.
 
-La unión desintegrante quedará aprobada en la segunda vuelta, con independencia del resultado de la primera, si los votos a favor alcanzan el 75% del censo nacional y se cumplen además los requisitos de consenso y participación del artículo 79: que los votos a favor alcancen consenso de Nivel N5 de los votos válidos y que la participación alcance el 75% del censo nacional.
+La unión desintegrante quedará aprobada en la segunda vuelta, con independencia del resultado de la primera, si los votos a favor alcanzan el 75% del censo nacional y se cumplen además los requisitos de consenso y participación del artículo 85: que los votos a favor alcancen consenso de Nivel N5 de los votos válidos y que la participación alcance el 75% del censo nacional.
 
 El procedimiento quedará fallido si la unión no queda aprobada en la segunda vuelta, ó si transcurren los 21 años posteriores a la duración mínima sin que haya sido aprobada.
 
 Un procedimiento fallido no impedirá iniciar uno nuevo al día siguiente. La duración mínima del nuevo procedimiento será el producto de la que le corresponda conforme a este artículo, 84 años ó 42 años, por la fracción del censo nacional que no votó a favor en la última vuelta celebrada del procedimiento anterior. Si en el procedimiento anterior no se celebró ninguna vuelta, la duración mínima del nuevo será la que le corresponda conforme a este artículo.
-<!-- TODO (26/12/2026): regla copiada de la secesión (artículo 85). Confirmar. Se ha supuesto que la duración que se multiplica es la que corresponde al nuevo procedimiento por sus propias condiciones (84 ó 42 años), no la del procedimiento fallido. Con esta regla un procedimiento nuevo puede durar menos de 42 años, y el autor dijo que la duración reducida nunca bajaría de 2 generaciones: decidir si 42 años es también el mínimo tras un fallo. Falta decidir también si la regla vale cuando el nuevo procedimiento es con otros Estados, y si puede haber 2 procedimientos en curso a la vez. -->
+<!-- TODO (26/12/2026): regla copiada de la secesión (artículo 91). Confirmar. Se ha supuesto que la duración que se multiplica es la que corresponde al nuevo procedimiento por sus propias condiciones (84 ó 42 años), no la del procedimiento fallido. Con esta regla un procedimiento nuevo puede durar menos de 42 años, y el autor dijo que la duración reducida nunca bajaría de 2 generaciones: decidir si 42 años es también el mínimo tras un fallo. Falta decidir también si la regla vale cuando el nuevo procedimiento es con otros Estados, y si puede haber 2 procedimientos en curso a la vez. -->
 
 ---
 
-### Artículo 92: Efectos de la Unión Desintegrante [AI GENERATED, REVISAR]
+### Artículo 98: Efectos de la Unión Desintegrante [AI GENERATED, REVISAR]
 
 Aprobada la unión desintegrante, esta Constitución seguirá en vigor íntegramente hasta que entren en vigor en la nación las normas del Estado resultante, y los poderes del Estado deberán seguir funcionando conforme a ella hasta ese momento.
 
@@ -1491,21 +1636,21 @@ Aprobada la unión desintegrante, esta Constitución seguirá en vigor íntegram
 
 # TÍTULO VI: PROCESO DE ARRANQUE
 
-### Artículo 93: Transición Institucional
+### Artículo 99: Transición Institucional
 
 El Proceso de Transición comienza inmediatamente tras la aprobación de esta Constitución y finaliza cuando el Presidente electo conforme al artículo 28 toma posesión del cargo. Durante este periodo, el régimen anterior a la entrada en vigor de esta Constitución continúa gobernando con carácter interino, ejerciendo exclusivamente funciones ejecutivas y sometido a los principios y normas de esta Constitución.
 
 El régimen anterior publica el resultado del algoritmo de delimitación del artículo 19, junto con todos los datos utilizados para su ejecución, de manera que cualquier ciudadano pueda verificar el resultado, en un plazo máximo de 3 semanas desde la aprobación de esta Constitución. La primera distribución de distritos debe establecerse durante el Proceso de Transición, y la primera actualización periódica del artículo 20 debe realizarse 21 años después de la entrada en vigor de esta Constitución. Tras la publicación y formación de distritos, se convocan elecciones en el siguiente orden, cada una en un mes distinto y consecutivo: primero, elecciones al Poder Legislativo conforme al artículo 23; segundo, elecciones al Poder Ejecutivo conforme al artículo 28.
 
-Si durante el Proceso de Transición se declara un estado de excepción conforme al artículo 67, el régimen anterior asume el control hasta el cese del estado de excepción, siempre bajo los principios de esta Constitución. Tras el cese, el Proceso de Transición se reanuda desde el punto en que fue interrumpido. Esta regla se aplica recursivamente: si se declara un nuevo estado de excepción durante el Proceso de Transición reanudado, se aplica el mismo mecanismo.
+Si durante el Proceso de Transición se declara un estado de excepción conforme al artículo 73, el régimen anterior asume el control hasta el cese del estado de excepción, siempre bajo los principios de esta Constitución. Tras el cese, el Proceso de Transición se reanuda desde el punto en que fue interrumpido. Esta regla se aplica recursivamente: si se declara un nuevo estado de excepción durante el Proceso de Transición reanudado, se aplica el mismo mecanismo.
 
 ---
 
-### Artículo 94: Proceso de Arranque - Mandato Especial
+### Artículo 100: Proceso de Arranque - Mandato Especial
 
-El Proceso de Arranque es el periodo de 1 año inmediatamente posterior a la finalización del Proceso de Transición (artículo 93). Esta duración de 1 año no puede modificarse durante el propio Proceso de Arranque. Durante este periodo, ciertos niveles de consenso requeridos por esta Constitución son reducidos conforme se especifica en cada artículo correspondiente.
+El Proceso de Arranque es el periodo de 1 año inmediatamente posterior a la finalización del Proceso de Transición (artículo 99). Esta duración de 1 año no puede modificarse durante el propio Proceso de Arranque. Durante este periodo, ciertos niveles de consenso requeridos por esta Constitución son reducidos conforme se especifica en cada artículo correspondiente.
 
-Si durante el Proceso de Arranque se declara un estado de excepción conforme al artículo 67, el Proceso de Arranque se suspende durante la duración del estado de excepción. Tras el cese, el Proceso de Arranque se reanuda con el tiempo restante que quedaba el día anterior a la declaración del estado de excepción, con un mínimo de 2 meses. Esta regla se aplica recursivamente: si se declara un nuevo estado de excepción durante el Arranque reanudado, se aplica el mismo mecanismo.
+Si durante el Proceso de Arranque se declara un estado de excepción conforme al artículo 73, el Proceso de Arranque se suspende durante la duración del estado de excepción. Tras el cese, el Proceso de Arranque se reanuda con el tiempo restante que quedaba el día anterior a la declaración del estado de excepción, con un mínimo de 2 meses. Esta regla se aplica recursivamente: si se declara un nuevo estado de excepción durante el Arranque reanudado, se aplica el mismo mecanismo.
 
 Finalizado el Proceso de Arranque, las reducciones de consenso aplicadas durante el mismo dejan de estar en vigor. A partir de ese momento, se aplican los niveles de consenso ordinarios establecidos en cada artículo. El Proceso de Arranque no puede reactivarse, es un mecanismo único aplicable solo en la fase de establecimiento inicial de esta Constitución.
 
