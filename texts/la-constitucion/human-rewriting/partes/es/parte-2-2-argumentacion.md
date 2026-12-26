@@ -198,18 +198,34 @@ Cualquier ciudadano con derecho a voto puede instar el procedimiento ante el Pod
 ## Artículo 7: Derecho a la Autodeterminación Territorial
 
 <!-- ANOTACIONES DE REDACCIÓN:
-- Esta sección explicará juntos el artículo 7 y los del 75 al 85, que siguen marcados como AI GENERATED.
+- Esta sección explicará juntos el artículo 7 y los del 75 al 85. Siguen marcados como AI GENERATED los de la secesión (75 a 79) y los de la unión desintegrante (83 a 85); los de la unión integrante (80 a 82) ya no, desde el 26/12/2026.
 - Qué entiendo por pueblo, Estado y nación, y por qué secesión y no "derecho de autodeterminación".
 - Por qué el soberano puede regular cómo amputarse una parte de sí mismo.
 - Por qué garantizar el camino legal: el riesgo terrorista y la válvula de escape, incluso ante movimientos manipulados desde fuera.
+- Por qué quien inicia una secesión ó una unión no puede estar inhabilitado: quien perdió el sufragio pasivo se corrompió e hizo daño al Estado, y se puede presumir que actúa por odio y resentimiento, que es lo que se pretende evitar.
 - Por qué el filtro es el tiempo: cuatro generaciones de 21 años, por qué entre 3 y 5, y por qué normalmente no ves a los hijos de tus nietos.
 - Por qué la ventana de 21 años tras el mínimo, y por qué ningún requisito legal puede bloquear la votación.
 - Por qué no hay ningún límite de población, ni mínimo ni máximo.
 - Por qué la doble vuelta con un año de reflexión, la primera sin umbral y el 75% del censo en la segunda.
 - Por qué la espera tras un fallo es proporcional a los votos a favor.
 - Por qué un proceso de libertad política colectiva con un gobierno provisional.
-- Por qué la unión integrante exige que el territorio no tenga Estado ó que el suyo consienta, y por qué el referéndum nacional.
-- Por qué la unión desintegrante tiene las mismas duraciones y umbrales que la secesión, más los requisitos de la reforma pétrea.
+- Por qué en la unión integrante la voluntad debe ser dual: que la nación quiera acoger y que el territorio quiera venir; si el territorio es un Estado decide él, y si no hace falta el consentimiento del Estado al que pertenece, para no entrar en guerra por esto.
+- Por qué el procedimiento dura años y no meses: la asimetría de tamaño (un país de 10 millones al que se une un territorio de 20), el choque cultural y la influencia en las instituciones; puede ser un vector de ataque para romper la nación ó alterar su cultura.
+- Por qué no dura generaciones como la secesión: la unión no es una pérdida de identidad, "la unión hace la fuerza".
+- Por qué 4 mandatos del Poder Legislativo: para que no sea el capricho de un Presidente ni el fruto de una campaña de propaganda; y el argumento del 4, débil pero no irracional (los ciclos económicos, las cuatro estaciones, el dicho de los cuatro tiempos).
+- Por qué cuatro votaciones, una por mandato y a mitad de mandato: referéndum continuado, sin hacer votar demasiado a la vez.
+- Por qué N3 y no N1 en los dos lados: dos de cada tres; la mitad más uno es floja para una decisión así, y en el territorio que se une evita heredar un conflicto civil.
+- Por qué se exige un referéndum democrático del pueblo del territorio aunque su Estado sea una dictadura ó una oligarquía.
+- Por qué la inician juntos un ciudadano de la nación y la autoridad del otro Estado, y por qué ese ciudadano debe conservar el sufragio pasivo.
+- Ojo: los artículos 80 a 82 se reescribieron el 26/12/2026 con estas decisiones y tienen comentarios TODO con lo que el autor aún no ha decidido.
+- Por qué la unión desintegrante dura por defecto lo mismo que la secesión: es más crucial que la integrante, porque se deja de ser una democracia para unirse a un Estado que quizá no lo sea ni garantice estas dinámicas; a más incertidumbre y más riesgo, más tiempo de decisión, de diálogo y de planteamiento.
+- Por qué se reduce a 2 generaciones, y nunca a menos, si el Estado resultante deja irse rápido: en dos tercios de una generación ya se ven las ventajas y las desventajas, qué adolescentes han crecido en el nuevo intento y cómo le va al país económicamente.
+- Por qué la salida debe ser también física y no solo formal: conservar el mando militar y el mantenimiento de las infraestructuras, "nuestra capacidad física de imponernos para irnos".
+- Por qué, si se crea un Estado nuevo, hace falta además un proceso de libertad política colectiva de al menos 2 años, entendida como en García-Trevijano, y por qué basta con que la tenga la población de la nación.
+- Por qué esa condición no se pide al unirse a un Estado que ya existe, y por qué ahí hacen falta el visto bueno de su autoridad y cumplir sus normas.
+- Por qué la Constitución no prohíbe unirse a una dictadura: si la gente lo quiere de forma sostenida, puede ser la decisión correcta.
+- Por qué la segunda vuelta cumple además los requisitos de la reforma pétrea: la unión desintegrante extingue la soberanía del artículo 1.
+- Ojo: los artículos 83 a 85 se reescribieron el 26/12/2026 con estas decisiones y tienen comentarios TODO con lo que el autor aún no ha decidido.
 - Por qué toda ley que afecte a estos procedimientos necesita N4.
 - Si el artículo debería ser pétreo.
 -->

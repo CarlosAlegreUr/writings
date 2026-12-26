@@ -137,6 +137,7 @@ Si un proceso de votación incumplió las garantías establecidas en este artíc
 
 TODO 2: prohinir a un terrotirio es un sintentido, prohibi a  ciudadnos o indiviuo el deerecho a inical el proceso etc ya en cada caso conforme al procedicmiento que eliga como final, ahroa de moemnto esta AI generated -->
 Queda prohibido impedir por ley a cualquier territorio de la nación el ejercicio del derecho a iniciar un procedimiento de secesión conforme a los artículos 75 a 79, a cualquier territorio exterior el de iniciar un procedimiento de unión integrante conforme a los artículos 80 a 82, y al pueblo el de iniciar un procedimiento de unión desintegrante a otro Estado conforme a los artículos 83 a 85. Toda ley que regule ó afecte a estos procedimientos requiere, para su aprobación ó derogación, consenso de Nivel N4; durante el Proceso de Arranque, de Nivel N2. Sin embargo, bajo ninguna circunstancia pueden prohibirse ni suprimirse.
+<!-- TODO (26/12/2026): este artículo dice que no puede impedirse "a cualquier territorio exterior" iniciar una unión integrante; desde la reescritura del artículo 80 la inician un ciudadano de la nación y la autoridad del otro Estado. Cuadrar la frase. -->
 
 ---
 
@@ -1193,12 +1194,12 @@ La ley podrá establecer requisitos y condiciones para el procedimiento de seces
 
 ### Artículo 76: Iniciativa y Declaración Formal de Secesión [AI GENERATED, REVISAR]
 
-Cualquier ciudadano con derecho a voto que resida en el territorio a independizarse puede iniciar un procedimiento de secesión. La declaración formal debe fijar la delimitación geográfica del territorio a independizarse, que no puede modificarse durante el procedimiento. El censo del territorio a independizarse lo forman, en cada votación, los ciudadanos con derecho a voto que residan en él conforme al criterio de residencia del artículo 19.
+Cualquier ciudadano con derecho a voto que resida en el territorio a independizarse y no esté inhabilitado conforme al artículo 8 puede iniciar un procedimiento de secesión. La declaración formal debe fijar la delimitación geográfica del territorio a independizarse, que no puede modificarse durante el procedimiento. El censo del territorio a independizarse lo forman, en cada votación, los ciudadanos con derecho a voto que residan en él conforme al criterio de residencia del artículo 19.
 
 La declaración formal queda hecha cuando se certifican las firmas que la apoyan. La recogida de firmas se rige por el artículo 13 con los siguientes parámetros.
 
 - Autoridad competente: cualquier juez con sede en el territorio a independizarse. Solo en ausencia de todos ellos, el miembro de mayor rango del cuerpo policial con sede en él y, en su ausencia, el siguiente en orden decreciente de rango.
-- Documento exigible a quien anuncia: el que acredite que es ciudadano con derecho a voto y que reside en el territorio a independizarse, además de la delimitación del territorio.
+- Documento exigible a quien anuncia: el que acredite que es ciudadano con derecho a voto, que reside en el territorio a independizarse y que no está inhabilitado conforme al artículo 8, además de la delimitación del territorio.
 - Umbral de firmas requeridas para la aceptación: el 10% del censo del territorio a independizarse.
 - Plazo máximo de recogida: 1 año desde el anuncio.
 - Plazo para volver a presentar un anuncio rechazado: 2 horas.
@@ -1230,21 +1231,48 @@ Aprobada la secesión, se abre en el territorio a independizarse un proceso de l
 
 ## SUBTÍTULO 2: UNIÓN INTEGRANTE
 
-### Artículo 80: Iniciativa y Condiciones de Unión Integrante [AI GENERATED, REVISAR]
+### Artículo 80: Iniciativa y Condiciones de Unión Integrante
 
-Un territorio exterior a la nación solo puede incorporarse a ella mediante un procedimiento de unión integrante, y solo si no pertenece a ningún Estado ó si el Estado al que pertenece consiente la unión. Puede iniciar un procedimiento de unión integrante cualquier residente del territorio que haya alcanzado la edad de voto del artículo 5, mediante una declaración formal que fije la delimitación geográfica del territorio, que no puede modificarse durante el procedimiento. La declaración formal requiere las firmas del 10% de los residentes del territorio con edad de voto, recogidas conforme al artículo 13 ante cualquier juez de la nación, con los demás parámetros del artículo 76. Bajo ninguna circunstancia puede establecerse un número mínimo ni máximo de personas, ni de población del territorio, para iniciar ó aprobar una unión integrante.
+Un territorio exterior a la nación solo podrá incorporarse a ella mediante un procedimiento de unión integrante.
+
+Un procedimiento de unión integrante comienza con su declaración formal, que deberá hacerse en la nación. Podrá hacerla cualquier ciudadano con derecho a voto que, en la fecha de la declaración formal, no esté inhabilitado conforme al artículo 8.
+<!-- TODO (26/12/2026): "sufragio activo y pasivo" se ha escrito como derecho a voto y no estar inhabilitado conforme al artículo 8, sin la edad máxima del artículo 5, porque el motivo del autor es la corrupción. Confirmar. -->
+<!-- TODO (26/12/2026): no se piden firmas en la nación para iniciar el procedimiento, porque el autor no las ha pedido. Debe decidir si hacen falta, como en la unión desintegrante (10% del censo nacional, artículo 83). -->
+
+Si el territorio es un Estado, el jefe de ese Estado, ó quien tenga en él la autoridad para decidir la unión, deberá hacer la declaración formal junto con el ciudadano. Si el territorio pertenece a un Estado, la unión requerirá el consentimiento de ese Estado, y el jefe de ese Estado, ó quien tenga en él la autoridad para consentirla, deberá hacer la declaración formal junto con el ciudadano. Si el territorio no pertenece a ningún Estado, la declaración formal la hará solo el ciudadano.
+<!-- TODO (26/12/2026): se conserva del texto anterior que pueda unirse un territorio que no pertenece a ningún Estado. En ese caso no hay autoridad extranjera y la declaración formal la hace solo el ciudadano. Confirmar. -->
+<!-- TODO (26/12/2026): se ha supuesto que el Estado al que pertenece el territorio consiente cuando su autoridad hace la declaración formal. Falta decidir si hace falta algo más para dar el consentimiento, si ese Estado puede retirarlo durante el procedimiento y con qué consecuencia, y quién comprueba en la nación quién tiene la autoridad en el otro Estado. -->
+
+La declaración formal deberá fijar la delimitación geográfica del territorio, que no podrá modificarse durante el procedimiento, y deberá constar en un registro público.
+<!-- TODO (26/12/2026): falta decidir ante quién se hace la declaración formal en la nación y quién lleva el registro. El autor no lo ha dicho y no se ha rellenado. El texto anterior nombraba a "cualquier juez de la nación", pero para la recogida de firmas, que desaparece. -->
+
+Bajo ninguna circunstancia podrá establecerse un número mínimo ni máximo de personas, ni de población del territorio, para iniciar ó aprobar una unión integrante.
 
 ---
 
-### Artículo 81: Votación y Resolución de la Unión Integrante [AI GENERATED, REVISAR]
+### Artículo 81: Votación y Resolución de la Unión Integrante
 
-La unión integrante debe aprobarse por los residentes del territorio con edad de voto mediante una votación a doble vuelta con las reglas del artículo 77, y por el pueblo mediante referéndum nacional, que debe celebrarse dentro del año siguiente a la segunda vuelta y prospera con consenso de Nivel N2 del censo nacional. La unión integrante no tiene duración mínima. Si cualquiera de las dos votaciones no alcanza su umbral, el procedimiento queda fallido y no puede iniciarse otro sobre el mismo territorio hasta transcurridos 21 años.
+Tras la declaración formal, en cada uno de 4 mandatos consecutivos del Poder Legislativo deberán celebrarse una votación nacional y una votación del territorio, ambas a la mitad del mandato.
+<!-- TODO (26/12/2026): se ha usado el mandato del Poder Legislativo, de 4 años (artículo 29). El autor dijo "a mitad de legislatura del presidente", y el mandato del Presidente es de 5 años (artículo 32). Debe decidir cuál de los dos. -->
+<!-- TODO (26/12/2026): falta decidir, y no se ha rellenado: (1) cuál es el primero de los 4 mandatos, el que está en curso cuando se hace la declaración formal ó el siguiente; (2) la fecha exacta de "la mitad del mandato"; (3) si las votaciones del territorio deben ser el mismo día que las nacionales: el autor dijo "preferiblemente sincronizadas" y aquí solo se exige que ambas sean a la mitad del mandato. -->
+
+En la votación nacional podrán votar todos los ciudadanos con derecho a voto. En la votación del territorio podrán votar todos los residentes del territorio que hayan alcanzado la edad de voto del artículo 5. En ambas se votará si el territorio se une a la nación ó no.
+
+Una votación nacional alcanza su umbral si la unión obtiene en ella consenso de Nivel N3 del censo nacional. Una votación del territorio alcanza su umbral si la unión obtiene en ella consenso de Nivel N3, calculado sobre el total de los residentes del territorio que hayan alcanzado la edad de voto del artículo 5.
+<!-- TODO (26/12/2026): se ha supuesto que el N3 se calcula sobre el censo y no sobre los votos válidos: el censo nacional en la nación y, en el territorio, todos sus residentes con edad de voto. El texto anterior ya calculaba sobre el censo. Confirmar. Falta decidir también quién cuenta como residente del territorio: el criterio de residencia del artículo 19 está escrito para los distritos. -->
+
+Todas las votaciones de este artículo deberán cumplir las propiedades del artículo 6. Ninguna decisión de un Estado ni de sus autoridades, sea cual sea su forma de gobierno, podrá sustituir a una votación del territorio.
+<!-- TODO (26/12/2026): se exige que las votaciones del territorio cumplan las propiedades del artículo 6. Falta decidir quién las organiza y cómo las verifica la nación cuando el otro Estado no es una democracia. -->
+
+La unión integrante quedará aprobada cuando las 4 votaciones nacionales y las 4 votaciones del territorio hayan alcanzado su umbral. Si una sola de ellas no lo alcanza, el procedimiento quedará fallido y no podrá iniciarse otro sobre el mismo territorio hasta transcurridos 21 años.
+<!-- TODO (26/12/2026): se ha supuesto que las 8 votaciones deben alcanzar su umbral, y que una sola que no lo alcance deja el procedimiento fallido. Confirmar. Falta decidir también qué pasa si una votación no llega a celebrarse. -->
+<!-- TODO (26/12/2026): se conserva la regla del texto anterior: tras un procedimiento fallido, 21 años sin poder iniciar otro sobre el mismo territorio. Confirmar. Ni el texto anterior ni este dicen desde cuándo se cuentan los 21 años, y "el mismo territorio" no cubre un territorio que se solape con él (el artículo 76 sí habla de solape). -->
 
 ---
 
-### Artículo 82: Efectos de la Unión Integrante [AI GENERATED, REVISAR]
+### Artículo 82: Efectos de la Unión Integrante
 
-Aprobada la unión integrante, esta Constitución entra en vigor en el territorio unido. Sus residentes pueden adquirir la nacionalidad conforme al artículo 4, contando la residencia en el territorio unido como residencia en el territorio nacional. Antes de las primeras elecciones generales posteriores, el territorio unido debe dividirse en distritos conforme a los artículos 15 y 16, sin alterar los distritos existentes, y hasta entonces un gobierno provisional establecido por ley debe garantizar en él el orden y la paz.
+Aprobada la unión integrante, esta Constitución entrará en vigor en el territorio unido. Sus residentes podrán adquirir la nacionalidad conforme al artículo 4, contando la residencia en el territorio unido como residencia en el territorio nacional. Antes de las primeras elecciones generales posteriores, el territorio unido deberá dividirse en distritos conforme a los artículos 15 y 16, sin alterar los distritos existentes, y hasta entonces un gobierno provisional establecido por ley deberá garantizar en él el orden y la paz.
 
 ---
 
@@ -1252,19 +1280,64 @@ Aprobada la unión integrante, esta Constitución entra en vigor en el territori
 
 ### Artículo 83: Iniciativa y Condiciones de Unión Desintegrante [AI GENERATED, REVISAR]
 
-La nación solo puede integrarse en otro Estado, ó fundirse con otros Estados en uno nuevo, mediante un procedimiento de unión desintegrante. Puede iniciarlo cualquier ciudadano con derecho a voto mediante una declaración formal que identifique el Estado ó los Estados de la unión. La declaración formal requiere las firmas del 10% del censo nacional, recogidas conforme al artículo 13 con los parámetros del artículo 55 y un plazo máximo de recogida de 1 año. Las condiciones de la unión deben acordarse con el otro Estado ó Estados y publicarse íntegramente antes de la primera vuelta de la votación; ninguna condición puede mantenerse secreta.
+La nación solo podrá integrarse en un Estado que ya existe, ó fundirse con otros Estados en un Estado nuevo, sea una confederación ú otra forma de unión, mediante un procedimiento de unión desintegrante.
+
+Un procedimiento de unión desintegrante comienza con su declaración formal. Podrá hacerla cualquier ciudadano con derecho a voto que no esté inhabilitado conforme al artículo 8. La declaración formal deberá identificar el Estado ó los Estados de la unión y decir si la nación pretende integrarse en un Estado que ya existe ó fundirse con otros Estados en un Estado nuevo.
+
+Si la nación pretende integrarse en un Estado que ya existe, el jefe de ese Estado, ó quien tenga en él la autoridad para decidir la unión, deberá hacer la declaración formal junto con el ciudadano, y la unión deberá cumplir las normas que ese Estado tenga para que otro Estado se una a él.
+<!-- TODO (26/12/2026): falta decidir en qué momento y cómo debe constar el visto bueno de la autoridad del otro Estado: al anunciar la recogida de firmas ó antes de que se certifiquen. El artículo 13 solo deja exigir al anunciar lo que este artículo pida expresamente, y aquí no se ha pedido. Falta decidir también quién comprueba en la nación quién tiene la autoridad en el otro Estado y que la unión cumple las normas de ese Estado. El autor no lo ha dicho y no se ha rellenado. -->
+
+La declaración formal requerirá las firmas del 10% del censo nacional y quedará hecha cuando se certifiquen. La recogida de firmas se regirá por el artículo 13 con los siguientes parámetros.
+
+- Autoridad competente: cualquier juez. Solo en ausencia de jueces, el miembro de mayor rango del cuerpo policial y, en su ausencia, el siguiente en orden decreciente de rango.
+- Documento exigible a quien anuncia: el que acredite que es ciudadano con derecho a voto y que no está inhabilitado conforme al artículo 8, además del contenido de la declaración formal.
+- Umbral de firmas requeridas para la aceptación: el 10% del censo nacional.
+- Plazo máximo de recogida: 1 año desde el anuncio.
+- Plazo para volver a presentar un anuncio rechazado: 2 horas.
+- Plazo máximo para tramitar el anuncio y la presentación de firmas: 1 día, bajo pena de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año) ni su máximo superior a 730 días (2 años), para la autoridad ante la que se presenten. Una misma autoridad no estará obligada a tramitar más de 2 anuncios por día.
+- Plazo máximo de verificación: 14 días desde la presentación, bajo pena de multa, cuyo mínimo no podrá ser inferior al 25% de un salario anual, para todas las autoridades competentes en el procedimiento.
+<!-- TODO (26/12/2026): el texto anterior remitía a "los parámetros del artículo 55" con 1 año de recogida. Se ha copiado aquí la lista del artículo 55, con ese plazo y con sus penas. Al documento exigible se le ha añadido lo que pide este artículo: no estar inhabilitado y el contenido de la declaración formal. Confirmar que son esos parámetros: la verificación queda en 14 días, como en el artículo 55, y en la secesión (artículo 76) son 3 meses. Se ha copiado también del artículo 76 que la declaración formal queda hecha cuando se certifican las firmas. -->
+<!-- TODO (26/12/2026): la multa de este artículo solo tiene escrito el mínimo que no se puede rebajar; decidir si necesita también un máximo que no se pueda superar (artículo 9). -->
+
+Las condiciones de la unión deberán acordarse con el otro Estado ó Estados y publicarse íntegramente antes de la primera vuelta de la votación. Ninguna condición podrá mantenerse secreta.
+<!-- TODO (26/12/2026): ni el texto anterior ni este dicen quién acuerda las condiciones de la unión en nombre de la nación, ni si pueden cambiarse después de publicadas. El autor no lo ha dicho y no se ha rellenado. -->
 
 ---
 
 ### Artículo 84: Duración, Votación y Resolución de la Unión Desintegrante [AI GENERATED, REVISAR]
 
-El procedimiento de unión desintegrante se rige por los artículos 75, 77 y 78 aplicados a la nación entera y a su censo nacional, con las mismas duraciones y umbrales que la secesión. Además, la segunda vuelta debe cumplir los requisitos de consenso y participación del procedimiento de reforma de las cláusulas pétreas del artículo 87, porque la unión desintegrante extingue la soberanía del artículo 1. El otro Estado ó Estados deben aprobar la unión conforme a sus propias normas antes de la segunda vuelta.
+La duración mínima de un procedimiento de unión desintegrante, desde la declaración formal hasta la primera vuelta de la votación, será de 84 años.
+
+La duración mínima será de 42 años solo si las condiciones de la unión, acordadas y publicadas conforme al artículo 83, garantizan todo lo siguiente:
+
+1. Que la nación podrá separarse del Estado resultante por decisión propia, mediante un procedimiento que dure como máximo 14 años.
+2. Que la nación conservará, durante al menos 14 años, el mando de sus Fuerzas Armadas y el mantenimiento de sus infraestructuras.
+3. Si la nación pretende fundirse con otros Estados en un Estado nuevo, que las instituciones de ese Estado se definirán mediante un proceso de libertad política colectiva de al menos 2 años, en el que los ciudadanos de la nación podrán hacer propuestas y votarlas.
+<!-- TODO (26/12/2026): falta decidir quién comprueba que las condiciones de la unión garantizan lo que pide esta lista, y en qué momento. El autor no lo ha dicho y no se ha rellenado. -->
+<!-- TODO (26/12/2026): el autor dijo que la nación conservaría el mando militar y el mantenimiento de sus infraestructuras "durante mínimo ese tiempo". Se ha entendido "durante al menos 14 años", el mismo plazo de la condición 1. Confirmar, y confirmar que son 14 años (dos tercios de una generación de 21) y no 21. Falta decidir también desde cuándo se cuentan: si la nación inicia su salida más tarde, el procedimiento de la condición 1 puede acabar cuando ya no conserva ese mando. -->
+<!-- TODO (26/12/2026): el artículo 79 regula el proceso de libertad política colectiva para la secesión, con un gobierno provisional. Aquí solo es una condición de la duración reducida y no se ha copiado el gobierno provisional. Decidir si hace falta decir algo más, por ejemplo cómo se vota en ese proceso. -->
+
+Ninguna condición de la unión podrá reducir la duración mínima por debajo de 42 años.
+
+Alcanzada la duración mínima, la nación dispondrá de 21 años para celebrar la votación.
+<!-- TODO (26/12/2026): la secesión deja a la ley fijar requisitos y condiciones para el procedimiento (artículo 75). El autor no ha dicho si aquí también, y no se ha puesto. Tampoco se dice, ni aquí ni en la secesión, quién convoca las 2 vueltas ni quién fija su fecha dentro de los 21 años. -->
+
+La unión desintegrante deberá aprobarse mediante una votación a doble vuelta en la que podrán votar todos los ciudadanos con derecho a voto. La primera vuelta no tendrá umbral y su resultado deberá hacerse público. Entre la primera vuelta y la segunda deberá transcurrir un periodo de reflexión de 1 año. Ambas vueltas deberán cumplir las propiedades del artículo 6.
+
+El otro Estado ó Estados deberán aprobar la unión conforme a sus propias normas antes de la segunda vuelta.
+
+La unión desintegrante quedará aprobada en la segunda vuelta, con independencia del resultado de la primera, si los votos a favor alcanzan el 75% del censo nacional y se cumplen además los requisitos de consenso y participación del artículo 87: que los votos a favor alcancen consenso de Nivel N5 de los votos válidos y que la participación alcance el 75% del censo nacional.
+
+El procedimiento quedará fallido si la unión no queda aprobada en la segunda vuelta, ó si transcurren los 21 años posteriores a la duración mínima sin que haya sido aprobada.
+
+Un procedimiento fallido no impedirá iniciar uno nuevo al día siguiente. La duración mínima del nuevo procedimiento será el producto de la que le corresponda conforme a este artículo, 84 años ó 42 años, por la fracción del censo nacional que no votó a favor en la última vuelta celebrada del procedimiento anterior. Si en el procedimiento anterior no se celebró ninguna vuelta, la duración mínima del nuevo será la que le corresponda conforme a este artículo.
+<!-- TODO (26/12/2026): regla copiada de la secesión (artículo 78). Confirmar. Se ha supuesto que la duración que se multiplica es la que corresponde al nuevo procedimiento por sus propias condiciones (84 ó 42 años), no la del procedimiento fallido. Con esta regla un procedimiento nuevo puede durar menos de 42 años, y el autor dijo que la duración reducida nunca bajaría de 2 generaciones: decidir si 42 años es también el mínimo tras un fallo. Falta decidir también si la regla vale cuando el nuevo procedimiento es con otros Estados, y si puede haber 2 procedimientos en curso a la vez. -->
 
 ---
 
 ### Artículo 85: Efectos de la Unión Desintegrante [AI GENERATED, REVISAR]
 
-Aprobada la unión desintegrante, esta Constitución sigue en vigor íntegramente hasta que entren en vigor en la nación las normas del Estado resultante, y los poderes del Estado deben seguir funcionando conforme a ella hasta ese momento. Las condiciones de la unión deben garantizar a los ciudadanos, en el Estado resultante, los derechos de los artículos 91 y 92.
+Aprobada la unión desintegrante, esta Constitución seguirá en vigor íntegramente hasta que entren en vigor en la nación las normas del Estado resultante, y los poderes del Estado deberán seguir funcionando conforme a ella hasta ese momento.
 
 ---
 
