@@ -4,7 +4,7 @@
 
 Revisión manual del autor del texto de cada artículo en la parte 1. Se marca [x] cuando el artículo está revisado.
 
-**Completado: 6/100 (6.0%)** · actualizado 26/12/2026
+**Completado: 6/101 (5.9%)** · actualizado 28/12/2026
 
 - [ ] art1
 - [x] art2
@@ -16,14 +16,14 @@ Revisión manual del autor del texto de cada artículo en la parte 1. Se marca [
 - [ ] art8
 - [ ] art9
 - [x] art10
-- [x] art11
-- [ ] art12
+- [ ] art11
+- [x] art12
 - [ ] art13
 - [ ] art14
 - [ ] art15
 - [ ] art16
-- [x] art17
-- [ ] art18
+- [ ] art17
+- [x] art18
 - [ ] art19
 - [ ] art20
 - [ ] art21
@@ -31,8 +31,8 @@ Revisión manual del autor del texto de cada artículo en la parte 1. Se marca [
 - [ ] art23
 - [ ] art24
 - [ ] art25
-- [x] art26
-- [ ] art27
+- [ ] art26
+- [x] art27
 - [ ] art28
 - [ ] art29
 - [ ] art30
@@ -106,12 +106,13 @@ Revisión manual del autor del texto de cada artículo en la parte 1. Se marca [
 - [ ] art98
 - [ ] art99
 - [ ] art100
+- [ ] art101
 
 ## Parte 2: argumentación
 
 Revisión manual del autor de cada sección de la parte 2-2. Se marca [x] cuando la sección está revisada.
 
-**Completado: 0/49 (0.0%)** · actualizado 26/12/2026
+**Completado: 0/50 (0.0%)** · actualizado 28/12/2026
 
 - [ ] Artículo 1: Soberanía Popular y Jerarquía de Legitimidad
 - [ ] Artículo 2: Niveles de Consenso
@@ -121,29 +122,30 @@ Revisión manual del autor de cada sección de la parte 2-2. Se marca [x] cuando
 - [ ] Artículo 6: Los mecanismos prevalecen sobre los derechos
 - [ ] Artículo 9: Derecho al Sufragio
 - [ ] Artículo 10: Propiedades Obligatorias del Voto
-- [ ] Artículo 11: Igualdad ante la Ley y Responsabilidad Pública
-- [ ] Artículo 12: Límites de las Penas Constitucionales
-- [ ] Artículo 13: Derecho a la Autodeterminación Territorial
-- [ ] Artículos 14 y 15: Financiación y Publicidad Electoral
-- [ ] Artículos 16, 17 y 23 a 27: Representación, Elección y Revocación de Representantes Distritales
-- [ ] Artículos 18 a 22: Tamaño, Delimitación y Actualización de los Distritos
-- [ ] Artículos 28 a 30: Elección del Presidente
-- [ ] Artículo 31: Separación de Poderes
-- [ ] Artículos 32-34: Poder Legislativo
-- [ ] Artículos 35-36: Poder Ejecutivo
-- [ ] Artículo 37: Sucesión Presidencial
-- [ ] Artículos 39-42: Ministerios y Presupuesto
-- [ ] Artículos 43-49: Poder Judicial
-- [ ] Artículos 50-51: Autodestrucción Mutua
+- [ ] Artículo 11: Garantías de los Trámites entre el Estado y la Ciudadanía
+- [ ] Artículo 12: Igualdad ante la Ley y Responsabilidad Pública
+- [ ] Artículo 13: Límites de las Penas Constitucionales
+- [ ] Artículo 14: Derecho a la Autodeterminación Territorial
+- [ ] Artículos 15 y 16: Financiación y Publicidad Electoral
+- [ ] Artículos 17, 18 y 24 a 28: Representación, Elección y Revocación de Representantes Distritales
+- [ ] Artículos 19 a 23: Tamaño, Delimitación y Actualización de los Distritos
+- [ ] Artículos 29 a 31: Elección del Presidente
+- [ ] Artículo 32: Separación de Poderes
+- [ ] Artículos 33-35: Poder Legislativo
+- [ ] Artículos 36-37: Poder Ejecutivo
+- [ ] Artículo 38: Sucesión Presidencial
+- [ ] Artículos 40-43: Ministerios y Presupuesto
+- [ ] Artículos 44-50: Poder Judicial
+- [ ] Artículos 51-52: Autodestrucción Mutua
 - [ ] Incumplimiento Grave del Presidente
 - [ ] ¿Por qué control difuso y no un Tribunal Constitucional centralizado?
 - [ ] Responsabilidad penal bidireccional
-- [ ] Anulación Popular de decisiones judiciales (artículo 57)
-- [ ] Artículo 58: Anulación Popular de Decisiones Legislativas
-- [ ] Artículos 59 y 60: Anulación Popular de Decisiones Administrativas y Destitución Popular de Cargos Públicos
+- [ ] Anulación Popular de decisiones judiciales (artículo 58)
+- [ ] Artículo 59: Anulación Popular de Decisiones Legislativas
+- [ ] Artículos 60 y 61: Anulación Popular de Decisiones Administrativas y Destitución Popular de Cargos Públicos
 - [ ] ¿Por qué la transparencia presupuestaria es constitucional?
 - [ ] Derecho de auditoría ciudadana
-- [ ] Artículos 63 a 66: Organismos Monetarios
+- [ ] Artículos 64 a 67: Organismos Monetarios
 - [ ] Control civil del ejército
 - [ ] ¿Por qué el 85% (N5) para declarar guerra?
 - [ ] Amputación de una mano por operaciones secretas desastrosas
@@ -159,6 +161,6 @@ Revisión manual del autor de cada sección de la parte 2-2. Se marca [x] cuando
 - [ ] Prohibición de decretos fuera de estados de excepción
 - [ ] ¿Por qué estas doce cláusulas pétreas específicas?
 - [ ] Asimetría temporal
-- [ ] Artículo 86: Reforma ordinaria y protección contra bypass
-- [ ] Artículo 99: Transición Institucional
-- [ ] Artículo 100: Proceso de Arranque
+- [ ] Artículo 87: Reforma ordinaria y protección contra bypass
+- [ ] Artículo 100: Transición Institucional
+- [ ] Artículo 101: Proceso de Arranque
