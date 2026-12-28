@@ -248,7 +248,12 @@ Cualquier ciudadano con derecho a voto puede instar el procedimiento ante el Pod
 - Por qué la denuncia del artículo 16 está en la lista aunque parezca un procedimiento penal: caduca a los 3 días, que se pusieron para que no haya demasiada ingobernabilidad. Duda del autor: no está convencido del todo.
 - Problema conocido: las primeras elecciones se celebran en la Transición, antes de que exista ninguna ley; por eso el artículo 100 dice que, mientras la ley no fije el método, el trámite se hace ante cualquier juez.
 - Por qué este artículo es pétreo y sus números solo cambian por reforma pétrea.
-- Ojo: falta adaptar a este artículo los que nombra en su primer párrafo.
+- Por qué solo puede exigirse lo que diga el artículo del trámite y rechazarse por los motivos que diga, y por qué todo rechazo consta en un registro público con su motivo. Antes se explicaba en las secciones de las candidaturas.
+- Por qué el lugar y el horario de atención ya no están en cada artículo: el método lo fija la ley, y la Constitución solo garantiza las horas.
+- Por qué ya no hay autoridad de reserva cuando faltan jueces (era la policía, en los artículos 28, 59, 60, 61, 90 y 97): quien tramita en persona debe ser un juez, y vale cualquier juez. Ojo: falta que el autor lo confirme.
+- Por qué los límites propios de cada artículo se escriben como motivos de rechazo: no se quita ninguno, y queda claro que es un límite.
+- Ojo: está sin decidir, para todos los trámites, si los motivos de rechazo obligan a rechazar ó solo lo permiten; de eso depende el caso 3.
+- Ojo (28/12/2026): ya están adaptados a este artículo los que nombra en su primer párrafo (15, 16, 17, 26, 31, 90, 94 y 97) y las listas de los que remiten al 17 (22, 28, 59, 60 y 61). No se han adaptado el 58 y el 88. Los huecos de este artículo que señalaron los análisis están en el comentario TODO del final del artículo 11.
 -->
 
 ## Artículo 12: Igualdad ante la Ley y Responsabilidad Pública
@@ -317,6 +322,18 @@ Un jurista puro puede objetar que una Constitución no debe dictar penas, que es
 - Por qué N3 y no N1 en los dos lados: dos de cada tres; la mitad más uno es floja para una decisión así, y en el territorio que se une evita heredar un conflicto civil.
 - Por qué se exige un referéndum democrático del pueblo del territorio aunque su Estado sea una dictadura ó una oligarquía.
 - Por qué la inician juntos un ciudadano de la nación y la autoridad del otro Estado, y por qué ese ciudadano debe conservar el sufragio pasivo.
+- Por qué la declaración formal de la unión integrante es uno de los trámites del artículo 11.
+- Por qué estos siete motivos de rechazo de la declaración formal: son los límites que los artículos 94 y 95 ya tenían (párrafo añadido el 28/12/2026).
+- Ojo (28/12/2026): al artículo 94 le faltan el tiempo para volver a presentar la declaración formal, el plazo para tramitarla y la pena; no dice cuándo queda hecha, qué se exige a la autoridad del otro Estado ni si los motivos obligan a rechazar (TODO en el artículo).
+- Por qué los trámites de la secesión y de la unión se presentan ante cualquier juez, y por qué ya no están el juez con sede en el territorio ni la policía de reserva. Ojo: falta que el autor lo confirme (TODO en el artículo 90).
+- Por qué el solape con un procedimiento en curso es además motivo de rechazo del anuncio de una secesión. Riesgo señalado por el análisis del 28/12/2026: la primera iniciativa impide las demás durante décadas, y un territorio con menos de 10 personas en su censo no necesita ninguna firma.
+- Por qué la declaración formal de la secesión y de la unión desintegrante queda hecha al certificarse las firmas y no tiene un trámite propio.
+- Por qué la verificación tiene 3 meses en la secesión y 14 días en la unión desintegrante.
+- Por qué, si se pasa el plazo de la verificación, la multa alcanza también a todos los jueces con sede en el territorio (secesión) ó de la nación (unión desintegrante). Ojo: el análisis recomienda no conservarlo en la secesión (TODO en el artículo 90).
+- Ojo: falta decir con qué fecha se mira el censo del territorio para calcular el 10% de la secesión, quién lo cuenta y cuándo se conoce su número (TODO en el artículo 90).
+- Por qué el tope de 2 anuncios al día sigue en la unión desintegrante, ahora como motivo de rechazo. Ojo: el análisis recomienda quitarlo (TODO en el artículo 97).
+- Ojo: la parte de la autoridad del otro Estado en la unión desintegrante no tiene escrito nada de lo que pide el artículo 11: qué se le exige, por qué se rechaza, el plazo ni la pena (TODO en el artículo 97). Lo que se decida debe ser igual en el artículo 94.
+- Ojo: la prosa de esta sección todavía explica una espera de una generación tras un procedimiento resuelto ("podrá volver a intentarlo pasada una generación"), y el artículo 92 deja iniciar uno nuevo al día siguiente.
 - Ojo: los artículos 94 a 96 se reescribieron el 26/12/2026 con estas decisiones y tienen comentarios TODO con lo que el autor aún no ha decidido.
 - Por qué la unión desintegrante dura por defecto lo mismo que la secesión: es más crucial que la integrante, porque se deja de ser una democracia para unirse a un Estado que quizá no lo sea ni garantice estas dinámicas; a más incertidumbre y más riesgo, más tiempo de decisión, de diálogo y de planteamiento.
 - Por qué se reduce a 2 generaciones, y nunca a menos, si el Estado resultante deja irse rápido: en dos tercios de una generación ya se ven las ventajas y las desventajas, qué adolescentes han crecido en el nuevo intento y cómo le va al país económicamente.
@@ -387,14 +404,15 @@ Una duda abierta es el nivel de protección de este artículo. Actualmente no es
 - Por qué limitar la influencia del capital: que la democracia no degenere en plutocracia.
 - Por qué ya no hay tope a las aportaciones privadas: lo hubo (10% de la renta anual del percentil 25, una donación por elección) y se quitó porque el capital puede usarse de formas indirectas que se saltan cualquier restricción a la donación.
 - Por qué la única forma viable es que toda aportación sea pública: saber quién financia qué para analizar sus intereses.
-- Por qué la ley puede añadir límites pero no eliminar ni rebajar las reglas del artículo, por qué toda ley de financiación electoral necesita Nivel N4, y por qué las que el artículo encarga se aprueban en el Arranque con N3.
+- Por qué la ley puede añadir límites pero no eliminar ni rebajar las reglas del artículo, por qué toda ley de financiación electoral necesita Nivel N4, y por qué las que el artículo encarga, y la ley que fije el método para presentar una aportación (artículo 11), se aprueban en el Arranque con N3.
 - Por qué solo pueden aportar los ciudadanos con derecho a voto y ninguna persona jurídica, y por qué nadie puede aportar en nombre de otro ni con intermediarios.
-- Por qué la aportación se presenta ante un juez con una prueba, y por qué la prueba válida la fija la ley.
+- Por qué la aportación se presenta con una prueba, y por qué la prueba válida la fija la ley. Quién la tramita ya no lo dice el artículo 15: está en el artículo 11.
 - Por qué otra persona puede presentar la aportación con una autorización (añadido el 28/12/2026): así no hay excusa para no presentarla; da igual lo lejos que estés ó si estás enfermo, tienes 2 semanas para darle la autorización a alguien que esté cerca de un juez. Se descartó una excepción para quien no pudiera presentarla, porque dejaba donar sin que constara.
-- Por qué hay que presentarla al menos 14 días antes de la votación y el juez la registra en 3 días: que queden días libres de prensa antes de la reflexión; 1 año de prisión para cada uno si no cumple.
-- Por qué el juez tiene lugar y horario de atención, 4 horas los días laborables y 2 los no laborables, por qué no puede registrar lo suyo, y sus seis motivos de rechazo, tres de ellos obligatorios.
-- Por qué un mínimo por aportación (1% del salario mínimo mensual) y un máximo de 10 al día por juez: solo hacen falta donde la tecnología no lo automatiza; por qué se ajustan con N1 y sus límites con N4.
-- Por qué un ciudadano solo puede presentar una aportación al día ante el mismo juez (añadido el 27/12/2026, "de momento"): sin eso, una sola persona gasta el máximo diario de un juez con 10 aportaciones mínimas, el 10% del salario mínimo mensual, y quien quiera aportar tiene que irse a otro juez; molesto donde hay pocos. El autor quiere generalizar todo esto: ver la nota de la generalización.
+- Por qué hay que presentarla al menos 14 días antes de la votación y debe tramitarse en 3 días desde su presentación: que queden días libres de prensa antes de la reflexión; 1 año de prisión como mínimo para quien no la presenta, y la misma pena en los nueve casos del artículo 11.
+- Por qué un juez no puede tramitar una aportación suya ni una destinada a su candidatura, y los seis motivos de rechazo, tres de ellos obligatorios. Ojo: el lugar y el horario de atención del juez salieron del artículo 15 el 28/12/2026; las horas mínimas están en el artículo 11 y el lugar lo fija la ley del método.
+- Por qué un mínimo por aportación (1% del salario mínimo mensual) y un máximo de 10 al día por juez: solo hacen falta donde la tecnología no lo automatiza; por qué se ajustan con N1 y sus límites con N4. Ojo: el análisis del 28/12/2026 recomienda quitar el máximo de 10 al día y el "una por persona y día"; siguen en el artículo, con un TODO, hasta que el autor decida.
+- Por qué un ciudadano solo puede presentar una aportación al día ante el mismo juez (añadido el 27/12/2026, "de momento"): sin eso, una sola persona gasta el máximo diario de un juez con 10 aportaciones mínimas, el 10% del salario mínimo mensual, y quien quiera aportar tiene que irse a otro juez; molesto donde hay pocos. El autor quiere generalizar todo esto: ver la nota de la generalización. Desde el 28/12/2026 se cuenta a quien realiza la aportación y no a quien la presenta, para que no choque con la autorización.
+- Por qué una aportación rechazada puede volver a presentarse pasado un tiempo. Ojo: el artículo 15 todavía no fija ese tiempo (TODO en el artículo).
 - Por qué aportar por debajo del mínimo y dar un dato falso son delito con la pena fijada por la ley.
 - Por qué en los 14 días previos a la votación nadie puede aportar nada, tampoco trabajo voluntario: debilidad reconocida, consecuencia lógica de los plazos.
 - Por qué el Estado publica lo que cada candidato recibió el año anterior a inscribirse y su origen, por qué un año, y por qué sus penas las fija la ley pero deben incluir prisión.
@@ -416,8 +434,12 @@ Una duda abierta es el nivel de protección de este artículo. Actualmente no es
 - Por qué es campaña cualquier mensaje sobre las opciones, también el neutro, y por qué el límite es la tecnología y no el contenido.
 - Por qué toda campaña debe decir quién la ha creado y quién la ha financiado: lo que no pasa por el candidato, y hasta dónde llega. Ojo: su pena queda para la revisión final de penas.
 - Por qué los actos iguales y su retransmisión íntegra y en directo son la única campaña permitida.
-- Por qué la pena es 1 año de prisión como mínimo para todos, sin multas, y por qué solo si alguien denuncia en 3 días.
+- Por qué la pena es 1 año de prisión como mínimo para todos, sin multas, y por qué solo si alguien denuncia en 3 días. Ojo: el artículo no dice a qué siguen esos 3 días (TODO en el artículo).
 - Por qué el candidato que la hace pierde la candidatura ó el cargo, y por qué lo declara un juez en 3 días.
+- Por qué a quien denuncia solo se le pide que identifique la campaña que denuncia, por qué la denuncia solo puede rechazarse si no la identifica ó si llega fuera de plazo, y por qué que el mensaje sea ó no campaña no es motivo de rechazo (párrafo añadido el 28/12/2026).
+- Ojo: a la denuncia le faltan el tiempo para volver a presentarla, el plazo para tramitarla (menor que los 3 días que el juez tiene desde la denuncia) y la pena de los casos del artículo 11; y falta decidir si quien denuncia debe identificarse (TODO en el artículo 16).
+- Ojo, señalado por el análisis del 28/12/2026: las denuncias constan en un registro público durante la semana de reflexión, cuando nadie puede publicar nada sobre ellas.
+- Ojo (28/12/2026): la prosa de esta sección todavía describe la aportación como antes del artículo 11: "la presenta ante un juez", "El juez tiene 3 días para registrarla", el párrafo del lugar de trabajo y del horario de atención del juez, y "si no lo presenta ante un juez".
 - Ojo: desde el 26/12/2026 las cifras de las penas de estos artículos ya no son penas fijas: son el mínimo que no se puede rebajar, y el juez impone la pena por encima de él (artículo 13). La prosa de esta sección todavía las da como fijas.
 -->
 
@@ -481,7 +503,7 @@ La naturaleza de este periodo es para que, por lo menos, si la influencia del ca
 - Por qué no hacen falta pruebas ni juicio para revocar.
 - Por qué solo vota el censo del distrito con cuatro años de arraigo: el ataque migratorio con números.
 - La desconfianza hacia la burocracia: iniciativa individual, un solo documento, reintento, plazos cerrados y penas para quien no tramite.
-- Por qué un procedimiento común de firmas: presentación única, tope de una vez y media el umbral, verificar solo hasta el umbral, y el método de verificación por ley a N4.
+- Por qué un procedimiento común de firmas: presentación única, tope de una vez y media el umbral y verificar solo hasta el umbral. El método de verificación ya no lo fija el artículo 17: lo fija la ley por el artículo 11, con sus niveles.
 - Por qué la doble vuelta, y por qué el método de recuento es pétreo.
 - Por qué el 51% de participación en la primera vuelta, una sola repetición y la opción "Ninguno".
 - Por qué el método de recuento no puede admitir empates, por qué se desempata con un sorteo por hash, y por qué "Ninguno" pierde los empates, igual que en la presidencial.
@@ -495,9 +517,22 @@ La naturaleza de este periodo es para que, por lo menos, si la influencia del ca
 - Por qué la revocación sigue aunque haya generales, y por qué se aparta de la semana presidencial.
 - Por qué el revocado sigue como interino hasta que llega el sucesor, y qué significa interino para un representante.
 - Por qué la residencia obligatoria tras el mandato, y la recomendación de vigilantes de distrito.
-- Por qué la tecnología blockchain con pruebas de conocimiento cero haría innecesario el método clásico, y el caso de los apagones.
-- Por qué la inscripción solo puede rechazarse por los motivos escritos, y por qué el rechazo consta en un registro público.
-- Por qué se presenta en el lugar de trabajo y en horario de atención, con 4 horas mínimas, y todos los días del plazo en las candidaturas.
+- Por qué la tecnología blockchain con pruebas de conocimiento cero haría innecesario el método clásico, y el caso de los apagones. Ojo: desde el 28/12/2026 el articulado ya no escribe el método clásico; esto se explica en la sección del artículo 11.
+- Por qué la inscripción solo puede rechazarse por los motivos escritos, y por qué haber obtenido ya cargo en el ciclo es uno de ellos en las resolutorias. Que el rechazo conste en un registro público está ahora en el artículo 11.
+- Ojo: el lugar de trabajo y el horario de atención salieron de los artículos 17 y 26 el 28/12/2026 y los fija la ley del método. Las horas mínimas están en el artículo 11: 4 cada día laborable y 2 cada día no laborable; en las candidaturas antes eran 4 todos los días del plazo.
+- Por qué los artículos 17, 26 y 28 ya no dicen ante quién se hace el trámite: lo dice el artículo 11, y vale cualquier juez del país, no solo los del distrito.
+- Por qué la pena de cada trámite vale para los nueve casos del artículo 11, y por qué en las firmas cada caso lleva la pena de su paso, el registro ó la verificación. Ojo: esto último es una frase nueva del artículo 17, sin confirmar por el autor.
+- Por qué estos artículos ya no tienen excepción propia a la pena: la única es la del artículo 11.
+- Por qué cada artículo que remite al 17 debe fijar los mismos datos, en el mismo orden: quién inicia, documento exigible, motivos de rechazo del anuncio, umbral, plazo de recogida, plazo para volver a presentar, y los plazos de registro y de verificación con sus penas.
+- Por qué la protección de los firmantes sigue en el 17 aunque el artículo 11 ya proteja a quien realiza un trámite.
+- Por qué el tope de una vez y media el umbral se queda aunque sea un límite propio del método con personas.
+- Ojo: en el artículo 17 siguen sin decidir qué motivos obligan a rechazar, quién presenta las firmas y cuántas veces, qué firma cuenta, y si la multa de la verificación debe seguir alcanzando a jueces que no la tramitan (TODO en el artículo).
+- Por qué verifica el juez que tramitó la presentación, con la colaboración de los jueces que nombre el artículo de la iniciativa: es la regla que ya había, con las palabras del artículo 11.
+- Ojo: del artículo 28 salieron el 28/12/2026 la autoridad competente y la policía como autoridad de reserva. La multa de la verificación sigue alcanzando al representante y a sus suplentes, con frase propia, y siguen pudiendo colaborar en ella; falta que el autor decida si sigue así (TODO en el artículo).
+- Por qué, si se pasa el plazo de la verificación, la multa alcanza también a todos los jueces del distrito, y por qué el artículo 17 les deja colaborar en ella: es lo que queda de "todas las autoridades competentes en el procedimiento". Ojo: ahora las firmas pueden presentarse ante un juez de otro distrito, que es quien tramita la verificación.
+- Por qué el 28 no tiene ningún motivo propio para rechazar el anuncio: ni espera ni límite por ciudadano.
+- Ojo (28/12/2026): la prosa de esta sección todavía describe estos trámites como antes del artículo 11: "he escrito en la constitución el método clásico", "nombran autoridades claras por defecto a las que acudir", el accidente físico "que requiera hospitalización inmediata", "ante el mismo juez ó ante otro", "ante un juez local", y el párrafo de las firmas ("ante la misma autoridad que recibe los anuncios", "El método concreto de verificación lo deja el 17 a una ley a N4", "Me veo forzado a escribir el método clásico"). Su lista de artículos que comparten el 17 nombra el 28, el 22 y el 59: faltan el 60, el 61, el 90 y el 97.
+- Ojo: dos frases de la prosa no coinciden con el artículo 28, y ya no coincidían antes del 28/12/2026: dice "el 10% del salario para todas las autoridades" y el artículo dice el 25%; y dice que la revisión de votos empieza "desde que se presentan las firmas para su verificación" y el artículo dice "desde el anuncio oficial de la recogida de firmas".
 - Por qué las candidaturas del 26 son pétreas.
 - Ojo: desde el 26/12/2026 las cifras de las penas de estos artículos ya no son penas fijas: son el mínimo que no se puede rebajar y, en los artículos 26 y 28, también el máximo que no se puede superar, y el juez impone la pena entre ellos (artículo 13). La prosa de esta sección todavía las da como fijas.
 -->
@@ -603,6 +638,8 @@ Dos cosas más para cerrar la revocación. La primera ya está en el artículo 3
 - El ejemplo del algoritmo aplicado a España y sus limitaciones.
 - Cómo adaptar las subdivisiones territoriales a otros países.
 - Ojo: desde el 26/12/2026 las cifras de las penas de estos artículos ya no son penas fijas: son el mínimo que no se puede rebajar, y el juez impone la pena por encima de él (artículo 13). La prosa de esta sección todavía las da como fijas.
+- Ojo (28/12/2026): la lista del artículo 22 se adaptó al artículo 11: salió la autoridad competente, y "una vez al año" es ahora además motivo de rechazo del anuncio.
+- Por qué, si se pasa el plazo de la verificación ó no se realiza correctamente, la multa alcanza también a todos los jueces de la nación: es lo que queda de que alcanzara a "todas las autoridades competentes en el procedimiento". Ojo: falta que el autor lo confirme (TODO en el artículo 22).
 -->
 
 El mínimo del rango viene de Trevijano. En su libro Teoría pura de la república solo da el argumento lingüístico, pero en una entrevista contó de dónde salía la cifra, pues le influyó la Atenas clásica, donde situaba una población de 100.000 personas, y sus estudios de lingüística la corroboraron después, ya que "la conclusión de los lingüistas era que cuando se baja de los 100.000 desaparece el idioma". Una comunidad que no llega a ese tamaño no se sostiene como comunidad política. Pero el argumento más fuerte es otro. Entre 95.000 y 120.000 habitantes es un número lo suficientemente grande como para que un país grande como España tenga un congreso no muy grande, unos 450 representantes, y lo suficientemente pequeño como para que el representante esté físicamente cerca de los representados, es decir, vive en el distrito, la gente lo conoce ó por lo menos se lo encuentra por la calle. Ese roce es un factor fundamental contra la corrupción descarada, por miedo a las represalias sociales. La excepción por imposibilidad geográfica permite que distritos aislados, islas pequeñas ó zonas montañosas, se desvíen del rango cuando la contigüidad y la coherencia lo impidan, siempre con la desviación mínima necesaria para no percer la cercanía que debilita la corrupción.
@@ -642,10 +679,13 @@ Este artículo está escrito pensando en las divisiones territoriales actuales d
 - Por qué 21 días tras el fin del mandato, como las generales, y 7 días entre vueltas.
 - Por qué puede presentarse cualquier ciudadano con derecho a voto, sin firmas, aunque se presenten muchos y la financiación pública sea igual para todos.
 - Por qué "Ninguno" también en la presidencial, y por qué si gana se reabre la inscripción hasta que salga alguien.
-- Por qué la candidatura se escribe entera y no remite a la de los distritos.
+- Por qué la candidatura se escribe entera y no remite a la de los distritos. Ojo: desde el 28/12/2026 las garantías comunes (las horas, el registro del rechazo, quién tramita y a quién se condena) están en el artículo 11; el 31 sigue escribiendo entero lo suyo: lo exigible, los motivos, las 2 horas, el día y la pena.
 - Por qué quien sale elegido antes del fin del mandato completa el mandato en curso: que no se desincronice el ciclo electoral, y el caso del Presidente que muere poco antes de acabar.
-- Por qué la inscripción solo puede rechazarse por los motivos escritos, y por qué el rechazo consta en un registro público.
-- Por qué se presenta en el lugar de trabajo y en horario de atención, con 4 horas mínimas, y todos los días del plazo en las candidaturas.
+- Por qué la inscripción solo puede rechazarse por los motivos escritos. Que el rechazo conste en un registro público está ahora en el artículo 11.
+- Ojo: el lugar de trabajo y el horario de atención salieron del artículo 31 el 28/12/2026 y los fija la ley del método. Las horas mínimas están en el artículo 11: 4 cada día laborable y 2 cada día no laborable; antes eran 4 todos los días del plazo.
+- Por qué el 31 ya no dice ante quién se inscribe la candidatura: lo dice el artículo 11.
+- Por qué la pena del 31 vale para los nueve casos del artículo 11, y por qué ya no tiene excepción propia.
+- Ojo (28/12/2026): la prosa de esta sección todavía describe la inscripción como antes del artículo 11: "un año de prisión para el juez que no lo haga", "si un artículo general sirviera a varios, cambiarlo obligaría a cambiar mucho" (ahora hay un artículo general que sirve a varios), "El juez solo puede rechazar", y el párrafo del lugar de trabajo y del horario ("4 horas cada día del plazo de inscripción, sea laborable ó no").
 - Por qué el método de recuento no puede admitir empates, y por qué se desempata con un sorteo por hash de un dato biométrico.
 - Por qué "Ninguno" pierde todos los empates: evitar vacíos de poder.
 - Por qué, si el electo muere, renuncia ó queda incapacitado antes de tomar posesión, la elección se repite a los 14 días, y por qué no se alarga a 21: que no dé tiempo a aportar evita el incentivo de matar al electo y financiar a otro.
@@ -881,6 +921,11 @@ La sanción económica solo puede pagarse con salario de trabajo personal (no in
 
 ## Anulación Popular de decisiones judiciales (artículo 58)
 
+<!-- ANOTACIONES DE REDACCIÓN:
+- Ojo (28/12/2026): el artículo 58 no se ha adaptado a los artículos 11 y 17. Su recogida de firmas no remite al 17 y no tiene tramitación. Antes hay que decidir si deciden las firmas solas ó una votación, qué pasa con el grupo iniciador, quién fija el nivel de firmas en el ámbito ordinario, y los plazos y las penas que faltan (TODO en el artículo).
+- Ojo: en este artículo lo que se anula es la decisión de un juez, y por el artículo 11 quien tramita un trámite en persona es un juez. Si el 58 pasa a usar el artículo 17, habrá que explicarlo ó apartar al juez responsable de la decisión.
+-->
+
 Cuando el Tribunal Supremo declara una ley inconstitucional, su decisión es técnicamente final en el orden judicial. Pero no es democráticamente final. El pueblo, como fuente última de legitimidad (artículo 1), puede anular esa decisión mediante recogida de firmas del 51% del censo. Esto implementa la jerarquía de legitimidad: Judicial < Legislativo < Popular.
 
 El periodo de reflexión de 3 meses evita reacciones impulsivas. El umbral del 51% del censo (no de los votantes) garantiza que la anulación represente una mayoría real de la sociedad, no solo de los movilizados.
@@ -893,6 +938,16 @@ La recogida de firmas debe declararse formalmente antes de iniciarse — las fir
 ---
 
 ## Artículo 59: Anulación Popular de Decisiones Legislativas
+
+<!-- ANOTACIONES DE REDACCIÓN:
+- Ojo (28/12/2026): la lista del artículo 59 se adaptó al artículo 11. La prosa todavía dice "el anuncio se hace ante un juez, con la misma obligación de tramitarlo en un día y la misma pena si no lo hace": quién tramita y a quién se condena lo dice ahora el artículo 11.
+- Por qué los tres límites del artículo (una vez cada 4 meses por ciudadano, un solo procedimiento en curso por decisión y 4 meses desde el resultado del anterior) se escriben además como motivos de rechazo del anuncio.
+- Por qué quien anuncia debe identificar la decisión legislativa que quiere anular (añadido el 28/12/2026).
+- Por qué el tope de 2 anuncios al día por juez sigue, ahora como motivo de rechazo. Ojo: el análisis del 28/12/2026 recomienda quitarlo y falta que el autor decida (TODO en el artículo). La prosa todavía lo explica con su forma anterior: "ningún juez está obligado a tramitar más de dos anuncios al día".
+- Por qué, si se pasa el plazo de la verificación, la multa alcanza también a todos los jueces de la nación.
+- Ojo: falta decir cuándo deja de estar en curso un procedimiento que no llega a votación y desde cuándo se cuentan los 4 meses (TODO en el artículo).
+- Ojo: la prosa dice "por la misma razón que en la revocación", y la revocación del artículo 28 no tiene periodo de reflexión.
+-->
 Este artículo garantiza que el pueblo siempre pueda anular directamente decisiones legislativas, y define el procedimiento para hacerlo en la propia Constitución, de modo que el derecho exista desde el primer día y no dependa de que alguien lo cree por ley. Es un seguro contra la captura legislativa: si el parlamento aprueba leyes contra el interés popular, el pueblo siempre tiene la opción nuclear de anularlas directamente, con el mismo nivel de consenso que se necesitó para aprobarlas.
 
 La base de cálculo es deliberadamente asimétrica: una ley aprobada con N1 del Legislativo (51% de los escaños) requiere N1 del censo ciudadano (51% de todos los ciudadanos con derecho a voto) para ser anulada. Esta asimetría es inherente a la diferencia entre democracia representativa y directa. La anulación popular no pretende ser un mecanismo cotidiano sino una válvula de emergencia para medidas profundamente impopulares cuya corrección no puede esperar al ciclo de revocación distrito a distrito.
@@ -917,6 +972,7 @@ Por eso, la legislación que define los supuestos concretos de los estados de ex
 - Por qué por defecto basta el 51% a favor en referéndum.
 - Por qué las anulaciones de decisiones judiciales y legislativas siguen descritas aparte: por cómo se organiza el Estado en judicial, legislativo y ejecutivo.
 - Por qué el control del pueblo sobre lo que fija el Legislativo es indirecto: puede anular los límites que este imponga, no colocarlos donde quiera.
+- Ojo (28/12/2026): las listas de los artículos 60 y 61 se adaptaron al artículo 11 igual que la del 59: sin autoridad competente ni policía, con sus límites como motivos de rechazo del anuncio y con el tope de 2 anuncios al día como motivo.
 -->
 
 ## ¿Por qué la transparencia presupuestaria es constitucional?
@@ -1106,6 +1162,7 @@ Claro está, toda medida que se justifique como protección tiene el doble filo 
 - Por qué añadir un artículo solo puede hacerse por el procedimiento del artículo 86.
 - Ojo: la frase sobre las sanciones a los legisladores se reescribió el 26/12/2026: el mínimo y el máximo de sus penas son los escritos en cada artículo y solo cambian por el artículo 86.
 - Por qué esa regla alcanza también a las penas que los legisladores comparten con otros cargos públicos (añadido el 27/12/2026): si no, bastaría con escribir una pena para "todo cargo público" para que el Legislativo pudiera fijarla. Ojo: afecta a los artículos 15, 28 y 74.
+- Ojo (28/12/2026): la iniciativa popular del artículo 88 no remite al artículo 17 ni tiene tramitación, y no se ha adaptado al artículo 11: antes hay que decidir qué votación convoca el 10% del censo y quién puede anunciarla (TODO en el artículo). Lo mismo pasa con las vías populares de los artículos 53 y 86.
 -->
 
 La reforma ordinaria es el mecanismo por defecto para modificar cualquier artículo no pétreo: N4 legislativo o N1 popular con participación de N2, el 60% del censo. Es deliberadamente accesible para permitir que la Constitución evolucione.
