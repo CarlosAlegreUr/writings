@@ -118,6 +118,7 @@ Ningún derecho fundamental, ya sea esencial (artículo 7) o complementario (art
 Las restricciones de derechos derivadas de condena penal firme se rigen por la ley, dentro de los límites de esta Constitución.
 
 Las condenas establecidas en esta Constitución no admiten reducción por ningún motivo.
+<!-- TODO (24/12/2026), para cuando se revise este artículo: con el artículo 13 las condenas ya no las fija la Constitución, las elige el juez entre un mínimo y un máximo, así que "las condenas establecidas en esta Constitución" se queda sin objeto claro. No se ha quitado la frase porque es la única regla de todo el texto contra rebajar ó indultar una condena. Propuesta: "Las condenas impuestas por los delitos que esta Constitución declara no admiten reducción por ningún motivo." Pensar también si esta regla debe vivir en el artículo 13. -->
 
 ---
 
@@ -248,6 +249,9 @@ Sin embargo, el mínimo y el máximo de una pena deberán mantenerse siempre den
 
 ### Artículo 14: Secesión y Unión
 
+<!-- TODO ARG PARTE 2 (7/11/2026): argumentar por qué N4 en este caso. Más ó menos: porque es un límite entendible, 3 de 4 tienen ya la fuerza absoluta, y en situaciones tan probablemente bélicas como esta es mejor no dejarlas a una minoría.
+
+TODO 2: prohinir a un terrotirio es un sintentido, prohibi a  ciudadnos o indiviuo el deerecho a inical el proceso etc ya en cada caso conforme al procedicmiento que eliga como final, ahroa de moemnto esta AI generated -->
 Queda prohibido impedir por ley a cualquier territorio de la nación el ejercicio del derecho a iniciar un procedimiento de secesión conforme a los artículos 89 a 93, a cualquier territorio exterior el de iniciar un procedimiento de unión integrante conforme a los artículos 94 a 96, y al pueblo el de iniciar un procedimiento de unión desintegrante a otro Estado conforme a los artículos 97 a 99. Toda ley que regule ó afecte a estos procedimientos requiere, para su aprobación ó derogación, consenso de Nivel N4; durante el Proceso de Arranque, de Nivel N2. Sin embargo, bajo ninguna circunstancia pueden prohibirse ni suprimirse.
 
 ---
@@ -286,6 +290,7 @@ Toda aportación deberá ser pública. Quien la realice deberá presentarla, con
 Una aportación solo podrá y deberá rechazarse por tres motivos: que se destine a la candidatura del juez que deba tramitarla, que le falte alguno de esos datos, ó que la prueba ó la autorización no sea válida. La aportación deberá tramitarse en un plazo máximo de 3 días desde su presentación. En los casos del artículo 11, la pena será de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año).
 
 El Estado deberá publicar, en un plazo máximo de 1 semana desde la inscripción de cada candidato, el dinero, los bienes y los servicios que ese candidato haya recibido durante el año anterior a su inscripción, y el origen de cada uno. El candidato deberá entregar, en ese mismo plazo, los datos de los que el Estado no tenga la información completa, y el Estado deberá publicarlos en un plazo máximo de 1 semana desde que los reciba. La ley deberá designar al responsable estatal de esta publicación y fijar las penas para ese responsable y para el candidato que incumplan esta obligación ó den información falsa. Esas penas deberán incluir tiempo de prisión.
+<!-- TODO: limitar cuándo puede inscribirse un candidato (arts. 24 y 29), por transparencia de la financiación electoral. Hoy quien se inscribe el último día puede ver publicados sus datos después de la votación. Decidido el 8/12/2026; falta fijar el límite. -->
 
 Toda aportación que incumpla estas reglas será expropiada. Quien realice una aportación en nombre de otro ú oculte quién la paga será condenado a pena de prisión, cuyo mínimo no podrá ser inferior a 2.920 días (8 años). Esta pena solo podrá imponerse por acción, nunca por omisión. Realizar una aportación inferior al mínimo será delito, y la ley fijará su pena, que deberá incluir tiempo de prisión ó trabajos comunitarios.
 
@@ -417,6 +422,7 @@ Certificadas las firmas, queda convocado un referéndum nacional que debe celebr
 
 A efectos de esta Constitución, una persona reside en un distrito el año en que duerme dentro de un edificio del distrito más del 70% de las noches, descontadas las noches que deba pasar fuera por motivos laborales. Reside en el extranjero el año en que duerme fuera del país más del 70% de las noches, con el mismo descuento. Quien resida en el extranjero 4 años consecutivos deja de pertenecer al censo de su distrito.
 
+<!-- TODO: este parrafo igual tendría que ir en otro articulo, lo veré en el refactor. -->
 Quien resida en el extranjero 10 años consecutivos pierde además el voto en las votaciones que se computan sobre el censo nacional. A quienes sirvan en consulados y misiones diplomáticas no se les aplica este párrafo.
 
 Ningún ciudadano puede pertenecer al censo de más de un distrito, y solo en el suyo puede votar y presentarse como candidato. Las reglas de este apartado solo limitan el sufragio en las decisiones del distrito; en las votaciones que se computan sobre el censo nacional, todo ciudadano con derecho a voto conserva su voto, con la única excepción de los 10 años en el extranjero. Para entrar en el censo de un distrito hay que haber residido en él los últimos 4 años consecutivos; los años de residencia consecutivos anteriores a la edad de voto cuentan para ese plazo. Una vez en el censo, no es obligatorio seguir residiendo en el distrito, salvo las obligaciones de residencia que esta Constitución establece para cargos concretos. Sin embargo, quien resida los últimos 4 años consecutivos en otro distrito pasa a su censo y deja el anterior, siempre y cuando el otro no esté lleno.
@@ -462,6 +468,7 @@ El mínimo de participación del artículo 24 se aplica únicamente a la primera
 Si un empate impide determinar quién pasa a la segunda vuelta ó quién gana una vuelta, se resuelve mediante un sorteo entre los candidatos empatados. La opción "Ninguno" no entra en el sorteo y pierde todo empate.
 
 El sorteo debe ser determinista, no manipulable y públicamente verificable, y se realiza así. Se aplica una función hash criptográfica, como SHA-256 ó Keccak-256, a un dato biométrico de cada candidato empatado. El dato se selecciona según la siguiente prioridad: huella dactilar de la mano izquierda (del meñique al pulgar), de la mano derecha (del pulgar al meñique), del pie izquierdo (del meñique al pulgar), del pie derecho (del pulgar al meñique), retina del ojo izquierdo, retina del ojo derecho. Se utiliza el primer dato disponible de cada candidato; si no dispone de ninguno, se utiliza el número del documento de identidad oficial con el que se inscribió. Los candidatos empatados se ordenan de mayor a menor según el valor de los primeros 2 bytes de su hash, y el empate se resuelve a favor de los primeros de ese orden. Si esos bytes coinciden entre dos candidatos, se comparan sucesivamente sus bytes siguientes hasta que se resuelva.
+<!-- TODO (27/11/2026): este sorteo por hash está escrito también en los artículos 30, 46 y 50; pensar si merece la pena generalizarlo en un artículo común. -->
 
 ---
 
@@ -578,6 +585,7 @@ El mínimo de participación del artículo 29 se aplica únicamente a la primera
 Si un empate impide determinar quién pasa a la segunda vuelta ó quién gana una vuelta, se resuelve mediante un sorteo entre los candidatos empatados. La opción "Ninguno" no entra en el sorteo y pierde todo empate.
 
 El sorteo debe ser determinista, no manipulable y públicamente verificable, y se realiza así. Se aplica una función hash criptográfica, como SHA-256 ó Keccak-256, a un dato biométrico de cada candidato empatado. El dato se selecciona según la siguiente prioridad: huella dactilar de la mano izquierda (del meñique al pulgar), de la mano derecha (del pulgar al meñique), del pie izquierdo (del meñique al pulgar), del pie derecho (del pulgar al meñique), retina del ojo izquierdo, retina del ojo derecho. Se utiliza el primer dato disponible de cada candidato; si no dispone de ninguno, se utiliza el número del documento de identidad oficial con el que se inscribió. Los candidatos empatados se ordenan de mayor a menor según el valor de los primeros 2 bytes de su hash, y el empate se resuelve a favor de los primeros de ese orden. Si esos bytes coinciden entre dos candidatos, se comparan sucesivamente sus bytes siguientes hasta que se resuelva.
+<!-- TODO (26/11/2026): este sorteo por hash está escrito también en los artículos 25, 46 y 50; pensar si merece la pena generalizarlo en un artículo común. -->
 
 ---
 
@@ -631,6 +639,7 @@ El Poder Legislativo ejercerá el monopolio de la función legislativa salvo en 
 3. Aprobar o rechazar el presupuesto propuesto por el Poder Judicial conforme al artículo 44.
 
 Al concluir el mandato, los representantes salientes conservan sus cargos con carácter interino hasta que terminan las elecciones generales conforme al artículo 24. Un representante interino no legisla: no puede votar leyes ni reformas constitucionales. Tampoco puede votar ningún presupuesto, ni el anual del Estado ni el del Poder Judicial.
+<!-- TODO (26/11/2026): revisar las demás funciones del Legislativo para ver si tiene sentido que un representante interino pueda ejercerlas ó no. Sobre los presupuestos, que de momento no puede votar (lo más restrictivo posible, por seguridad; ya se verá si merece la pena ampliarlo): no estoy 100% seguro de que sea la decisión correcta. Caso a pensar: un Presidente con el Legislativo a su favor que sabe que van a elegir uno en su contra y hace alguna triquiñuela para que las generales salgan mal y haya que repetirlas, mientras los interinos le aprueban el presupuesto. Pensar también si el presupuesto se aprueba una sola vez ó puede renovarse durante la legislatura (creo que no hace falta limitarlo a nivel constitucional; lo aprueba siempre el Legislativo, sea una vez ó varias), y comprobar que queda claro que el voto de un interino cuenta en contra de cualquier cambio del presupuesto. -->
 
 ---
 
@@ -639,6 +648,7 @@ Al concluir el mandato, los representantes salientes conservan sus cargos con ca
 Todas las votaciones del Legislativo son públicas y quedan registradas en un sistema auditable por cualquier ciudadano. El voto de cada representante debe ser conocido o verificable por sus electores.
 
 En las votaciones del Poder Legislativo, los niveles de consenso se calculan sobre el número total de escaños. No existen la abstención ni el voto en blanco: un representante que no emita voto a favor se contabiliza como voto en contra. Los escaños vacantes se contabilizan igualmente como votos en contra.
+<!-- TODO (26/11/2026): mejorar la frase del voto en contra. Dice "que no emita voto a favor", pero debe cubrir también al representante que no puede votar ó al que la Constitución se lo impide (por ejemplo un interino con los presupuestos), y dejar claro que un voto emitido de manera ilegal no cuenta. -->
 
 La mayoría requerida por defecto para aprobar, modificar o derogar leyes es de consenso de Nivel N1, salvo en los casos en que esta Constitución establezca mayorías cualificadas específicas.
 
@@ -655,6 +665,7 @@ El Legislativo no podrá aprobar más de 7 leyes por semana.
 El Presidente de la República es elegido conforme a los artículos 29 a 31.
 
 Su mandato es de 5 años. Si la elección se convoca antes del fin del mandato, el elegido completa el mandato en curso. Ninguna persona puede ejercer la Presidencia más de dos mandatos consecutivos. Tras dos mandatos consecutivos, debe transcurrir al menos un mandato presidencial completo antes de poder ser elegido nuevamente.
+<!-- KNOWN ISSUE (22/11/2026): si el Presidente muere poco antes del fin del mandato, por ejemplo 45 días antes, se elige a alguien que gobernará muy poco tiempo, quizá un solo día. Es improbable y se acepta para que no se desincronice el ciclo electoral. -->
 
 Los parámetros numéricos de este artículo pueden modificarse mediante consenso de Nivel N6. Estos son: 5 años de mandato, 2 mandatos consecutivos máximo y 1 mandato de espera antes de poder ser reelegido.
 
@@ -682,6 +693,7 @@ El Presidente puede delegar la preparación y propuesta de decisiones en los min
 El Presidente nombra un Vicepresidente. Su mandato coincide con el del Presidente.
 
 Si el Presidente fallece, dimite o es declarado incapaz conforme al artículo 39, el Vicepresidente asume la Presidencia con carácter interino. Se convocan nuevas elecciones presidenciales en un plazo máximo de 45 días desde la asunción interina, salvo durante estados de excepción conforme al artículo 80. El Vicepresidente interino puede presentarse como candidato. Quien asuma la Presidencia interina queda sujeto a las mismas responsabilidades, obligaciones y consecuencias que el Presidente electo. Si las elecciones no se celebran dentro del plazo establecido, quien ocupe la Presidencia interina se considera usurpador del cargo, con todas las consecuencias legales aplicables.
+<!-- TODO (26/11/2026): el artículo 29 ya fija 15 años de prisión como mínimo para el usurpador en toda elección presidencial; poner aquí lo mismo donde dice "con todas las consecuencias legales aplicables". -->
 
 Si el Presidente es cesado mediante el mecanismo de autodestrucción mutua conforme al artículo 51, el Vicepresidente asume la Presidencia con carácter interino hasta la celebración de las nuevas elecciones. Durante este periodo, el Vicepresidente interino ejerce exclusivamente funciones de mantenimiento del orden institucional: no puede aprobar nuevos presupuestos, nombrar ni cesar ministros, ni iniciar nuevas políticas.
 
@@ -1282,6 +1294,7 @@ El Poder Ejecutivo puede emitir decretos exclusivamente durante un estado de exc
 ### Artículo 80: Límite 4 - Control Parlamentario
 
 Durante cualquier estado de excepción, el Poder Legislativo funciona con normalidad. El mecanismo de autodestrucción mutua (artículos 51 y 52) queda suspendido durante el estado de excepción. Las elecciones previstas se posponen únicamente en caso de imposibilidad física objetiva conforme al artículo 82. Esta suspensión aplica también al plazo de 45 días para nuevas elecciones presidenciales establecido en el artículo 38 (sucesión presidencial); mientras dure la suspensión, la penalización por usurpación del artículo 38 no es aplicable. El Poder Legislativo determina mediante consenso de Nivel N1 cuándo ha cesado la imposibilidad física objetiva. Una vez determinado, las elecciones se celebran en un plazo máximo de 45 días conforme al artículo 38 y la penalización por usurpación se reactiva.
+<!-- TODO (26/11/2026): (1) este artículo solo cita la usurpación del artículo 38; el 29 la generaliza a toda elección presidencial y también debe citarse. (2) Analizar si el concepto de usurpación merece un artículo propio: está repartido entre el 29, el 38 y este, con muchas referencias cruzadas. (3) Discrepancia rara: el 29 es pétreo y apunta a algo importante de este artículo, que no lo es. A lo mejor este artículo debería ser pétreo, ó a lo mejor la usurpación debe ir en un artículo aparte, que tiene toda la pinta; decidirlo al llegar aquí. -->
 
 ---
 
@@ -1341,6 +1354,7 @@ La finalización no requiere acto positivo adicional: opera automáticamente. Tr
 ---
 
 # TÍTULO IV: REFORMA Y PROTECCIÓN CONSTITUCIONAL
+<!-- TODO: no sé si he escrito cosas para evitar el expandir, añadir, el numero de articulos. Es peligroso ya que podrian ser contradictorios con existentes y demás, pensar si deberia añadir la capacidad de añadir articulos, ó simplemente negarla. -->
 ### Artículo 85: Cláusulas Pétreas - Núcleo Intangible
 
 Los siguientes principios constitucionales son cláusulas pétreas: no pueden ser eliminados mediante el procedimiento de reforma ordinaria establecido en los artículos 87 y 88. Solo pueden modificarse mediante el procedimiento especial establecido en el artículo 86:
@@ -1392,6 +1406,8 @@ Si la segunda votación no alcanza las mayorías requeridas, la propuesta de ref
 La reforma entra en vigor transcurridos 3 meses desde la segunda votación.
 
 Periodo de espera:
+<!-- ISSUE 2: Si al final se aprueba, el cooldown no deberia ser 21 años, pues una mala decision deberia ser cambiable en 2 años. No 21. El 21 es para castigar a quien comienza un cambio sin tener consenso social. Quizá, reducirlo, 21 años quiza es demasiado, pensar. -->
+<!-- ISSUE 1: El cooldown se deberia activar por via, no general, pq sino el legislativo falla a proposito y deja al pueblo sin poder empezarlo. -->
 Una vez completado el procedimiento de reforma de una cláusula pétrea, independientemente de si la reforma es aprobada o rechazada, esa misma cláusula no puede someterse a nuevo procedimiento de reforma hasta transcurridos 21 años desde la última votación del procedimiento.
 
 Parámetros configurables de las cláusulas pétreas:
@@ -1414,12 +1430,14 @@ Toda parte de esta Constitución, salvo las cláusulas pétreas establecidas en 
 Cuando un artículo contiene parámetros con un nivel de protección específico, cualquier reforma de ese artículo, sea de una parte ó de su conjunto, requiere un consenso igual ó superior al mayor nivel de protección de los parámetros que contiene, y nunca inferior al establecido en este artículo. Como única excepción, un parámetro cuyo nivel de protección sea inferior a ese máximo puede modificarse, él solo, con su propio nivel.
 
 Las penas que esta Constitución impone a los miembros del Poder Legislativo, solos ó junto con otros cargos públicos, solo pueden modificarse ó eliminarse conforme al artículo 86. Su mínimo y su máximo son los escritos en el artículo que las establece.
+<!-- TODO: osea, las sanciones pueden alterarse dentro del rango permitido, pero nunca quitarse sino es por el proceso del 85 -->
 
 La reforma ordinaria entra en vigor transcurridos 3 meses desde la aprobación.
 
 Ninguna reforma ordinaria deberá contravenir una cláusula pétrea. Cualquier ciudadano puede impugnarla ante los tribunales por ese motivo, y se juzga como una ley conforme al artículo 55. Estos procedimientos deben tramitarse con prioridad absoluta sobre cualquier otro.
 
 La reforma declarada contraria a una cláusula pétrea es nula y queda eliminada de esta Constitución, y el texto anterior a ella recupera su vigencia. Los legisladores que votaron a favor de ella serán sancionados conforme a los artículos 56 y 57. Si se declara nula después de haber entrado en vigor, toda ley y todo acto aprobados a su amparo son nulos también y quedan eliminados del ordenamiento jurídico.
+<!-- TODO (26/11/2026): al revisar los artículos 55 a 57, decidir si es adecuado referenciarlos aquí, y cuadrar quién puede impugnar y recurrir (aquí cualquier ciudadano; en el 55, ciudadano con derecho a voto). -->
 
 Añadir un artículo a esta Constitución solo puede hacerse mediante el procedimiento del artículo 86.
 
@@ -1452,6 +1470,9 @@ Ambas vías de iniciativa requieren la aprobación final conforme a las mayoría
 Un procedimiento de secesión comienza con su declaración formal conforme al artículo 90. Su duración mínima, desde la declaración formal hasta la primera vuelta de la votación del artículo 91, es de 84 años, cuatro generaciones de 21 años. Alcanzada la duración mínima, el territorio a independizarse dispone de 21 años para celebrar la votación y cumplir las condiciones establecidas por la ley.
 
 La ley podrá establecer requisitos y condiciones para el procedimiento de secesión. Podrán ser exigentes, pero deben poder cumplirse dentro de los plazos de este artículo y no pueden impedir ni retrasar la declaración formal ni la votación. Bajo ninguna circunstancia puede establecerse un número mínimo ni máximo de personas, ni de población del territorio, para iniciar ó aprobar una secesión.
+
+<!-- TODO: añadir en arg2. no se han añadido limites de poblacion por territprio que se quiera independizar pq se espera que esos límites aparezcan de forma natural, es deicr, un procedimiento de secesion de 100 perosnas en un territorio de 1 millon no podrá funcionar pq 100 perosnas no pueden hacer un ejercito, pq no son autosuficientes seguiramente etc etc. Se espera que estos limites reales definan el limite, ahora, si que habria que añdir en elarituclado que no se podrá añadir bajo ninguna circunstanci un límite de perosnas en el grupo ni minimo ni maximo requerido para independizarse. Por si acaso y por se coherentes, pues es un limite muy vraible y arbitrariamente definible, asi que es perfecto para el abuso, asi que nada, que surga de manrera natural. -->
+<!-- ARG PARTE 2, notas del autor del 29/10 y 7/11: el año entre vueltas, si en la primera hay menos del 75%, da tiempo para convencer a los demás y, si hay más, un último tiempo para reflexionar si de verdad se desea; por eso la primera vuelta no tiene umbral. Cuatro generaciones porque normalmente no ves a los hijos de tus nietos; entre 3 y 5 solo en la argumentación. Espera proporcional porque resetear del todo con una voluntad clara y sostenida es injusto. Proceso de libertad política colectiva al estilo de Trevijano. La delimitación se fija al inicio y votan los que puedan votar en ese territorio. -->
 
 ---
 
