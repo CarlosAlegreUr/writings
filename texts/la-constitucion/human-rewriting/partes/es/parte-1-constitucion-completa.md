@@ -49,7 +49,6 @@ Se establece la siguiente jerarquía de legitimidad democrática, de mayor a men
 2. Poderes delegados: Legislativo (Subtítulo 1 del Título III), Ejecutivo (Subtítulo 2 del Título III) y Judicial (Subtítulo 3 del Título III), iguales entre sí y sujetos a control recíproco conforme a los mecanismos establecidos en esta Constitución (Subtítulos 4-10 del Título III).
 
 El Poder Popular puede oponerse a las decisiones de cualquier poder delegado únicamente conforme a los procedimientos establecidos en esta Constitución. Ningún poder delegado prevalece sobre otro; sus conflictos se resuelven mediante los mecanismos de control mútuo que esta Constitución establece.
-<!-- TODO (26/12/2026): la lista del punto 1 no nombra la anulación popular de decisiones administrativas (artículo 60) ni la destitución popular de cargos públicos (artículo 61), que escribió una IA ese día; añadirlas aquí si se quedan. En el punto 2, "Subtítulos 4-9" pasó a "4-10" al añadirse el Subtítulo 8, Organismos Monetarios. -->
 
 ---
 
@@ -119,7 +118,6 @@ Ningún derecho fundamental, ya sea esencial (artículo 7) o complementario (art
 Las restricciones de derechos derivadas de condena penal firme se rigen por la ley, dentro de los límites de esta Constitución.
 
 Las condenas establecidas en esta Constitución no admiten reducción por ningún motivo.
-<!-- TODO (24/12/2026), para cuando se revise este artículo: con el artículo 13 las condenas ya no las fija la Constitución, las elige el juez entre un mínimo y un máximo, así que "las condenas establecidas en esta Constitución" se queda sin objeto claro. No se ha quitado la frase porque es la única regla de todo el texto contra rebajar ó indultar una condena. Propuesta: "Las condenas impuestas por los delitos que esta Constitución declara no admiten reducción por ningún motivo." Pensar también si esta regla debe vivir en el artículo 13. -->
 
 ---
 
@@ -185,7 +183,7 @@ Este artículo se aplicará a los siguientes trámites entre el Estado y la ciud
 
 Sea cual sea el método que se elija para un trámite, quien tenga derecho a realizarlo deberá poder presentarlo durante al menos 4 horas cada día laborable y 2 horas cada día no laborable del plazo que tenga para ello. Ninguna ley, autoridad ni persona podrá impedirlo ni retrasarlo. Cuando un cargo público deba tramitarlo en persona, no podrá obligársele a estar disponible para ello más de 6 horas al día.
 
-Para realizar un trámite solo podrá y deberá exigirse lo que el artículo que lo regula diga expresamente. Un trámite solo podrá y deberá rechazarse por los motivos que diga el artículo que lo regula. Todo rechazo deberá constar en un registro público, con su motivo, y el trámite podrá volver a presentarse pasado el tiempo que fije el artículo que lo regula.
+Para realizar un trámite solo podrá y deberá exigirse lo que el artículo que lo regula diga expresamente. Un trámite solo podrá y deberá rechazarse por los motivos que diga el artículo que lo regula, ó porque lo realice el mismo juez que deba tramitarlo. Todo rechazo deberá constar en un registro público, con su motivo. El trámite que se rechace, ó que no se acepte ni se rechace en el plazo que fije el artículo que lo regula, podrá volver a presentarse sin espera.
 
 Todo trámite que no se rechace deberá constar en un registro público dentro del plazo que fije el artículo que lo regula.
 
@@ -197,7 +195,7 @@ Ningún límite que la ley ponga a un trámite, y que esta Constitución no cons
 
 Quien sufra represalias por haber realizado un trámite conforme a esta Constitución tendrá derecho a que la causa se juzgue ante un juez de fuera de su distrito, a su elección.
 
-Deberá ser condenado a la pena que establezca el artículo que regula el trámite el juez que debía tramitarlo ó, cuando lo tramite una tecnología, el cargo público responsable de ella, en estos nueve casos:
+Deberá ser condenado a la pena que establezca el artículo que regula el trámite el juez que debía tramitarlo ó, cuando lo tramite una tecnología, el cargo público responsable de ella, en estos ocho casos:
 
 1. Que el trámite no pueda presentarse durante las horas que garantiza este artículo.
 2. Que se exija para el trámite algo que el artículo que lo regula no permite.
@@ -207,25 +205,14 @@ Deberá ser condenado a la pena que establezca el artículo que regula el trámi
 6. Que se rechace y no conste el rechazo ó su motivo.
 7. Que no se acepte ni se rechace en el plazo que fije el artículo que lo regula.
 8. Que lo que conste en un registro público sobre un trámite sea falso.
-9. Que lo que conste en un registro público sobre un trámite se altere ó se borre.
 
 La única excepción a esta condena es que la infracción se haya llevado a cabo por una causa de fuerza mayor relacionada con la salud del juez que debía tramitarlo: un problema de salud que no pudo preverse ó que, previsto, no pudo evitarse.
 
+Quien altere ó borre, en cualquier momento, lo que conste en un registro público sobre un trámite deberá ser condenado a la pena que establezca el artículo que regula el trámite. Un dato falso que conste en un registro público solo podrá corregirse añadiendo que es falso y cuál es el dato correcto, sin alterar ni borrar lo que ya constaba.
+
+Quien presente un dato falso al realizar un trámite deberá ser condenado a la pena que fije la ley.
+
 Los parámetros numéricos de este artículo solo podrán modificarse mediante el procedimiento de reforma del artículo 86.
-<!-- TODO (28/12/2026): artículo nuevo, escrito frase a frase con el autor el 27 y el 28/12/2026. Ese mismo día se adaptaron a él los artículos que nombra en su primer párrafo (15, 16, 17, 26, 31, 90, 94 y 97) y las listas de los que remiten al 17 (22, 28, 59, 60 y 61); cada uno lleva comentarios TODO del 28/12/2026 con lo suyo. De esa adaptación salieron 14 preguntas para el autor. La 1 quedó resuelta el 28/12/2026: lo exigible debe exigirse y los motivos de rechazo obligan a rechazar ("solo podrá y deberá"), aquí y en los artículos 15, 16, 17, 26, 31 y 94. Las otras 13 van debajo, una por comentario, en el orden en que se van a tratar: de la 2 a la 10, para decidir ya; de la 11 a la 13, para más tarde; la 14 no pide decisión. Borrar cada comentario cuando su pregunta quede resuelta. -->
-<!-- TODO (28/12/2026), pregunta 2 de 14: los topes diarios. Son, en el artículo 15, el máximo de 10 aportaciones al día por juez y una aportación por persona, juez y día; y en los artículos 59, 60, 61 y 97, 2 anuncios al día por juez. El autor los puso para que nadie pueda mandar a prisión a un juez presentándole más trámites de los que puede tramitar en plazo. Hoy están escritos como motivos de rechazo, y desde que todos los motivos obligan dan tres problemas: el juez que tramite la aportación número 11 del día es condenado por aceptarla; 10 aportaciones cierran a un juez para todos los demás durante el resto del día, y en el artículo 15 quien no llega a presentar va a prisión; y cada rechazo hay que hacerlo también en plazo y dejar constancia de él, así que no libran al juez de una avalancha. Decidir si se quitan, que es lo que recomiendan los análisis, ó si se quedan como los únicos motivos que permiten rechazar sin obligar. Si se quitan, decidir qué protege al juez al que le presentan una avalancha de trámites cuando tramita en persona: hoy, nada. -->
-<!-- TODO (28/12/2026), pregunta 3 de 14: la espera para volver a presentar un trámite rechazado. Este artículo dice que el trámite "podrá volver a presentarse pasado el tiempo que fije el artículo que lo regula" (2 horas en casi todos). Pero volver antes de ese tiempo no figura como motivo de rechazo en ningún artículo, así que quien rechace por eso rechaza por un motivo que el artículo no permite. Tampoco dice si la espera vale también para ir a otro juez. Decidir. -->
-<!-- TODO (28/12/2026), pregunta 4 de 14: el silencio. Si pasa el plazo y el trámite ni se acepta ni se rechaza, este artículo castiga a quien debía tramitarlo, pero no dice qué puede hacer el ciudadano: solo habla de volver a presentar después de un rechazo. Tampoco dice si el mismo trámite puede presentarse a la vez ante dos jueces, ni cuál vale si los dos lo aceptan. El artículo 22 es el único que lo resuelve, con "rechazados ó no registrados a tiempo". Decidir. -->
-<!-- TODO (28/12/2026), pregunta 5 de 14: el caso 8, "Que lo que conste en un registro público sobre un trámite sea falso". Leído al pie de la letra, alcanza al juez que deja constancia fiel de un dato falso que le dio el ciudadano, por ejemplo la cuantía de una aportación. Decidir si se quiere así, ó si el caso debe castigar solo que conste algo distinto de lo que se presentó. -->
-<!-- TODO (28/12/2026), pregunta 6 de 14: quién es "el juez que debía tramitarlo" en dos situaciones. Una: en el caso 1, cuando ningún juez atiende durante las horas garantizadas y el trámite podía presentarse ante cualquiera. Otra: en los casos 8 y 9, cuando lo que consta en el registro se falsea, se altera ó se borra años después de tramitado; en una secesión ó una unión debe durar hasta 105 años. Decidir. -->
-<!-- TODO (28/12/2026), pregunta 7 de 14: un juez tramitando lo suyo. El artículo 15 impide que un juez tramite una aportación suya ó destinada a su candidatura, y el artículo 28 impide tramitar al representante y a sus suplentes, pero no hay una regla general. Decidir si este artículo debe prohibir a un juez tramitar un trámite propio ó que le afecte. -->
-<!-- TODO (28/12/2026), pregunta 8 de 14: las horas de un trámite sin plazo. Este artículo garantiza las horas "cada día laborable" y "cada día no laborable del plazo que tenga para ello". Anunciar una recogida de firmas (artículos 22, 28, 59, 60, 61, 90 y 97) no tiene plazo, así que, al pie de la letra, no tiene horas garantizadas. Decidir cómo se dice. -->
-<!-- TODO (28/12/2026), pregunta 9 de 14: la policía como autoridad de reserva. Estaba en los artículos 28, 59, 60, 61, 90 y 97 para cuando faltaran todos los jueces, y salió de ellos en la adaptación porque este artículo dice que quien tramita en persona debe ser un juez y que vale cualquiera. Confirmar que sale, ó decidir qué la sustituye. -->
-<!-- TODO (28/12/2026), pregunta 10 de 14: la verificación de firmas, en el artículo 17 y en las siete listas. Tres cosas: (a) si la multa por pasarse del plazo debe seguir alcanzando a jueces que no tramitan la verificación (todos los de la nación, los del distrito ó los del territorio, según el artículo), y si pueden colaborar en ella; (b) qué pasa si el juez que debe verificar está y no verifica, porque otro juez solo entra "en su ausencia"; (c) si basta la multa de la verificación para quien deja constar un resultado falso, lo altera ó lo borra, y cómo se deja sin efecto una certificación falsa. -->
-<!-- TODO (28/12/2026), pregunta 11 de 14, para más tarde: los artículos 58 y 88 no se adaptaron. Sus recogidas de firmas no remiten al artículo 17. Decidir, al llegar a ellos, si lo usan y con qué forma (TODO en cada uno). -->
-<!-- TODO (28/12/2026), pregunta 12 de 14, para más tarde: con qué consenso se aprueba la ley que fije el método de la revocación (artículo 28) y de la anulación de decisiones legislativas (artículo 59). Hoy vale el general de este artículo: Nivel N4, y N2 durante el Proceso de Arranque. Esos dos trámites van contra quienes aprueban esa ley. Decidir, al revisar el 28 y el 59, si indican un nivel más alto. -->
-<!-- TODO (28/12/2026), pregunta 13 de 14, para más tarde: este artículo prohíbe impedir ó retrasar un trámite a toda "ley, autoridad ni persona", pero sus penas solo alcanzan al juez que debía tramitarlo ó al cargo público responsable de la tecnología. Decidir, en la pasada final de penas, si hace falta una pena para cualquier otra persona que lo impida. -->
-<!-- TODO (28/12/2026), pregunta 14 de 14, sin decisión: el párrafo de los límites de la ley solo frena los límites "que la ley ponga". Los que pone la propia Constitución, como un solo procedimiento en curso por decisión (artículo 59) ó el solape de territorios (artículo 90), sí dejan que una persona impida a otra realizar el trámite. Está escrito así a propósito; es para tenerlo presente al revisar esos límites. -->
 
 ---
 
@@ -261,11 +248,7 @@ Sin embargo, el mínimo y el máximo de una pena deberán mantenerse siempre den
 
 ### Artículo 14: Secesión y Unión
 
-<!-- TODO ARG PARTE 2 (7/11/2026): argumentar por qué N4 en este caso. Más ó menos: porque es un límite entendible, 3 de 4 tienen ya la fuerza absoluta, y en situaciones tan probablemente bélicas como esta es mejor no dejarlas a una minoría.
-
-TODO 2: prohinir a un terrotirio es un sintentido, prohibi a  ciudadnos o indiviuo el deerecho a inical el proceso etc ya en cada caso conforme al procedicmiento que eliga como final, ahroa de moemnto esta AI generated -->
 Queda prohibido impedir por ley a cualquier territorio de la nación el ejercicio del derecho a iniciar un procedimiento de secesión conforme a los artículos 89 a 93, a cualquier territorio exterior el de iniciar un procedimiento de unión integrante conforme a los artículos 94 a 96, y al pueblo el de iniciar un procedimiento de unión desintegrante a otro Estado conforme a los artículos 97 a 99. Toda ley que regule ó afecte a estos procedimientos requiere, para su aprobación ó derogación, consenso de Nivel N4; durante el Proceso de Arranque, de Nivel N2. Sin embargo, bajo ninguna circunstancia pueden prohibirse ni suprimirse.
-<!-- TODO (26/12/2026): este artículo dice que no puede impedirse "a cualquier territorio exterior" iniciar una unión integrante; desde la reescritura del artículo 94 la inician un ciudadano de la nación y la autoridad del otro Estado. Cuadrar la frase. -->
 
 ---
 
@@ -287,7 +270,6 @@ Estas reglas de financiación se aplican a todas las elecciones reguladas por es
 La ley podrá regular la financiación electoral para limitar la influencia desigual del capital y de los recursos entre los candidatos, pero ninguna ley podrá eliminar ni rebajar las reglas de este artículo. Toda ley que regule cualquier aspecto de la financiación electoral, incluidos los que este artículo encarga a la ley, deberá aprobarse, reformarse ó derogarse mediante consenso de Nivel N4. Las leyes que este artículo encarga, y la ley que fije el método para presentar una aportación conforme al artículo 11, deberán aprobarse durante el Proceso de Arranque, mediante consenso de Nivel N3.
 
 Quien, desde un cargo público, ordene ó apruebe una financiación que incumpla las reglas de este artículo será condenado a pena de prisión con un mínimo de 3.650 días (10 años), y quedará inhabilitado permanentemente para ejercer cualquier cargo público.
-<!-- TODO (27/12/2026): pena que alcanza a miembros del Poder Legislativo, junto con los demás cargos públicos. El artículo debe escribir él mismo el mínimo y el máximo (artículo 87); falta que el autor fije el máximo. -->
 
 - Financiación pública:
 
@@ -300,25 +282,18 @@ El Estado no podrá financiar ni subvencionar a los partidos políticos, ni a ni
 Solo los ciudadanos con derecho a voto podrán aportar dinero, bienes ó servicios a un candidato. Ninguna persona jurídica podrá hacerlo, y nadie podrá aportar en nombre de otro ni a través de intermediarios que oculten quién paga. Ninguna aportación podrá ser inferior al 1% del salario mínimo mensual.
 
 Toda aportación deberá ser pública. Quien la realice deberá presentarla, con su cuantía, su destino, bajo su propio nombre y con una prueba de que la aportación es real y conforme a la cuantía declarada, en un plazo máximo de 2 semanas desde el momento de la aportación y siempre al menos 14 días antes de la votación a la que se presente el candidato. Podrá presentarla por él otra persona, con su autorización. La ley deberá fijar qué pruebas y qué autorizaciones son válidas. Quien no la presente en ese plazo será condenado a pena de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año).
-<!-- TODO (28/12/2026): el artículo pide que la aportación se presente bajo el nombre de quien la realiza, pero no dice que pueda exigirse un documento de identidad a quien la presenta, y el artículo 11 solo deja exigir lo que este artículo diga expresamente. Decidir si se añade. -->
 
-Una aportación solo podrá y deberá rechazarse por seis motivos: que la realice el juez que deba tramitarla, que se destine a la candidatura de ese juez, que ese juez ya haya recibido ese día otra aportación de quien la realiza, que le falte alguno de esos datos, que la prueba ó la autorización no sea válida, ó que ese juez ya haya recibido 10 aportaciones ese día. La aportación deberá tramitarse en un plazo máximo de 3 días desde su presentación. En los casos del artículo 11, la pena será de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año).
-<!-- TODO (28/12/2026): falta el tiempo que debe pasar antes de volver a presentar una aportación rechazada. El artículo 11 manda que lo fije este artículo, y hoy no fija ninguno. Cuando el autor lo decida: añadir, detrás de la lista de motivos, la frase "Si se rechaza, podrá volver a presentarse pasadas [tiempo].", y añadir a la Configurabilidad "[tiempo] para volver a presentar una aportación rechazada". -->
-<!-- TODO (28/12/2026): el máximo de 10 aportaciones al día y el "una por persona y día" se pusieron "de momento" y se han conservado, adaptados (ahora se cuenta a quien realiza la aportación, no a quien la presenta, para que no choque con la autorización). El análisis recomienda quitar los dos: quien encuentra al juez completo sigue obligado a presentar bajo pena de prisión; el máximo puede bajarse a 5 con Nivel N1 y vaciar las horas que garantiza el artículo 11; y el juez que acepte por error una segunda aportación del mismo día cae en el caso 3 del artículo 11. Desde que todos los motivos obligan a rechazar (decisión del autor del 28/12/2026), cae también el juez que tramite la aportación número 11 del día. No pueden pasar a la ley, porque el artículo 11 solo deja rechazar por los motivos de este artículo. Coste de quitarlos: nada protegería al juez al que le presentan miles de aportaciones para que no pueda tramitarlas en 3 días. Decidir. -->
-<!-- TODO (28/12/2026): adaptado al artículo 11. Han salido de este artículo, porque ya lo da el artículo 11: "ante un juez"; el lugar de trabajo y el horario de atención del juez, con sus 4 horas en día laborable y 2 en no laborable (aquí se cambiaban con Nivel N6; en el artículo 11, solo por reforma pétrea); que el motivo del rechazo conste en un registro público; y a quién alcanza la pena del juez. "Registrarla en un sistema público auditable en un plazo máximo de 3 días" ha pasado a "tramitarse en un plazo máximo de 3 días desde su presentación". Ojo: antes una aportación rechazada podía volver a presentarse en el acto, ante el mismo juez ó ante cualquier otro; por el artículo 11 hay que esperar el tiempo que fije este artículo, que todavía no fija ninguno. -->
+Una aportación solo podrá y deberá rechazarse por tres motivos: que se destine a la candidatura del juez que deba tramitarla, que le falte alguno de esos datos, ó que la prueba ó la autorización no sea válida. La aportación deberá tramitarse en un plazo máximo de 3 días desde su presentación. En los casos del artículo 11, la pena será de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año).
 
 El Estado deberá publicar, en un plazo máximo de 1 semana desde la inscripción de cada candidato, el dinero, los bienes y los servicios que ese candidato haya recibido durante el año anterior a su inscripción, y el origen de cada uno. El candidato deberá entregar, en ese mismo plazo, los datos de los que el Estado no tenga la información completa, y el Estado deberá publicarlos en un plazo máximo de 1 semana desde que los reciba. La ley deberá designar al responsable estatal de esta publicación y fijar las penas para ese responsable y para el candidato que incumplan esta obligación ó den información falsa. Esas penas deberán incluir tiempo de prisión.
-<!-- TODO: limitar cuándo puede inscribirse un candidato (arts. 24 y 29), por transparencia de la financiación electoral. Hoy quien se inscribe el último día puede ver publicados sus datos después de la votación. Decidido el 8/12/2026; falta fijar el límite. -->
 
-Toda aportación que incumpla estas reglas será expropiada. Quien realice una aportación en nombre de otro ú oculte quién la paga será condenado a pena de prisión, cuyo mínimo no podrá ser inferior a 2.920 días (8 años). Esta pena solo podrá imponerse por acción, nunca por omisión. Realizar una aportación inferior al mínimo será delito, y la ley fijará su pena, que deberá incluir tiempo de prisión ó trabajos comunitarios. Dar un dato falso al presentar una aportación, sea de manera intencionada ó accidental, será delito, y la ley fijará su pena.
-<!-- TODO (26/12/2026): falta decir la naturaleza de la pena del dato falso; el artículo 13 obliga a indicarla. -->
+Toda aportación que incumpla estas reglas será expropiada. Quien realice una aportación en nombre de otro ú oculte quién la paga será condenado a pena de prisión, cuyo mínimo no podrá ser inferior a 2.920 días (8 años). Esta pena solo podrá imponerse por acción, nunca por omisión. Realizar una aportación inferior al mínimo será delito, y la ley fijará su pena, que deberá incluir tiempo de prisión ó trabajos comunitarios.
 
 Quien amenace ó cause daño físico a una persona por motivo de sus aportaciones será condenado a pena de prisión, cuyo mínimo no podrá ser inferior a 1.460 días (4 años).
-<!-- TODO (26/12/2026): las penas de este artículo solo tienen escrito el mínimo que no se puede rebajar; decidir si alguna necesita también un máximo que no se pueda superar (artículo 13). -->
 
 - Configurabilidad:
 
-Los siguientes parámetros numéricos podrán modificarse mediante consenso de Nivel N6: 2 semanas para presentar una aportación, 14 días de antelación mínima a la votación, 3 días para tramitarla, 1 año de datos de cada candidato, 1 semana para que el Estado los publique, 1 semana para que el candidato entregue los que falten y 1 semana para que el Estado publique estos últimos. El mínimo de una aportación y el máximo de 10 aportaciones al día por juez podrán modificarse mediante consenso de Nivel N1; este último, solo entre 5 y 35. Los límites de 5 y 35 podrán modificarse mediante consenso de Nivel N4; durante el Proceso de Arranque, de Nivel N3.
+Los siguientes parámetros numéricos podrán modificarse mediante consenso de Nivel N6: 2 semanas para presentar una aportación, 14 días de antelación mínima a la votación, 3 días para tramitarla, 1 año de datos de cada candidato, 1 semana para que el Estado los publique, 1 semana para que el candidato entregue los que falten y 1 semana para que el Estado publique estos últimos. El mínimo de una aportación podrá modificarse mediante consenso de Nivel N1.
 
 ---
 
@@ -331,14 +306,10 @@ Toda campaña electoral deberá ser transparente. Cada mensaje deberá indicar q
 Durante el periodo de reflexión, los candidatos solo podrán dirigirse al electorado mediante actos públicos en espacios previamente acordados, con la misma cantidad de tiempo y las mismas condiciones para cada candidato. Estos actos y su retransmisión íntegra y en directo son la única campaña electoral permitida.
 
 Quien, durante el periodo de reflexión, haga campaña electoral fuera de los límites de esta Constitución, ó cobre ó pague por ella, podrá y deberá ser condenado a pena de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año), si alguien lo denuncia dentro de los 3 días siguientes. Pasado ese plazo sin denuncia, ya no podrá ser perseguido por ello.
-<!-- TODO (26/12/2026): las penas de este artículo solo tienen escrito el mínimo que no se puede rebajar; decidir si alguna necesita también un máximo que no se pueda superar (artículo 13). -->
-<!-- TODO (28/12/2026): "dentro de los 3 días siguientes" no dice siguientes a qué. Sin eso no se sabe en qué días garantiza el artículo 11 que se pueda denunciar, ni cuándo una denuncia está fuera de plazo. Solo puede decidirlo el autor: "a esa campaña" ó "a la votación". -->
 
 El candidato que la haga él mismo pierde además su candidatura ó, si ya ha sido elegido, el cargo. Deberá declararlo un juez en el plazo máximo de 3 días desde la denuncia, y el motivo deberá constar en un registro público. Si pierde el cargo, la nueva elección queda convocada ese mismo día, en el plazo del artículo 38 si es la presidencial y en el del artículo 24 si es de distrito. Esta pérdida no conlleva la inhabilitación del artículo 12.
 
 Lo único que podrá y deberá exigirse a quien denuncia es que identifique la campaña que denuncia. La denuncia solo podrá y deberá rechazarse por dos motivos: que no identifique la campaña que denuncia, ó que se presente fuera del plazo para denunciar.
-<!-- TODO (28/12/2026): faltan tres datos que el artículo 11 manda fijar a este artículo y que solo puede decidir el autor: el tiempo que debe pasar antes de volver a presentar una denuncia rechazada; el plazo máximo para tramitar la denuncia, que debe ser menor que los 3 días que el juez tiene desde la denuncia; y la pena de los casos del artículo 11, con su naturaleza (artículo 13). Los dos plazos deberán añadirse a la Configurabilidad. -->
-<!-- TODO (28/12/2026): decidir si a quien denuncia se le exige además un documento de identidad oficial, con su motivo de rechazo. -->
 
 La ley electoral deberá establecer los detalles organizativos.
 
@@ -350,9 +321,7 @@ Los parámetros numéricos de este artículo podrán modificarse mediante consen
 
 ### ARTÍCULO 17: Recogida y Verificación de Firmas
 
-El procedimiento común a toda iniciativa popular de esta Constitución que requiera firmas es el siguiente. Cada artículo que remita a este deberá fijar quién puede iniciarla, el documento exigible a quien anuncia, los motivos de rechazo del anuncio, el umbral de firmas requeridas para la aceptación, el plazo máximo de recogida, el plazo para volver a presentar un anuncio ó unas firmas rechazados, el plazo máximo para registrar el anuncio y la presentación de firmas, con su pena, y el plazo máximo de verificación, con su pena. En los casos del artículo 11 que afecten al anuncio ó a la presentación, la pena será la que el artículo que regula la iniciativa fije junto al plazo máximo para registrarlos; en los que afecten a la verificación, la que fije junto al plazo máximo de verificación.
-<!-- TODO (28/12/2026): la última frase es nueva. Las iniciativas con firmas tienen dos penas, una por registrar tarde y otra por verificar tarde, y el artículo 11 castiga nueve casos con "la pena que establezca el artículo que regula el trámite": se ha deducido que cada caso lleva la pena del paso al que afecta. Confirmar. -->
-<!-- TODO (28/12/2026): adaptado al artículo 11. Han salido de este artículo, porque ya lo da el artículo 11: "ante la autoridad competente"; el lugar de trabajo y el horario de atención, con sus 4 horas cada día laborable; que el motivo del rechazo conste en un registro público y que el anuncio pueda volver a presentarse; la obligación de tramitar el anuncio en plazo, con su pena; la excepción del daño físico que requiera atención hospitalaria; y que la ley fije el método de verificación con Nivel N4, y N2 en el Arranque. Es nueva la frase de lo que debe fijar cada artículo que remita a este, que ahora pide también los motivos de rechazo del anuncio. La presentación tenía "las mismas reglas, plazos y penas que el anuncio" y ahora tiene escritos sus tres motivos de rechazo. -->
+El procedimiento común a toda iniciativa popular de esta Constitución que requiera firmas es el siguiente. Cada artículo que remita a este deberá fijar quién puede iniciarla, el documento exigible a quien anuncia, los motivos de rechazo del anuncio, el umbral de firmas requeridas para la aceptación, el plazo máximo de recogida, el plazo máximo para registrar el anuncio y la presentación de firmas, con su pena, y el plazo máximo de verificación, con su pena. En los casos del artículo 11 que afecten al anuncio ó a la presentación, la pena será la que el artículo que regula la iniciativa fije junto al plazo máximo para registrarlos; en los que afecten a la verificación, la que fije junto al plazo máximo de verificación.
 
 - Anuncio:
 
@@ -361,18 +330,14 @@ La recogida de firmas deberá anunciarse oficialmente.
 Lo único que podrá y deberá exigirse a quien anuncia es un documento de identidad oficial que permita verificar que cumple las condiciones del artículo que regula la iniciativa, además de lo que el artículo que regula la iniciativa exija expresamente. El anuncio solo podrá y deberá rechazarse si esa documentación es inválida ó incompleta, ó por los motivos de rechazo del anuncio que fije el artículo que regula la iniciativa.
 
 Anunciada la recogida, cualquier ciudadano con derecho a voto puede recoger firmas para ella.
-<!-- TODO (28/12/2026): el artículo no dice quién puede firmar, qué puede exigírsele a quien firma ni por qué motivos puede dejar de contarse una firma. Hoy lo decide la ley que fija el método (artículo 11). Falta decidir si lo dice la Constitución. -->
 
 - Presentación:
 
 Las firmas deberán presentarse de una sola vez, dentro del plazo de recogida. A quien las presenta solo podrá y deberá exigírsele la misma documentación que a quien anuncia. La presentación solo podrá y deberá rechazarse por tres motivos: que esa documentación sea inválida ó incompleta, que se presente fuera del plazo de recogida, ó que contenga más firmas que una vez y media el umbral de aceptación. Toda presentación deberá quedar guardada en un registro público, con todas sus firmas.
-<!-- TODO (28/12/2026): "de una sola vez" no dice quién puede presentar las firmas ni si cabe más de una presentación por recogida. Con la lista cerrada de motivos, una segunda presentación de la misma recogida no puede rechazarse por serlo, y el artículo no dice si sus firmas se suman a las de la primera. Falta decidirlo. -->
 
 - Verificación:
 
-Cuando la verificación la tramite una persona, deberá tramitarla el juez que tramitó la presentación ó, en su ausencia, cualquier otro juez, con la colaboración de todos los jueces que nombre el artículo que regula la iniciativa. El resultado de la verificación deberá constar en un registro público dentro del plazo máximo de verificación que fije el artículo que regula la iniciativa. La verificación puede detenerse en cuanto las firmas válidas alcancen el umbral de aceptación; no es obligatorio verificar las restantes. Si las firmas válidas no alcanzan el umbral de aceptación, la presentación queda sin efecto y no puede conllevar sanción alguna para quien las recogió ó presentó. Las firmas quedarán certificadas en el momento en que conste en un registro público que las firmas válidas alcanzan el umbral de aceptación, y en ese momento quedará formalmente convocada la votación.
-<!-- TODO (28/12/2026): la primera frase adapta la regla que había ("La verificación, y la certificación pública de su resultado, corresponden a la autoridad ante la que se presentaron las firmas ó, en su ausencia, a cualquier otra autoridad competente, con la colaboración de todas las autoridades competentes descritas en el artículo correspondiente"), con las palabras del artículo 11. Las listas de los artículos 22, 28, 59, 60, 61, 90 y 97 nombran a esos jueces en su línea de la verificación, donde les imponen también la multa si se incumple el plazo, que es lo que ya hacían. Falta decidir: (1) si esa multa debe seguir alcanzando a jueces que no tramitan la verificación; (2) qué pasa si el juez que debe tramitarla está y no la tramita, porque otro juez solo entra "en su ausencia"; (3) si basta la multa de la verificación para quien deja constar un resultado falso, lo altera ó lo borra, y cómo se deja sin efecto una certificación falsa. Los análisis proponen que el artículo de la iniciativa pueda añadir jueces a la verificación y que de lo falso responda solo quien lo hizo, con la pena del registro. -->
-<!-- TODO (28/12/2026): tres cosas menores que vieron los análisis y no se han tocado: (1) no está dicho desde cuándo está anunciada la recogida, si al presentar el anuncio ó cuando consta en el registro; (2) la última frase convoca siempre una votación, y en los artículos 90 y 97 la certificación no convoca nada, deja hecha la declaración formal; los análisis proponen añadirle "salvo que el artículo que regula la iniciativa dé otro efecto a la certificación"; (3) quien recoge firmas sin anunciar ni presentar no está protegido ni por el artículo 11 ni por la frase de los firmantes. -->
+Cuando la verificación la tramite una persona, deberá tramitarla el juez que tramitó la presentación ó, en su ausencia, cualquier otro juez. El resultado de la verificación deberá constar en un registro público dentro del plazo máximo de verificación que fije el artículo que regula la iniciativa. La verificación puede detenerse en cuanto las firmas válidas alcancen el umbral de aceptación; no es obligatorio verificar las restantes. Si las firmas válidas no alcanzan el umbral de aceptación, la presentación queda sin efecto y no puede conllevar sanción alguna para quien las recogió ó presentó. Las firmas quedarán certificadas en el momento en que conste en un registro público que las firmas válidas alcanzan el umbral de aceptación, y en ese momento quedará formalmente convocada la votación.
 
 - Protección de los firmantes:
 
@@ -421,12 +386,10 @@ El algoritmo establecido en este artículo puede sustituirse ó modificarse medi
 Los distritos electorales deben actualizarse cada 21 años mediante el algoritmo de delimitación del artículo 20, respetando las restricciones del artículo 19. Las especificaciones completas del algoritmo deben establecerse en esta Constitución y ser públicas y auditables. Cada actualización periódica debe aplicar el algoritmo del artículo 20 vigente en el momento en que corresponde realizarla; una modificación del algoritmo no puede provocar ninguna delimitación nueva hasta la siguiente actualización, salvo la actualización por iniciativa popular, que surte efecto conforme al artículo 22.
 
 La actualización periódica debe ser ejecutada por una comisión de representantes del Poder Legislativo. La comisión tiene 5 miembros por defecto; este número puede fijarse entre 5 y 10 mediante consenso de Nivel N3. Los miembros deben elegirse por sorteo aleatorio entre todos los representantes 3 años antes de la fecha de actualización. Si un miembro de la comisión es revocado por su distrito mientras forma parte de ella, pierde el puesto y su sustituto debe elegirse por el mismo sorteo al día siguiente de la revocación. Si cualquiera de estos sorteos no se realiza a tiempo, quien ó quienes coordinen la cámara de representantes incurren en una multa con un mínimo del 30% de su salario de ese año.
-<!-- TODO (26/12/2026): pena a miembros del Poder Legislativo. El artículo debe escribir él mismo el mínimo y el máximo (artículo 87); falta que el autor fije el máximo. -->
 
 La comisión debe presentar su propuesta de delimitación 1 año antes de la fecha de actualización. Desde esa primera presentación, el Poder Legislativo dispone de un máximo de 45 días para ratificar una propuesta mediante consenso de Nivel N1; debe votar cada propuesta en un plazo máximo de 1 mes desde su presentación, con prioridad absoluta sobre cualquier otra tramitación, y, si la rechaza, la comisión podrá presentar otra, siguiendo el mismo algoritmo con datos corregidos ó actualizados, sin límite de propuestas dentro de esos 45 días. Si al terminar los 45 días no hay ninguna propuesta ratificada, debe mantenerse la distribución de distritos vigente hasta la siguiente actualización programada. Si hay una delimitación ratificada, entra en vigor en las primeras elecciones generales posteriores a su ratificación.
 
 No votar una propuesta en el plazo de 1 mes desde su presentación conlleva, para todos los representantes del Poder Legislativo, una multa con un mínimo del 30% de su salario anual. No presentar la primera propuesta 1 año antes de la fecha de actualización conlleva, para los miembros de la comisión, una multa con un mínimo del 30% de su salario anual como representantes.
-<!-- TODO (26/12/2026): pena a miembros del Poder Legislativo. El artículo debe escribir él mismo el mínimo y el máximo (artículo 87); falta que el autor fije el máximo. -->
 
 ---
 
@@ -439,15 +402,12 @@ Cualquier ciudadano con derecho a voto puede anunciar una propuesta, una vez al 
 La recogida de firmas se rige por el artículo 17 con los siguientes parámetros.
 
 - Documento exigible a quien anuncia: el que acredite su derecho a voto, además de la propuesta.
-- Motivos de rechazo del anuncio: uno, que quien anuncia ya haya anunciado otra propuesta ese año.
+- Motivos de rechazo del anuncio: uno, que quien anuncia ya haya anunciado otra propuesta ese año; no cuentan los anuncios rechazados ni los no registrados a tiempo.
 - Umbral de firmas requeridas para la aceptación: un tercio del censo nacional.
 - Plazo máximo de recogida: 1 año desde el anuncio.
-- Plazo para volver a presentar un anuncio ó unas firmas rechazados ó no registrados a tiempo: al día siguiente, sin que cuente como nuevo anuncio del año.
 - Plazo máximo para registrar el anuncio: 1 semana, bajo pena de multa, cuyo mínimo no podrá ser inferior al 25% de un salario anual.
 - Plazo máximo para registrar la presentación de firmas: 1 semana, bajo pena de multa, cuyo mínimo no podrá ser inferior al 50% de un salario anual.
-- Plazo máximo de verificación: 3 meses desde la presentación, bajo pena de multa, cuyo mínimo no podrá ser inferior al 50% de un salario anual. Si se incumple ese plazo ó la verificación no se realiza correctamente, la misma multa se impondrá también a todos los jueces de la nación.
-<!-- TODO (26/12/2026): las penas de este artículo solo tienen escrito el mínimo que no se puede rebajar; decidir si alguna necesita también un máximo que no se pueda superar (artículo 13). -->
-<!-- TODO (28/12/2026): ha salido de la lista la línea "Autoridad competente: cualquier juez de cualquier distrito. En la verificación, todos los jueces de la nación.", y las multas ya no dicen a quién alcanzan: lo dice el artículo 11, el juez que debía tramitarlo. Para no perder la regla, la línea de la verificación dice ahora que, si se incumple el plazo ó la verificación no se realiza correctamente, la multa se impone también a todos los jueces de la nación, que es a quienes alcanzaba. El análisis propone quitar "ó la verificación no se realiza correctamente", porque el artículo 11 ya castiga que conste un resultado falso. Decidir. Los análisis proponen además: "El anuncio no podrá rechazarse por el contenido de la propuesta", porque hoy quien tramita decide si la especificación es "completa". -->
+- Plazo máximo de verificación: 3 meses desde la presentación, bajo pena de multa, cuyo mínimo no podrá ser inferior al 50% de un salario anual.
 
 Certificadas las firmas, queda convocado un referéndum nacional que debe celebrarse a los 7 días. Si la propuesta obtiene consenso de Nivel N1 del censo nacional, su algoritmo sustituye al del artículo 20 y la delimitación resultante entra en vigor en las primeras elecciones generales posteriores. La actualización por iniciativa popular no altera el calendario de la actualización periódica ni los procesos que de él derivan; si prospera mientras una actualización periódica está en curso, la periódica en curso queda sin efecto y la siguiente debe realizarse en su fecha programada.
 
@@ -457,7 +417,6 @@ Certificadas las firmas, queda convocado un referéndum nacional que debe celebr
 
 A efectos de esta Constitución, una persona reside en un distrito el año en que duerme dentro de un edificio del distrito más del 70% de las noches, descontadas las noches que deba pasar fuera por motivos laborales. Reside en el extranjero el año en que duerme fuera del país más del 70% de las noches, con el mismo descuento. Quien resida en el extranjero 4 años consecutivos deja de pertenecer al censo de su distrito.
 
-<!-- TODO: este parrafo igual tendría que ir en otro articulo, lo veré en el refactor. -->
 Quien resida en el extranjero 10 años consecutivos pierde además el voto en las votaciones que se computan sobre el censo nacional. A quienes sirvan en consulados y misiones diplomáticas no se les aplica este párrafo.
 
 Ningún ciudadano puede pertenecer al censo de más de un distrito, y solo en el suyo puede votar y presentarse como candidato. Las reglas de este apartado solo limitan el sufragio en las decisiones del distrito; en las votaciones que se computan sobre el censo nacional, todo ciudadano con derecho a voto conserva su voto, con la única excepción de los 10 años en el extranjero. Para entrar en el censo de un distrito hay que haber residido en él los últimos 4 años consecutivos; los años de residencia consecutivos anteriores a la edad de voto cuentan para ese plazo. Una vez en el censo, no es obligatorio seguir residiendo en el distrito, salvo las obligaciones de residencia que esta Constitución establece para cargos concretos. Sin embargo, quien resida los últimos 4 años consecutivos en otro distrito pasa a su censo y deja el anterior, siempre y cuando el otro no esté lleno.
@@ -503,7 +462,6 @@ El mínimo de participación del artículo 24 se aplica únicamente a la primera
 Si un empate impide determinar quién pasa a la segunda vuelta ó quién gana una vuelta, se resuelve mediante un sorteo entre los candidatos empatados. La opción "Ninguno" no entra en el sorteo y pierde todo empate.
 
 El sorteo debe ser determinista, no manipulable y públicamente verificable, y se realiza así. Se aplica una función hash criptográfica, como SHA-256 ó Keccak-256, a un dato biométrico de cada candidato empatado. El dato se selecciona según la siguiente prioridad: huella dactilar de la mano izquierda (del meñique al pulgar), de la mano derecha (del pulgar al meñique), del pie izquierdo (del meñique al pulgar), del pie derecho (del pulgar al meñique), retina del ojo izquierdo, retina del ojo derecho. Se utiliza el primer dato disponible de cada candidato; si no dispone de ninguno, se utiliza el número del documento de identidad oficial con el que se inscribió. Los candidatos empatados se ordenan de mayor a menor según el valor de los primeros 2 bytes de su hash, y el empate se resuelve a favor de los primeros de ese orden. Si esos bytes coinciden entre dos candidatos, se comparan sucesivamente sus bytes siguientes hasta que se resuelva.
-<!-- TODO (27/11/2026): este sorteo por hash está escrito también en los artículos 30, 46 y 50; pensar si merece la pena generalizarlo en un artículo común. -->
 
 ---
 
@@ -511,9 +469,7 @@ El sorteo debe ser determinista, no manipulable y públicamente verificable, y s
 
 Puede presentarse como candidato cualquier ciudadano con derecho a voto que pertenezca al censo del distrito.
 
-La candidatura deberá inscribirse de forma individual, dentro del plazo de inscripción que establece el artículo 24. Lo único que podrá y deberá exigirse al candidato es un documento de identidad oficial que permita verificar que es ciudadano con derecho a voto, que pertenece al censo del distrito y que cumple las condiciones de los artículos 9 y 12. La inscripción solo podrá y deberá rechazarse por cinco motivos: que el documento sea inválido ó incompleto, que el candidato no pertenezca al censo del distrito, que no cumpla las condiciones de los artículos 9 y 12, que, en una elección resolutoria, haya obtenido cargo en cualquiera de las elecciones anteriores a la resolutoria durante el mismo ciclo electoral, ó que se presente fuera del plazo de inscripción. Si se rechaza, el candidato podrá volver a presentarla pasadas 2 horas. La inscripción deberá tramitarse en menos de 1 día desde su presentación. En los casos del artículo 11, la pena será de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año) ni su máximo superior a 730 días (2 años).
-<!-- TODO (28/12/2026): quien pierde su candidatura por el artículo 16 puede volver a inscribirse mientras la inscripción siga abierta (elecciones resolutorias, y presidenciales que no siguen al fin de un mandato): ningún motivo permite rechazarla. Decidir si se añade como motivo de rechazo. -->
-<!-- TODO (28/12/2026): adaptado al artículo 11. Han salido de este artículo, porque ya lo da el artículo 11: ante quién se inscribe ("la autoridad competente del distrito, por defecto cualquier juez local"; ahora vale cualquier juez, también de otro distrito); el lugar de trabajo y el horario de atención; que el motivo del rechazo conste en un registro público; a quién alcanza la pena; la excepción del accidente físico; y "Las candidaturas son públicas desde su inscripción", porque toda inscripción que no se rechace debe constar en un registro público. Ojo: el horario era de 4 horas cada día del plazo de inscripción, "sea laborable ó no", y por el artículo 11 son 4 horas en día laborable y 2 en no laborable. El cuarto motivo de rechazo es nuevo en la lista: escribe como motivo el límite de las elecciones resolutorias que este artículo ya tenía más abajo. -->
+La candidatura deberá inscribirse de forma individual, dentro del plazo de inscripción que establece el artículo 24. Lo único que podrá y deberá exigirse al candidato es un documento de identidad oficial que permita verificar que es ciudadano con derecho a voto, que pertenece al censo del distrito y que cumple las condiciones de los artículos 9 y 12. La inscripción solo podrá y deberá rechazarse por cinco motivos: que el documento sea inválido ó incompleto, que el candidato no pertenezca al censo del distrito, que no cumpla las condiciones de los artículos 9 y 12, que, en una elección resolutoria, haya obtenido cargo en cualquiera de las elecciones anteriores a la resolutoria durante el mismo ciclo electoral, ó que se presente fuera del plazo de inscripción. La inscripción deberá tramitarse en menos de 1 día desde su presentación. En los casos del artículo 11, la pena será de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año) ni su máximo superior a 730 días (2 años).
 
 Quien se presenta es candidato a todos los cargos electos del distrito, incluidas las elecciones resolutorias de este artículo.
 
@@ -549,12 +505,9 @@ La recogida de firmas se rige por el artículo 17 con los siguientes parámetros
 - Motivos de rechazo del anuncio: solo el que fija el artículo 17.
 - Umbral de firmas requeridas para la aceptación: el 10% del censo del distrito.
 - Plazo máximo de recogida: 31 días desde el anuncio.
-- Plazo para volver a presentar un anuncio ó unas firmas rechazados: 2 horas.
 - Plazo máximo para registrar el anuncio y la presentación de firmas: 1 día, bajo pena de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año) ni su máximo superior a 730 días (2 años).
-- Plazo máximo de verificación: 14 días desde la presentación, bajo pena de multa con un mínimo del 25% de un salario anual. Si se incumple ese plazo, la misma multa se impondrá también a todos los jueces del distrito, al representante del distrito y a sus suplentes.
+- Plazo máximo de verificación: 14 días desde la presentación, bajo pena de multa con un mínimo del 25% de un salario anual. Si se incumple ese plazo, la misma multa se impondrá también al representante del distrito y a sus suplentes.
 - Colaboración del representante: el representante del distrito y sus suplentes pueden colaborar en la verificación, pero no pueden tramitar el anuncio ni la presentación ni certificar el resultado.
-<!-- TODO (26/12/2026): pena a miembros del Poder Legislativo. El artículo debe escribir él mismo el mínimo y el máximo (artículo 87); falta que el autor fije el máximo. Esta multa alcanza también a los jueces que deban tramitar la verificación, que no son legisladores. -->
-<!-- TODO (28/12/2026): lista adaptada al artículo 11. Ha salido "Autoridad competente: cualquier juez local del distrito" y, solo en ausencia de todos, la policía del distrito por orden de rango: el artículo 11 dice que tramita un juez y que puede acudirse a cualquiera, también de otro distrito. Las penas ya no dicen a quién alcanzan: lo dice el artículo 11. La línea de motivos es nueva: este artículo no tiene ningún límite propio para anunciar. Para no perder la regla de que la multa de la verificación alcanzaba a todas las autoridades del procedimiento, incluidos el representante del distrito y sus suplentes, la línea dice ahora que, si se incumple el plazo, la multa se impone también a todos los jueces del distrito, al representante y a sus suplentes. Ojo: ahora las firmas pueden presentarse ante un juez de otro distrito, que es quien tramita la verificación (artículo 17). Falta decidir: (1) si esa multa sigue alcanzando al representante del distrito y a sus suplentes, a quienes el artículo 11 no condena, y si siguen pudiendo colaborar en la verificación; (2) si la policía deja de ser autoridad de reserva; (3) si quien inicia debe pertenecer al censo del distrito: la frase de la iniciativa deja iniciar a cualquier ciudadano con derecho a voto y la lista le exige acreditar que pertenece al censo del distrito, y con el artículo 11 quien tramita puede ser condenado por exigir lo que el artículo no permite ó por rechazar por un motivo que no permite. -->
 
 - Votación:
 
@@ -582,7 +535,7 @@ Si un procedimiento de revocación prospera después de la entrada en vigor de c
 
 - Configurabilidad:
 
-Los parámetros numéricos de este artículo pueden modificarse mediante consenso de nivel N6. Estos son: 10% de firmas del censo del distrito requerido para convocatoria, 31 días máximo para recogida de firmas, 2 horas para volver a presentar un anuncio ó unas firmas rechazados, 1 día máximo para registrar el anuncio y la presentación de firmas, 14 días para verificar las firmas presentadas, 14 días entre la convocatoria formal y la votación, 75% del censo del distrito como umbral de revocación por defecto, y 63% y 75% como límites del umbral de cada distrito.
+Los parámetros numéricos de este artículo pueden modificarse mediante consenso de nivel N6. Estos son: 10% de firmas del censo del distrito requerido para convocatoria, 31 días máximo para recogida de firmas, 1 día máximo para registrar el anuncio y la presentación de firmas, 14 días para verificar las firmas presentadas, 14 días entre la convocatoria formal y la votación, 75% del censo del distrito como umbral de revocación por defecto, y 63% y 75% como límites del umbral de cada distrito.
 
 Durante el Proceso de Arranque, estos parámetros numéricos pueden modificarse con consenso de Nivel N3, pero el mecanismo de revocación en sí no puede eliminarse.
 
@@ -611,7 +564,6 @@ Mientras dure la elección y hasta que el Presidente electo tome posesión, quie
 Si el Presidente electo fallece, renuncia ó es declarado incapaz antes de tomar posesión, la elección debe repetirse 14 días después. Estos 14 días están compuestos por una semana de campaña electoral y una semana de reflexión conforme al artículo 16.
 
 Si una elección presidencial no se celebra en su plazo, quien ejerza la Presidencia se considera usurpador del cargo y será condenado a pena de prisión, cuyo mínimo no podrá ser inferior a 5.475 días (15 años). La única excepción es que la elección esté pospuesta por imposibilidad física objetiva durante un estado de excepción, conforme al artículo 80.
-<!-- TODO (26/12/2026): las penas de este artículo solo tienen escrito el mínimo que no se puede rebajar; decidir si alguna necesita también un máximo que no se pueda superar (artículo 13). -->
 
 ---
 
@@ -626,7 +578,6 @@ El mínimo de participación del artículo 29 se aplica únicamente a la primera
 Si un empate impide determinar quién pasa a la segunda vuelta ó quién gana una vuelta, se resuelve mediante un sorteo entre los candidatos empatados. La opción "Ninguno" no entra en el sorteo y pierde todo empate.
 
 El sorteo debe ser determinista, no manipulable y públicamente verificable, y se realiza así. Se aplica una función hash criptográfica, como SHA-256 ó Keccak-256, a un dato biométrico de cada candidato empatado. El dato se selecciona según la siguiente prioridad: huella dactilar de la mano izquierda (del meñique al pulgar), de la mano derecha (del pulgar al meñique), del pie izquierdo (del meñique al pulgar), del pie derecho (del pulgar al meñique), retina del ojo izquierdo, retina del ojo derecho. Se utiliza el primer dato disponible de cada candidato; si no dispone de ninguno, se utiliza el número del documento de identidad oficial con el que se inscribió. Los candidatos empatados se ordenan de mayor a menor según el valor de los primeros 2 bytes de su hash, y el empate se resuelve a favor de los primeros de ese orden. Si esos bytes coinciden entre dos candidatos, se comparan sucesivamente sus bytes siguientes hasta que se resuelva.
-<!-- TODO (26/11/2026): este sorteo por hash está escrito también en los artículos 25, 46 y 50; pensar si merece la pena generalizarlo en un artículo común. -->
 
 ---
 
@@ -636,11 +587,7 @@ Puede presentarse como candidato cualquier ciudadano con derecho a voto que no s
 
 La candidatura deberá inscribirse de forma individual, dentro del plazo de inscripción que establece el artículo 29. Lo único que podrá y deberá exigirse al candidato es un documento de identidad oficial que permita verificar que cumple las condiciones de los artículos 9, 12 y 36.
 
-La inscripción solo podrá y deberá rechazarse por tres motivos: que el documento sea inválido ó incompleto, que el candidato no cumpla las condiciones de los artículos 9, 12 y 36, ó que se presente fuera del plazo de inscripción. Si se rechaza, el candidato podrá volver a presentarla pasadas 2 horas. La inscripción deberá tramitarse en menos de 1 día desde su presentación. En los casos del artículo 11, la pena será de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año).
-<!-- TODO (26/12/2026): las penas de este artículo solo tienen escrito el mínimo que no se puede rebajar; decidir si alguna necesita también un máximo que no se pueda superar (artículo 13). -->
-<!-- TODO (28/12/2026): quien pierde su candidatura por el artículo 16 puede volver a inscribirse mientras la inscripción siga abierta (elecciones resolutorias, y presidenciales que no siguen al fin de un mandato): ningún motivo permite rechazarla. Decidir si se añade como motivo de rechazo. -->
-<!-- TODO (28/12/2026): la primera elección presidencial (artículo 100) y la de la sucesión (artículo 38) no tienen un mínimo de días de inscripción; quien convoca podría dejarla en 1 día. Decidir si se fija en esos artículos. -->
-<!-- TODO (28/12/2026): adaptado al artículo 11. Han salido de este artículo, porque ya lo da el artículo 11: "ante cualquier juez local del país"; el lugar de trabajo y el horario de atención; que el motivo del rechazo conste en un registro público; a quién alcanza la pena; la excepción del accidente físico; y "Todas las candidaturas deben ser públicas desde su inscripción", porque toda inscripción que no se rechace debe constar en un registro público. Ojo: el horario era de 4 horas cada día del plazo de inscripción, "sea laborable ó no", y por el artículo 11 son 4 horas en día laborable y 2 en no laborable. "La candidatura puede inscribirse" ha pasado a "deberá inscribirse", como en el artículo 26. -->
+La inscripción solo podrá y deberá rechazarse por tres motivos: que el documento sea inválido ó incompleto, que el candidato no cumpla las condiciones de los artículos 9, 12 y 36, ó que se presente fuera del plazo de inscripción. La inscripción deberá tramitarse en menos de 1 día desde su presentación. En los casos del artículo 11, la pena será de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año).
 
 ---
 
@@ -684,7 +631,6 @@ El Poder Legislativo ejercerá el monopolio de la función legislativa salvo en 
 3. Aprobar o rechazar el presupuesto propuesto por el Poder Judicial conforme al artículo 44.
 
 Al concluir el mandato, los representantes salientes conservan sus cargos con carácter interino hasta que terminan las elecciones generales conforme al artículo 24. Un representante interino no legisla: no puede votar leyes ni reformas constitucionales. Tampoco puede votar ningún presupuesto, ni el anual del Estado ni el del Poder Judicial.
-<!-- TODO (26/11/2026): revisar las demás funciones del Legislativo para ver si tiene sentido que un representante interino pueda ejercerlas ó no. Sobre los presupuestos, que de momento no puede votar (lo más restrictivo posible, por seguridad; ya se verá si merece la pena ampliarlo): no estoy 100% seguro de que sea la decisión correcta. Caso a pensar: un Presidente con el Legislativo a su favor que sabe que van a elegir uno en su contra y hace alguna triquiñuela para que las generales salgan mal y haya que repetirlas, mientras los interinos le aprueban el presupuesto. Pensar también si el presupuesto se aprueba una sola vez ó puede renovarse durante la legislatura (creo que no hace falta limitarlo a nivel constitucional; lo aprueba siempre el Legislativo, sea una vez ó varias), y comprobar que queda claro que el voto de un interino cuenta en contra de cualquier cambio del presupuesto. -->
 
 ---
 
@@ -693,7 +639,6 @@ Al concluir el mandato, los representantes salientes conservan sus cargos con ca
 Todas las votaciones del Legislativo son públicas y quedan registradas en un sistema auditable por cualquier ciudadano. El voto de cada representante debe ser conocido o verificable por sus electores.
 
 En las votaciones del Poder Legislativo, los niveles de consenso se calculan sobre el número total de escaños. No existen la abstención ni el voto en blanco: un representante que no emita voto a favor se contabiliza como voto en contra. Los escaños vacantes se contabilizan igualmente como votos en contra.
-<!-- TODO (26/11/2026): mejorar la frase del voto en contra. Dice "que no emita voto a favor", pero debe cubrir también al representante que no puede votar ó al que la Constitución se lo impide (por ejemplo un interino con los presupuestos), y dejar claro que un voto emitido de manera ilegal no cuenta. -->
 
 La mayoría requerida por defecto para aprobar, modificar o derogar leyes es de consenso de Nivel N1, salvo en los casos en que esta Constitución establezca mayorías cualificadas específicas.
 
@@ -710,7 +655,6 @@ El Legislativo no podrá aprobar más de 7 leyes por semana.
 El Presidente de la República es elegido conforme a los artículos 29 a 31.
 
 Su mandato es de 5 años. Si la elección se convoca antes del fin del mandato, el elegido completa el mandato en curso. Ninguna persona puede ejercer la Presidencia más de dos mandatos consecutivos. Tras dos mandatos consecutivos, debe transcurrir al menos un mandato presidencial completo antes de poder ser elegido nuevamente.
-<!-- KNOWN ISSUE (22/11/2026): si el Presidente muere poco antes del fin del mandato, por ejemplo 45 días antes, se elige a alguien que gobernará muy poco tiempo, quizá un solo día. Es improbable y se acepta para que no se desincronice el ciclo electoral. -->
 
 Los parámetros numéricos de este artículo pueden modificarse mediante consenso de Nivel N6. Estos son: 5 años de mandato, 2 mandatos consecutivos máximo y 1 mandato de espera antes de poder ser reelegido.
 
@@ -738,7 +682,6 @@ El Presidente puede delegar la preparación y propuesta de decisiones en los min
 El Presidente nombra un Vicepresidente. Su mandato coincide con el del Presidente.
 
 Si el Presidente fallece, dimite o es declarado incapaz conforme al artículo 39, el Vicepresidente asume la Presidencia con carácter interino. Se convocan nuevas elecciones presidenciales en un plazo máximo de 45 días desde la asunción interina, salvo durante estados de excepción conforme al artículo 80. El Vicepresidente interino puede presentarse como candidato. Quien asuma la Presidencia interina queda sujeto a las mismas responsabilidades, obligaciones y consecuencias que el Presidente electo. Si las elecciones no se celebran dentro del plazo establecido, quien ocupe la Presidencia interina se considera usurpador del cargo, con todas las consecuencias legales aplicables.
-<!-- TODO (26/11/2026): el artículo 29 ya fija 15 años de prisión como mínimo para el usurpador en toda elección presidencial; poner aquí lo mismo donde dice "con todas las consecuencias legales aplicables". -->
 
 Si el Presidente es cesado mediante el mecanismo de autodestrucción mutua conforme al artículo 51, el Vicepresidente asume la Presidencia con carácter interino hasta la celebración de las nuevas elecciones. Durante este periodo, el Vicepresidente interino ejerce exclusivamente funciones de mantenimiento del orden institucional: no puede aprobar nuevos presupuestos, nombrar ni cesar ministros, ni iniciar nuevas políticas.
 
@@ -769,7 +712,6 @@ Durante el Proceso de Arranque, este límite puede modificarse con consenso de N
 ### Artículo 41: Ministerios - Nombramiento
 
 Los ministros son nombrados y cesados exclusivamente por el Presidente salvo que un ministro sea condenado mediante sentencia penal firme cuya pena incluya la pérdida del cargo, ó sea destituido por el pueblo conforme al artículo 61. En ambos casos, el cese es automático e independiente de la voluntad del Presidente. La inhabilitación permanente se rige por el artículo 12.
-<!-- TODO (26/12/2026): una IA añadió aquí la segunda excepción, la destitución popular del artículo 61, y cambió "En ese caso" por "En ambos casos", porque el autor decidió que el pueblo pueda destituir a un ministro. Revisar la frase. La inhabilitación permanente sigue siendo solo la del artículo 12, por condena penal firme. -->
 
 ---
 
@@ -921,7 +863,6 @@ Cuando el Presidente incurra en incumplimiento grave de resoluciones judiciales 
 Iniciativa:
 1. Vía legislativa: consenso de Nivel N1 del Legislativo.
 2. Vía popular: grupo de al menos el 10% del censo nacional.
-<!-- TODO (28/12/2026): esta vía popular no remite al artículo 17 ni tiene tramitación escrita. Usa la misma figura del grupo que el artículo 58: conviene decidir las dos juntas. -->
 
 Resolución:
 El Tribunal Supremo resuelve directamente el proceso y determina si el incumplimiento constituye alguna de las causas establecidas en este artículo. La decisión del Tribunal Supremo es recurrible una única vez mediante apelación (artículo 46) por cualquier ciudadano con derecho a voto.
@@ -974,14 +915,12 @@ El juez que resuelva sobre la constitucionalidad de una ley asume responsabilida
 1. Mecanismo de demostración: El error se demuestra mediante el procedimiento de revisión establecido en el artículo 55, sujeto a sus plazos y limitaciones, aplicado al texto constitucional y las configuraciones vigentes en el momento en que la decisión fue emitida.
 2. Ventana de responsabilidad: El juez responde si dentro de los 10 años siguientes a su decisión se demuestra que fue errónea. Un proceso de revisión iniciado dentro de esta ventana se resuelve aunque la ventana haya expirado al momento de la sentencia.
 3. Gravedad: Las sanciones serán de similar o mayor dureza que las aplicables a los legisladores, conforme al artículo 57. Para magistrados del Tribunal Supremo, la pena por error demostrado es de prisión, y su mínimo no podrá ser inferior a 7.300 días (20 años). Este límite es constitucional y puede modificarse durante el Proceso de Arranque mediante consenso de Nivel N3. Fuera del Arranque, su modificación requiere consenso de Nivel N5.
-<!-- TODO (26/12/2026): artículo sin revisar. Según el artículo 13, este límite solo cambiaría por la reforma pétrea salvo que el artículo diga otra cosa; aquí dice que puede modificarse en el Arranque con N3. Decidir si se mantiene. -->
 
 ---
 
 ### Artículo 57: Sanciones para Legisladores y Jueces
 
 Las sanciones concretas para legisladores y jueces de instancias inferiores al Tribunal Supremo se establecen durante el Proceso de Arranque mediante consenso de Nivel N3 y deben ser disuasorias. La pena para legisladores es una multa con un mínimo del 1.000% de su salario anual vigente en el momento de la sanción (10 años de salario), que se paga como deuda. Las sanciones por anulación popular ordinaria se establecen del mismo modo pero deben ser de menor gravedad que las de inconstitucionalidad.
-<!-- TODO (26/12/2026): artículo sin revisar. (1) Pena a miembros del Poder Legislativo: falta fijar el máximo (artículo 87). (2) La primera frase deja que las sanciones de legisladores y jueces se establezcan en el Arranque con N3, y eso choca con que las de los legisladores no dependan de un consenso de legisladores. (3) Falta decir la naturaleza de las sanciones de los jueces de instancias inferiores (artículo 13). (4) Se ha quitado "por defecto" de la sanción de los legisladores; en la parte 2 significaba "aplicable si el Arranque no define otra". -->
 
 Si la sanción es económica, la multa solo puede ser pagada mediante capital obtenido del salario de trabajos personales del sancionado; no se admite el pago mediante inversiones, donaciones, venta de activos ni ningún otro medio distinto del trabajo personal.
 
@@ -1007,7 +946,6 @@ Convocatoria:
 Recogida de firmas:
 
 La recogida de firmas debe ser declarada formalmente antes de su inicio. Solo se contabilizan las firmas recogidas después de la declaración; las anteriores no son válidas. El plazo máximo para completar la recogida es de 2 años desde la declaración. Solo se contabilizan firmas de ciudadanos vivos con derecho a voto en el momento de la verificación; si un firmante fallece, su firma deja de ser válida. Transcurridos 7 días desde que se alcanza el umbral de firmas correspondiente, la decisión judicial queda anulada.
-<!-- TODO (28/12/2026): este artículo NO se ha adaptado a los artículos 11 y 17. Su recogida de firmas no remite al artículo 17 y no fija nada de lo que los artículos 11 y 17 piden al artículo que regula la iniciativa: quién puede anunciarla, qué puede exigírsele, por qué motivos puede rechazarse el anuncio, cuánto hay que esperar para volver a presentarlo, y en qué plazo y bajo qué pena deben registrarse el anuncio y la presentación y verificarse las firmas. No se ha adaptado porque antes hay que decidir el fondo: (1) si deciden las firmas solas, como hoy, ó una votación convocada por las firmas, como en el artículo 59; (2) si sigue el grupo iniciador y cómo: con la lista cerrada de motivos del artículo 17, solo sería un límite si se escribe como motivo de rechazo del anuncio, y entonces quien tramita tendría que comprobar el 10% ó el 30% del censo nacional dentro del plazo de registro; (3) quién fija, en el ámbito ordinario, el nivel de firmas de cada decisión; (4) los plazos y las penas que faltan; (5) si el juez responsable de la decisión puede tramitar la recogida que la anula. Hay un boceto con la lista del artículo 17 y esos huecos marcados; no se ha aplicado. -->
 
 Efecto:
 
@@ -1037,14 +975,11 @@ Cada procedimiento se referirá a una sola decisión legislativa. Cada ciudadano
 La recogida de firmas se rige por el artículo 17 con los siguientes parámetros.
 
 - Documento exigible a quien anuncia: el que acredite que es ciudadano con derecho a voto, además de la identificación de la decisión legislativa que se pretende anular.
-- Motivos de rechazo del anuncio: cuatro, que quien anuncia haya iniciado otro procedimiento en los 4 meses anteriores, que haya otro procedimiento en curso contra la misma decisión, que no hayan transcurrido 4 meses desde el resultado del anterior, ó que el juez que deba tramitarlo ya haya recibido 2 anuncios ese día.
+- Motivos de rechazo del anuncio: tres, que quien anuncia haya iniciado otro procedimiento en los 4 meses anteriores, que haya otro procedimiento en curso contra la misma decisión, ó que no hayan transcurrido 4 meses desde el resultado del anterior.
 - Umbral de firmas requeridas para la aceptación: el 10% del censo nacional.
 - Plazo máximo de recogida: 62 días desde el anuncio.
-- Plazo para volver a presentar un anuncio ó unas firmas rechazados: 2 horas.
 - Plazo máximo para registrar el anuncio y la presentación de firmas: 1 día, bajo pena de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año) ni su máximo superior a 730 días (2 años).
-- Plazo máximo de verificación: 14 días desde la presentación, bajo pena de multa, cuyo mínimo no podrá ser inferior al 25% de un salario anual. Si se incumple ese plazo, la misma multa se impondrá también a todos los jueces de la nación.
-<!-- TODO (26/12/2026): la multa de este artículo solo tiene escrito el mínimo que no se puede rebajar; decidir si necesita también un máximo que no se pueda superar (artículo 13). -->
-<!-- TODO (28/12/2026): lista adaptada al artículo 11. Han salido "Autoridad competente: cualquier juez" y, solo en ausencia de jueces, la policía por orden de rango: el artículo 11 dice que tramita un juez y que puede acudirse a cualquiera. Las penas ya no dicen a quién alcanzan: lo dice el artículo 11. Se ha añadido que quien anuncia identifique la decisión legislativa que se pretende anular. La línea de motivos es nueva. Escribe como motivos de rechazo los tres límites que el artículo ya tenía en su prosa, que se queda como está, y el tope de anuncios al día, que decía "Una misma autoridad no está obligada a tramitar más de dos anuncios por día" y así no cabía en el artículo 11: el tercer anuncio del día ni se aceptaba ni se rechazaba, y eso es su caso 7. El análisis recomienda quitar el tope: escrito como motivo no protege al juez, que tiene que rechazar cada anuncio en plazo y dejar constancia; 2 anuncios cualesquiera cierran a un juez para el resto del día, y desde que todos los motivos obligan a rechazar (decisión del autor del 28/12/2026) el juez que tramite el tercero es condenado por aceptarlo; y cuando tramita una tecnología no se aplica a nadie. Decidir. Para no perder la regla de que la multa de la verificación alcanzaba a todas las autoridades del procedimiento, la línea dice ahora que, si se incumple el plazo, la multa se impone también a todos los jueces de la nación. Falta decir cuándo deja de estar en curso un procedimiento que no llega a votación, y si "el resultado del anterior" es solo el de una votación: de las dos cosas depende que un anuncio deba rechazarse. -->
+- Plazo máximo de verificación: 14 días desde la presentación, bajo pena de multa, cuyo mínimo no podrá ser inferior al 25% de un salario anual.
 
 - Votación:
 
@@ -1069,10 +1004,8 @@ Los parámetros numéricos de este artículo solo pueden modificarse mediante el
 El pueblo podrá anular directamente cualquier decisión administrativa conforme a este artículo, incluso las conformes a la Constitución y a la ley. Ninguna ley, reglamento ni decisión de ningún poder del Estado podrá suprimir ni obstaculizar este derecho.
 
 Es decisión administrativa toda decisión del Poder Ejecutivo y de cualquier organismo ó entidad pública, incluida la entidad monetaria del artículo 64. No lo son las decisiones del Poder Legislativo ni las decisiones judiciales.
-<!-- TODO (26/12/2026): el autor habló de "cualquier entidad ú organización estatal" y de anular "la medida que ha tomado". Se ha llamado "decisión administrativa" a toda decisión que no sea legislativa ni judicial, porque esas dos ya tienen su anulación en los artículos 58 y 59. Confirmar el nombre y el alcance. Falta decidir si quedan fuera algunas decisiones: las militares del Presidente (artículos 68 a 71), las de un estado de excepción, las que solo ejecutan una ley ó una sentencia, y los actos de gobierno interno del Poder Judicial. -->
 
 Una decisión administrativa quedará anulada con el apoyo del 51% del censo nacional, salvo que otro artículo de esta Constitución fije un apoyo distinto para una clase de decisiones.
-<!-- TODO (26/12/2026): el autor dijo "por defecto… un 51% a favor en referéndum". Se ha escrito sobre el censo nacional, como en los artículos 58 y 59; si debe ser sobre los votos válidos, cambiarlo aquí y en el artículo 61. El 51% coincide con el Nivel N1 que necesita el Poder Legislativo para una ley ordinaria (artículo 35). El único apoyo distinto que hay hoy es el del artículo 67, para las decisiones de la entidad monetaria. Falta decidir qué censo vota cuando la decisión es de un organismo de una parte del territorio: la Constitución solo tiene la nación y los distritos. Falta decidir también quién puede cambiar ese 51% y con qué nivel. -->
 
 - Iniciativa:
 
@@ -1083,14 +1016,11 @@ Cada procedimiento se referirá a una sola decisión administrativa. Cada ciudad
 La recogida de firmas se regirá por el artículo 17 con los siguientes parámetros.
 
 - Documento exigible a quien anuncia: el que acredite que es ciudadano con derecho a voto, además de la identificación de la decisión que se pretende anular.
-- Motivos de rechazo del anuncio: cuatro, que quien anuncia haya iniciado otro procedimiento en los 4 meses anteriores, que haya otro procedimiento en curso contra la misma decisión, que no hayan transcurrido 4 meses desde el resultado del anterior, ó que el juez que deba tramitarlo ya haya recibido 2 anuncios ese día.
+- Motivos de rechazo del anuncio: tres, que quien anuncia haya iniciado otro procedimiento en los 4 meses anteriores, que haya otro procedimiento en curso contra la misma decisión, ó que no hayan transcurrido 4 meses desde el resultado del anterior.
 - Umbral de firmas requeridas para la aceptación: el 10% del censo nacional.
 - Plazo máximo de recogida: 62 días desde el anuncio.
-- Plazo para volver a presentar un anuncio ó unas firmas rechazados: 2 horas.
 - Plazo máximo para registrar el anuncio y la presentación de firmas: 1 día, bajo pena de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año) ni su máximo superior a 730 días (2 años).
-- Plazo máximo de verificación: 14 días desde la presentación, bajo pena de multa, cuyo mínimo no podrá ser inferior al 25% de un salario anual. Si se incumple ese plazo, la misma multa se impondrá también a todos los jueces de la nación.
-<!-- TODO (26/12/2026): la iniciativa, la lista de parámetros, la votación y el periodo de reflexión están copiados del artículo 59, con sus plazos y sus penas, para no remitir a él. Confirmar que son esos. La multa solo tiene escrito el mínimo que no se puede rebajar; decidir si necesita también un máximo (artículo 13). -->
-<!-- TODO (28/12/2026): lista adaptada al artículo 11, igual que la del artículo 59. Han salido "Autoridad competente: cualquier juez" y, solo en ausencia de jueces, la policía por orden de rango: el artículo 11 dice que tramita un juez y que puede acudirse a cualquiera. Las penas ya no dicen a quién alcanzan: lo dice el artículo 11. La línea de motivos es nueva. Escribe como motivos de rechazo los tres límites que el artículo ya tenía en su prosa, que se queda como está, y el tope de anuncios al día, que decía "Una misma autoridad no estará obligada a tramitar más de 2 anuncios por día" y así no cabía en el artículo 11: el tercer anuncio del día ni se aceptaba ni se rechazaba, y eso es su caso 7. El análisis recomienda quitar el tope: escrito como motivo no protege al juez, que tiene que rechazar cada anuncio en plazo y dejar constancia; 2 anuncios cualesquiera cierran a un juez para el resto del día, y desde que todos los motivos obligan a rechazar (decisión del autor del 28/12/2026) el juez que tramite el tercero es condenado por aceptarlo; y cuando tramita una tecnología no se aplica a nadie. Decidir. Para no perder la regla de que la multa de la verificación alcanzaba a todas las autoridades del procedimiento, la línea dice ahora que, si se incumple el plazo, la multa se impone también a todos los jueces de la nación. Falta decir cuándo deja de estar en curso un procedimiento que no llega a votación, y si "el resultado del anterior" es solo el de una votación: de las dos cosas depende que un anuncio deba rechazarse. Además: con la lista cerrada de motivos, un anuncio contra una decisión que no sea administrativa no puede rechazarse; decidir si la línea del documento debe pedir "la decisión administrativa". Y "una vez cada 4 meses" no dice si cuenta también los procedimientos de los artículos 59 y 61. -->
+- Plazo máximo de verificación: 14 días desde la presentación, bajo pena de multa, cuyo mínimo no podrá ser inferior al 25% de un salario anual.
 
 - Votación:
 
@@ -1099,12 +1029,10 @@ Una vez convocada, la votación estará abierta a todo ciudadano con derecho a v
 - Efecto:
 
 Si los votos favorables alcanzan el apoyo del censo nacional que corresponda conforme a este artículo, la decisión quedará anulada.
-<!-- TODO (26/12/2026): falta decidir qué pasa con lo que la decisión ya hizo antes de ser anulada, y si quien la tomó puede volver a tomar otra igual al día siguiente; el artículo 59 tampoco lo dice. A diferencia de los artículos 58 y 59, aquí la anulación no lleva sanción para quien tomó la decisión (artículo 57): el autor no la ha pedido. -->
 
 - Periodo de Reflexión:
 
 Contra una misma decisión no podrá haber más de un procedimiento en curso, ni iniciarse uno nuevo hasta transcurridos 4 meses desde el resultado del anterior.
-<!-- TODO (26/12/2026): este artículo no es pétreo ni tiene cláusula de configurabilidad; el artículo 59, del que copia el procedimiento, es pétreo y sus parámetros solo cambian por reforma pétrea. Decidirlo. -->
 
 ---
 
@@ -1113,10 +1041,8 @@ Contra una misma decisión no podrá haber más de un procedimiento en curso, ni
 El pueblo podrá destituir directamente, conforme a este artículo, a cualquier persona que ejerza un cargo público por nombramiento. Ninguna ley, reglamento ni decisión de ningún poder del Estado podrá suprimir ni obstaculizar este derecho.
 
 No podrán ser destituidos por este procedimiento el Presidente, quien ejerza la Presidencia con carácter interino, los representantes del Poder Legislativo, ni los jueces y magistrados.
-<!-- TODO (26/12/2026): el autor dijo "excluyendo los que gestiona específicamente la Constitución, el diputado de distrito, el presidente, etc.", y que a los ministros sí. Se han excluido el Presidente y los representantes, que son electos y tienen sus propios mecanismos (artículos 27, 28, 51 y 53), y además el Presidente interino y los jueces y magistrados, por la independencia del artículo 44 y porque sus decisiones ya se anulan por el artículo 58. Quedan incluidos el Vicepresidente (artículo 38), los ministros (artículo 41), los jefes de rama de las Fuerzas Armadas (artículo 73) y quienes dirijan la entidad monetaria (artículo 65). Confirmar la lista. Falta decidir si "cargo público por nombramiento" alcanza a todo empleado público ó solo a quien dirige un organismo; se ha dejado general, confiando en que el 10% de firmas del censo nacional filtre los casos pequeños. -->
 
 La destitución requerirá el apoyo del 51% del censo nacional, salvo que otro artículo de esta Constitución fije un apoyo distinto para un cargo.
-<!-- TODO (26/12/2026): mismo 51% por defecto que en el artículo 60, también sobre el censo nacional. El único apoyo distinto que hay hoy es el del artículo 65, para quienes dirijan la entidad monetaria. A los jefes de rama de las Fuerzas Armadas el Poder Legislativo solo puede revocarlos con Nivel N4 (artículo 73) y aquí el pueblo puede con el 51%: decidir si se iguala. Falta decidir qué censo vota cuando el cargo es de una parte del territorio. -->
 
 - Iniciativa:
 
@@ -1127,14 +1053,11 @@ Cada procedimiento se referirá a una sola persona y a un solo cargo. Cada ciuda
 La recogida de firmas se regirá por el artículo 17 con los siguientes parámetros.
 
 - Documento exigible a quien anuncia: el que acredite que es ciudadano con derecho a voto, además de la identificación de la persona y del cargo.
-- Motivos de rechazo del anuncio: cuatro, que quien anuncia haya iniciado otro procedimiento en los 4 meses anteriores, que haya otro procedimiento en curso contra la misma persona en el mismo cargo, que no hayan transcurrido 4 meses desde el resultado del anterior, ó que el juez que deba tramitarlo ya haya recibido 2 anuncios ese día.
+- Motivos de rechazo del anuncio: tres, que quien anuncia haya iniciado otro procedimiento en los 4 meses anteriores, que haya otro procedimiento en curso contra la misma persona en el mismo cargo, ó que no hayan transcurrido 4 meses desde el resultado del anterior.
 - Umbral de firmas requeridas para la aceptación: el 10% del censo nacional.
 - Plazo máximo de recogida: 62 días desde el anuncio.
-- Plazo para volver a presentar un anuncio ó unas firmas rechazados: 2 horas.
 - Plazo máximo para registrar el anuncio y la presentación de firmas: 1 día, bajo pena de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año) ni su máximo superior a 730 días (2 años).
-- Plazo máximo de verificación: 14 días desde la presentación, bajo pena de multa, cuyo mínimo no podrá ser inferior al 25% de un salario anual. Si se incumple ese plazo, la misma multa se impondrá también a todos los jueces de la nación.
-<!-- TODO (26/12/2026): la iniciativa, la lista de parámetros, la votación y el periodo de reflexión están copiados del artículo 59, con sus plazos y sus penas, para no remitir a él. Confirmar que son esos. La multa solo tiene escrito el mínimo que no se puede rebajar; decidir si necesita también un máximo (artículo 13). -->
-<!-- TODO (28/12/2026): lista adaptada al artículo 11, igual que la del artículo 59. Han salido "Autoridad competente: cualquier juez" y, solo en ausencia de jueces, la policía por orden de rango: el artículo 11 dice que tramita un juez y que puede acudirse a cualquiera. Las penas ya no dicen a quién alcanzan: lo dice el artículo 11. La línea de motivos es nueva. Escribe como motivos de rechazo los tres límites que el artículo ya tenía en su prosa, que se queda como está, y el tope de anuncios al día, que decía "Una misma autoridad no estará obligada a tramitar más de 2 anuncios por día" y así no cabía en el artículo 11: el tercer anuncio del día ni se aceptaba ni se rechazaba, y eso es su caso 7. El análisis recomienda quitar el tope: escrito como motivo no protege al juez, que tiene que rechazar cada anuncio en plazo y dejar constancia; 2 anuncios cualesquiera cierran a un juez para el resto del día, y desde que todos los motivos obligan a rechazar (decisión del autor del 28/12/2026) el juez que tramite el tercero es condenado por aceptarlo; y cuando tramita una tecnología no se aplica a nadie. Decidir. Para no perder la regla de que la multa de la verificación alcanzaba a todas las autoridades del procedimiento, la línea dice ahora que, si se incumple el plazo, la multa se impone también a todos los jueces de la nación. Falta decir cuándo deja de estar en curso un procedimiento que no llega a votación, y si "el resultado del anterior" es solo el de una votación: de las dos cosas depende que un anuncio deba rechazarse. Además: con la lista cerrada de motivos, un anuncio contra uno de los cargos que este artículo excluye no puede rechazarse; decidir si se añade como motivo. Y "una vez cada 4 meses" no dice si cuenta también los procedimientos de los artículos 59 y 60. -->
+- Plazo máximo de verificación: 14 días desde la presentación, bajo pena de multa, cuyo mínimo no podrá ser inferior al 25% de un salario anual.
 
 - Votación:
 
@@ -1143,12 +1066,10 @@ Una vez convocada, la votación estará abierta a todo ciudadano con derecho a v
 - Efecto:
 
 Si los votos favorables alcanzan el apoyo del censo nacional que corresponda conforme a este artículo, la persona quedará destituida de ese cargo. Quien tenga la facultad de nombrar para ese cargo deberá nombrar a otra persona. La persona destituida no podrá volver a ser nombrada para ese cargo.
-<!-- TODO (26/12/2026): el autor dijo "que lo destituyan y que tengan que poner otro". Se ha añadido que la persona destituida no pueda volver a ser nombrada para ese cargo, para que el nombramiento no se repita al día siguiente, como hace el artículo 73 con los jefes de rama; falta decidir durante cuánto tiempo y si alcanza a otros cargos. Falta decidir también el plazo para nombrar a otra persona y quién ejerce el cargo mientras tanto. -->
 
 - Periodo de Reflexión:
 
 Contra una misma persona en un mismo cargo no podrá haber más de un procedimiento en curso, ni iniciarse uno nuevo hasta transcurridos 4 meses desde el resultado del anterior.
-<!-- TODO (26/12/2026): este artículo no es pétreo ni tiene cláusula de configurabilidad. Decidirlo. Por este artículo se ha añadido una excepción en el artículo 41, que decía que a los ministros los cesa exclusivamente el Presidente. -->
 
 ---
 ---
@@ -1181,10 +1102,8 @@ Cualquier ciudadano tiene derecho a auditar los datos públicos registrados en l
 ### Artículo 64: Entidad Monetaria - Principio y Alcance [AI GENERATED, REVISAR]
 
 Es entidad monetaria toda entidad pública, sea cual sea su nombre ó su forma, que regule la masa monetaria en circulación ó los tipos de interés. Este subtítulo se aplicará siempre que exista una entidad monetaria.
-<!-- TODO (26/12/2026): el autor lo planteó en condicional: "en el caso de que exista una organización que regule y controle la masa monetaria en circulación y los tipos de interés", porque la nación puede no tener soberanía monetaria y porque no tiene por qué ser un banco central. Falta decidir si la Constitución debe decir algo sobre tener ó ceder la moneda propia, por ejemplo al entrar en una unión monetaria. -->
 
 Una entidad monetaria solo podrá crearse, modificarse ó suprimirse por ley. Toda ley que regule ó afecte a una entidad monetaria requerirá, para su aprobación ó derogación, consenso de Nivel N4; durante el Proceso de Arranque, de Nivel N2.
-<!-- TODO (26/12/2026): el autor no ha dicho cómo se crea la entidad ni con qué nivel se aprueban sus leyes; dijo que crear dinero "requiere de un consenso" y que "tiene que pasar por el Legislativo". Se ha supuesto N4, y N2 en el Arranque, con la misma frase que usan los artículos 11 y 14. Motivo: es el mismo nivel del artículo 67, y con un nivel menor el Poder Legislativo podría imponer una decisión a la entidad cambiando la ley de límites en vez de usar el artículo 67. Además, una ley de N4 solo la anula el pueblo con el 75% del censo nacional (artículo 59), que encaja con el "referéndum con fuerte apoyo" que pidió para lo monetario. Confirmar. -->
 
 El Poder Ejecutivo no podrá regular la masa monetaria en circulación ni los tipos de interés, ni dar órdenes ó instrucciones a la entidad monetaria.
 
@@ -1195,10 +1114,8 @@ La entidad monetaria decidirá con libertad dentro de los límites del artículo
 ### Artículo 65: Entidad Monetaria - Dirección y Requisitos [AI GENERATED, REVISAR]
 
 Quienes dirijan la entidad monetaria deberán acreditar conocimiento técnico en materia monetaria. La ley fijará qué conocimiento se exige y cómo se acredita, y la acreditación de cada persona deberá constar en un registro público.
-<!-- TODO (26/12/2026): el autor dijo que esto "es una ciencia, y eso justifica el requerimiento de un conocimiento base y una técnica". No ha dicho qué conocimiento ni quién lo comprueba; se ha dejado a la ley, que por el artículo 64 requiere N4. Para los jueces, el artículo 47 fija titulación y examen. La ley fijará también cuántas personas dirigen la entidad y cuánto dura su mandato: el autor no lo ha dicho y no se ha rellenado. -->
 
 Quienes dirijan la entidad monetaria serán nombrados por el Poder Legislativo mediante consenso de Nivel N3. Solo podrán ser cesados por el Poder Legislativo mediante consenso de Nivel N4, ó destituidos por el pueblo conforme al artículo 61 con el apoyo del 75% del censo nacional.
-<!-- TODO (26/12/2026): el autor no ha dicho quién nombra ni quién cesa; solo que "el Ejecutivo ni pincha ni corta" y que el Legislativo "algo tiene que pinchar y cortar". Se ha supuesto que nombra el Poder Legislativo con N3 y que cesa con N4, más difícil que nombrar para que la entidad tenga la "libertad de operación" que pidió; el N4 es el mismo con el que el Legislativo revoca a un jefe militar (artículo 73). Para la destitución popular se ha puesto el 75% del censo nacional en vez del 51% por defecto, igual que el nivel que necesita el Legislativo. Debe decidir los tres números. -->
 
 El Presidente, el Vicepresidente, los ministros y las personas nombradas por ellos no podrán proponer, nombrar ni cesar a quienes dirijan la entidad monetaria.
 
@@ -1207,26 +1124,20 @@ El Presidente, el Vicepresidente, los ministros y las personas nombradas por ell
 ### Artículo 66: Entidad Monetaria - Límites del Legislativo [AI GENERATED, REVISAR]
 
 El Poder Legislativo deberá fijar por ley el mínimo y el máximo de los tipos de interés, y el mínimo y el máximo de la masa monetaria en circulación. La ley deberá decir cómo se mide la masa monetaria en circulación.
-<!-- TODO (26/12/2026): el autor dijo para los tipos de interés "un mínimo y un máximo", y para la masa monetaria "una cantidad de dinero en circulación emitido que se tenga que pasar por el Parlamento", que es "algo medible y por ende controlable". Se ha escrito mínimo y máximo para las dos, y que la ley diga cómo se mide. Esa ley requiere N4 por el artículo 64. -->
 
 La entidad monetaria no podrá fijar un tipo de interés fuera de esos límites ni llevar la masa monetaria en circulación fuera de ellos. Mientras la ley no los haya fijado, no podrá modificar los tipos de interés ni la masa monetaria en circulación.
-<!-- TODO (26/12/2026): la segunda frase no la ha dicho el autor; se ha añadido para que una entidad sin límites fijados no pueda operar. Confirmar. -->
 
 La entidad monetaria no podrá entregar moneda al Estado, prestarle ni comprar su deuda, salvo para ejecutar una decisión impuesta conforme al artículo 67.
-<!-- TODO (26/12/2026): esta regla no la ha dictado el autor. Se ha deducido de que el Ejecutivo "es un manager del dinero, no un dios del dinero" y de que solo el Legislativo, con consenso alto, puede decidir imprimir: sin ella, el Ejecutivo recibiría dinero recién creado pidiéndoselo prestado a la entidad. Confirmar. Ojo: la deuda del Estado no está regulada en ningún artículo. El autor creía que iba con los presupuestos (artículos 34 y 43), pero ni "deuda" ni "déficit" están escritos: nada dice quién puede endeudar al Estado ni hasta cuánto. -->
 
 Toda decisión de la entidad monetaria sobre los tipos de interés ó sobre la masa monetaria en circulación deberá constar en un registro público, que indicará la cantidad de moneda creada ó retirada y a quién se entrega.
-<!-- TODO (26/12/2026): el registro no lo ha pedido el autor. Se ha añadido porque el pueblo no puede anular una decisión que no conoce (artículo 60), por la transparencia de los artículos 62 y 63, y porque dijo que crear masa monetaria "y distribuirla como te dé la gana" es decidir quién es rico y quién es pobre. Confirmar. -->
 
 ---
 
 ### Artículo 67: Decisión Monetaria del Poder Legislativo [AI GENERATED, REVISAR]
 
 El Poder Legislativo podrá, mediante consenso de Nivel N4, imponer a la entidad monetaria una decisión sobre los tipos de interés ó sobre la masa monetaria en circulación, ó anular una decisión que la entidad monetaria haya adoptado. La decisión impuesta deberá respetar los límites del artículo 66, y la entidad monetaria deberá ejecutarla.
-<!-- TODO (26/12/2026): el autor dijo que el Legislativo "debería ser capaz de sobreescribir su voluntad a la de la entidad, con un porcentaje de consenso alto", por ejemplo imprimir dinero aunque la entidad no quiera. No dijo qué nivel; se ha supuesto N4. Se ha añadido que la decisión impuesta respete los límites del artículo 66: como cambiarlos requiere el mismo N4, quien puede imponer puede también cambiarlos antes, y así nunca se crea moneda fuera de unos límites publicados. Confirmar las dos cosas. -->
 
 La anulación popular de una decisión de la entidad monetaria conforme al artículo 60 requerirá el apoyo del 75% del censo nacional.
-<!-- TODO (26/12/2026): el autor pidió para lo monetario "un referéndum con fuerte apoyo", porque es una cuestión técnica, y después dijo que por defecto las anulaciones populares requieren el 51%. Se ha puesto el 75% del censo nacional: es el porcentaje con el que el pueblo anula una decisión de Nivel N4 del Poder Legislativo (artículo 59), y N4 es lo que necesita el Legislativo para anular una decisión de la entidad. Debe decidir si se queda así ó en el 51% por defecto. -->
 
 ---
 
@@ -1301,7 +1212,6 @@ El Legislativo puede crear nuevas ramas mediante consenso de Nivel N3. Las tres 
 ### Artículo 74: Estados de Excepción - Principio
 
 Los estados de excepción solo pueden declararse, conforme al artículo 75, ante crisis graves que no puedan gestionarse mediante medios ordinarios. Declarar un estado de excepción sin que exista crisis real constituye delito grave, sancionado con pena de prisión. El mínimo y el máximo de esta pena deberán fijarse durante el Proceso de Arranque mediante consenso de Nivel N2, y fuera de él solo podrán modificarse mediante consenso de Nivel N3. Por defecto existen tres tipos de estados de excepción, establecidos en el artículo 75. Todo estado de excepción está sujeto a los seis límites obligatorios establecidos en los artículos del 77 al 82 incluidos. Ninguna crisis, por grave que sea, autoriza la suspensión de estos seis límites.
-<!-- TODO (26/12/2026): artículo sin revisar. El número que había, 10 años de prisión por defecto, ha salido del texto y está apuntado en las anotaciones del artículo 13 de la parte 2. Decidir si esta pena necesita un mínimo que no se pueda rebajar, y si se mantienen sus niveles propios (N2 y N3), más bajos que los del artículo 13. Además, un tipo de estado de excepción lo declara el Legislativo (artículo 75), y desde el 27/12/2026 el artículo 87 alcanza también a las penas que los legisladores comparten con otros cargos públicos: esta pena debe escribir aquí su mínimo y su máximo, y sus niveles N2 y N3 dejan de valer. -->
 
 ---
 
@@ -1372,7 +1282,6 @@ El Poder Ejecutivo puede emitir decretos exclusivamente durante un estado de exc
 ### Artículo 80: Límite 4 - Control Parlamentario
 
 Durante cualquier estado de excepción, el Poder Legislativo funciona con normalidad. El mecanismo de autodestrucción mutua (artículos 51 y 52) queda suspendido durante el estado de excepción. Las elecciones previstas se posponen únicamente en caso de imposibilidad física objetiva conforme al artículo 82. Esta suspensión aplica también al plazo de 45 días para nuevas elecciones presidenciales establecido en el artículo 38 (sucesión presidencial); mientras dure la suspensión, la penalización por usurpación del artículo 38 no es aplicable. El Poder Legislativo determina mediante consenso de Nivel N1 cuándo ha cesado la imposibilidad física objetiva. Una vez determinado, las elecciones se celebran en un plazo máximo de 45 días conforme al artículo 38 y la penalización por usurpación se reactiva.
-<!-- TODO (26/11/2026): (1) este artículo solo cita la usurpación del artículo 38; el 29 la generaliza a toda elección presidencial y también debe citarse. (2) Analizar si el concepto de usurpación merece un artículo propio: está repartido entre el 29, el 38 y este, con muchas referencias cruzadas. (3) Discrepancia rara: el 29 es pétreo y apunta a algo importante de este artículo, que no lo es. A lo mejor este artículo debería ser pétreo, ó a lo mejor la usurpación debe ir en un artículo aparte, que tiene toda la pinta; decidirlo al llegar aquí. -->
 
 ---
 
@@ -1432,7 +1341,6 @@ La finalización no requiere acto positivo adicional: opera automáticamente. Tr
 ---
 
 # TÍTULO IV: REFORMA Y PROTECCIÓN CONSTITUCIONAL
-<!-- TODO: no sé si he escrito cosas para evitar el expandir, añadir, el numero de articulos. Es peligroso ya que podrian ser contradictorios con existentes y demás, pensar si deberia añadir la capacidad de añadir articulos, ó simplemente negarla. -->
 ### Artículo 85: Cláusulas Pétreas - Núcleo Intangible
 
 Los siguientes principios constitucionales son cláusulas pétreas: no pueden ser eliminados mediante el procedimiento de reforma ordinaria establecido en los artículos 87 y 88. Solo pueden modificarse mediante el procedimiento especial establecido en el artículo 86:
@@ -1470,7 +1378,6 @@ La reforma de cualquiera de las cláusulas pétreas establecidas en el artículo
 
 1. Vía legislativa: Aprobación por consenso de Nivel N6 del Poder Legislativo.
 2. Vía popular: Iniciativa de Nivel N1 de los ciudadanos con derecho a voto.
-<!-- TODO (28/12/2026): esta vía popular no remite al artículo 17 ni tiene tramitación escrita. Conviene decidirla junto con la iniciativa popular del artículo 88. -->
 
 Doble votación:
 
@@ -1485,8 +1392,6 @@ Si la segunda votación no alcanza las mayorías requeridas, la propuesta de ref
 La reforma entra en vigor transcurridos 3 meses desde la segunda votación.
 
 Periodo de espera:
-<!-- ISSUE 2: Si al final se aprueba, el cooldown no deberia ser 21 años, pues una mala decision deberia ser cambiable en 2 años. No 21. El 21 es para castigar a quien comienza un cambio sin tener consenso social. Quizá, reducirlo, 21 años quiza es demasiado, pensar. -->
-<!-- ISSUE 1: El cooldown se deberia activar por via, no general, pq sino el legislativo falla a proposito y deja al pueblo sin poder empezarlo. -->
 Una vez completado el procedimiento de reforma de una cláusula pétrea, independientemente de si la reforma es aprobada o rechazada, esa misma cláusula no puede someterse a nuevo procedimiento de reforma hasta transcurridos 21 años desde la última votación del procedimiento.
 
 Parámetros configurables de las cláusulas pétreas:
@@ -1509,14 +1414,12 @@ Toda parte de esta Constitución, salvo las cláusulas pétreas establecidas en 
 Cuando un artículo contiene parámetros con un nivel de protección específico, cualquier reforma de ese artículo, sea de una parte ó de su conjunto, requiere un consenso igual ó superior al mayor nivel de protección de los parámetros que contiene, y nunca inferior al establecido en este artículo. Como única excepción, un parámetro cuyo nivel de protección sea inferior a ese máximo puede modificarse, él solo, con su propio nivel.
 
 Las penas que esta Constitución impone a los miembros del Poder Legislativo, solos ó junto con otros cargos públicos, solo pueden modificarse ó eliminarse conforme al artículo 86. Su mínimo y su máximo son los escritos en el artículo que las establece.
-<!-- TODO: osea, las sanciones pueden alterarse dentro del rango permitido, pero nunca quitarse sino es por el proceso del 85 -->
 
 La reforma ordinaria entra en vigor transcurridos 3 meses desde la aprobación.
 
 Ninguna reforma ordinaria deberá contravenir una cláusula pétrea. Cualquier ciudadano puede impugnarla ante los tribunales por ese motivo, y se juzga como una ley conforme al artículo 55. Estos procedimientos deben tramitarse con prioridad absoluta sobre cualquier otro.
 
 La reforma declarada contraria a una cláusula pétrea es nula y queda eliminada de esta Constitución, y el texto anterior a ella recupera su vigencia. Los legisladores que votaron a favor de ella serán sancionados conforme a los artículos 56 y 57. Si se declara nula después de haber entrado en vigor, toda ley y todo acto aprobados a su amparo son nulos también y quedan eliminados del ordenamiento jurídico.
-<!-- TODO (26/11/2026): al revisar los artículos 55 a 57, decidir si es adecuado referenciarlos aquí, y cuadrar quién puede impugnar y recurrir (aquí cualquier ciudadano; en el 55, ciudadano con derecho a voto). -->
 
 Añadir un artículo a esta Constitución solo puede hacerse mediante el procedimiento del artículo 86.
 
@@ -1528,7 +1431,6 @@ La iniciativa para proponer reformas ordinarias conforme al artículo 87 puede p
 
 1. Iniciativa legislativa: El 33% de los miembros del Poder Legislativo.
 2. Iniciativa popular: El 10% del censo nacional mediante solicitud en un sistema público auditable.
-<!-- TODO (28/12/2026): este artículo NO se ha adaptado a los artículos 11 y 17. La iniciativa popular del punto 2 no remite al artículo 17 y no fija nada de lo que los artículos 11 y 17 piden al artículo que regula la iniciativa. No se ha adaptado porque antes hay que decidir: (1) si esa solicitud del 10% del censo nacional es una recogida de firmas del artículo 17; (2) quién puede anunciarla y con qué límites; (3) qué votación queda convocada cuando se alcanza el 10% y en qué plazo debe celebrarse: el artículo 87 tiene 2 vías de aprobación y ninguna fecha para la votación; (4) el plazo de recogida, que hoy no existe, y los plazos y las penas de registro y de verificación. Hay un boceto con la lista del artículo 17 y esos huecos marcados; no se ha aplicado. -->
 
 Ambas vías de iniciativa requieren la aprobación final conforme a las mayorías establecidas en el artículo 87.
 
@@ -1551,9 +1453,6 @@ Un procedimiento de secesión comienza con su declaración formal conforme al ar
 
 La ley podrá establecer requisitos y condiciones para el procedimiento de secesión. Podrán ser exigentes, pero deben poder cumplirse dentro de los plazos de este artículo y no pueden impedir ni retrasar la declaración formal ni la votación. Bajo ninguna circunstancia puede establecerse un número mínimo ni máximo de personas, ni de población del territorio, para iniciar ó aprobar una secesión.
 
-<!-- TODO: añadir en arg2. no se han añadido limites de poblacion por territprio que se quiera independizar pq se espera que esos límites aparezcan de forma natural, es deicr, un procedimiento de secesion de 100 perosnas en un territorio de 1 millon no podrá funcionar pq 100 perosnas no pueden hacer un ejercito, pq no son autosuficientes seguiramente etc etc. Se espera que estos limites reales definan el limite, ahora, si que habria que añdir en elarituclado que no se podrá añadir bajo ninguna circunstanci un límite de perosnas en el grupo ni minimo ni maximo requerido para independizarse. Por si acaso y por se coherentes, pues es un limite muy vraible y arbitrariamente definible, asi que es perfecto para el abuso, asi que nada, que surga de manrera natural. -->
-<!-- ARG PARTE 2, notas del autor del 29/10 y 7/11: el año entre vueltas, si en la primera hay menos del 75%, da tiempo para convencer a los demás y, si hay más, un último tiempo para reflexionar si de verdad se desea; por eso la primera vuelta no tiene umbral. Cuatro generaciones porque normalmente no ves a los hijos de tus nietos; entre 3 y 5 solo en la argumentación. Espera proporcional porque resetear del todo con una voluntad clara y sostenida es injusto. Proceso de libertad política colectiva al estilo de Trevijano. La delimitación se fija al inicio y votan los que puedan votar en ese territorio. -->
-
 ---
 
 ### Artículo 90: Iniciativa y Declaración Formal de Secesión
@@ -1566,15 +1465,10 @@ La declaración formal queda hecha cuando se certifican las firmas que la apoyan
 - Motivos de rechazo del anuncio: uno, que el territorio a independizarse se solape con el de un procedimiento de secesión en curso.
 - Umbral de firmas requeridas para la aceptación: el 10% del censo del territorio a independizarse.
 - Plazo máximo de recogida: 1 año desde el anuncio.
-- Plazo para volver a presentar un anuncio ó unas firmas rechazados: 2 horas.
 - Plazo máximo para registrar el anuncio y la presentación de firmas: 1 día, bajo pena de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año) ni su máximo superior a 730 días (2 años).
-- Plazo máximo de verificación: 3 meses desde la presentación, bajo pena de multa, cuyo mínimo no podrá ser inferior al 25% de un salario anual. Si se incumple ese plazo, la misma multa se impondrá también a todos los jueces con sede en el territorio a independizarse.
-<!-- TODO (26/12/2026): la multa de este artículo solo tiene escrito el mínimo que no se puede rebajar; decidir si necesita también un máximo que no se pueda superar (artículo 13). -->
-<!-- TODO (28/12/2026): lista adaptada al artículo 11. Ha salido "Autoridad competente: cualquier juez con sede en el territorio a independizarse" y, solo en ausencia de todos ellos, la policía con sede en él por orden de rango: el artículo 11 dice que tramita un juez y que puede acudirse a cualquiera, tenga ó no su sede en el territorio. Las penas ya no dicen a quién alcanzan: lo dice el artículo 11. La línea de motivos es nueva. Escribe como motivo de rechazo el límite que el artículo ya tenía en su última frase, que se queda como está. Para no perder la regla de que la multa de la verificación alcanzaba a todas las autoridades del procedimiento, que eran los jueces con sede en el territorio, la línea dice ahora que, si se incumple el plazo, la multa se impone también a todos ellos. El análisis recomienda no conservarla en este artículo: quien anuncia dibuja el territorio y elige así qué jueces tienen su sede en él, un territorio puede no tener ninguno, y ahora las firmas pueden presentarse ante un juez de fuera del territorio, que es quien tramita la verificación (artículo 17). Decidir. Falta decidir también: (1) si la policía deja de ser autoridad de reserva; (2) si basta la multa para quien certifica un resultado falso, que por el artículo 17 lleva la pena de la verificación. -->
-<!-- TODO (28/12/2026): falta decir con qué fecha se mira el censo del territorio a independizarse para calcular el 10%, quién lo cuenta y cuándo debe constar su número en un registro público. Este artículo solo define ese censo "en cada votación". El artículo 17 obliga a rechazar una presentación con más firmas que una vez y media el umbral, y el artículo 11 castiga tanto aceptarla como rechazarla por error. Sin ese número, ni quien recoge las firmas ni quien las tramita pueden saber cuántas son. -->
+- Plazo máximo de verificación: 3 meses desde la presentación, bajo pena de multa, cuyo mínimo no podrá ser inferior al 25% de un salario anual.
 
 Mientras un procedimiento de secesión esté en curso, no puede iniciarse otro sobre un territorio que se solape con el suyo.
-<!-- TODO (28/12/2026): este límite está escrito también en la lista, como motivo de rechazo del anuncio. Falta decidir qué pasa cuando hay a la vez dos recogidas de firmas sobre territorios que se solapan, anunciadas antes de que ninguna se certifique. El texto no dice cuál de sus frases manda: por el segundo párrafo y por el artículo 17, las dos quedarían certificadas y sus declaraciones formales hechas; por esta frase, la segunda no puede iniciarse. La presentación de la segunda no puede rechazarse por el solape, porque el artículo 17 solo da tres motivos para rechazar una presentación, y cuál se certifica primero depende de quién verifica antes. Ojo, señalado por el análisis del 28/12/2026: el umbral del 10% se trunca conforme al artículo 2 y la delimitación no tiene ninguna regla de forma, así que un territorio con mucha superficie y menos de 10 personas en su censo no necesita ninguna firma, y su procedimiento, mientras dure, impide cualquier otro que se solape con él; si es el primero, dura al menos 84 años. -->
 
 ---
 
@@ -1603,21 +1497,12 @@ Aprobada la secesión, se abre en el territorio a independizarse un proceso de l
 Un territorio exterior a la nación solo podrá incorporarse a ella mediante un procedimiento de unión integrante.
 
 Un procedimiento de unión integrante comienza con su declaración formal, que deberá hacerse en la nación. Podrá hacerla cualquier ciudadano con derecho a voto que, en la fecha de la declaración formal, no esté inhabilitado conforme al artículo 12.
-<!-- TODO (26/12/2026): "sufragio activo y pasivo" se ha escrito como derecho a voto y no estar inhabilitado conforme al artículo 12, sin la edad máxima del artículo 9, porque el motivo del autor es la corrupción. Confirmar. -->
-<!-- TODO (26/12/2026): no se piden firmas en la nación para iniciar el procedimiento, porque el autor no las ha pedido. Debe decidir si hacen falta, como en la unión desintegrante (10% del censo nacional, artículo 97). -->
-<!-- TODO (28/12/2026): con el artículo 11, presentar la declaración formal, que se acepte y que conste en un registro público son momentos distintos, con un plazo entre el primero y el último. Falta decir en cuál queda hecha. De esa fecha dependen la condición de este párrafo ("en la fecha de la declaración formal") y los mandatos del artículo 95 ("Tras la declaración formal"). En los artículos 90 y 97 queda hecha cuando se certifican las firmas. -->
 
 Si el territorio es un Estado, el jefe de ese Estado, ó quien tenga en él la autoridad para decidir la unión, deberá hacer la declaración formal junto con el ciudadano. Si el territorio pertenece a un Estado, la unión requerirá el consentimiento de ese Estado, y el jefe de ese Estado, ó quien tenga en él la autoridad para consentirla, deberá hacer la declaración formal junto con el ciudadano. Si el territorio no pertenece a ningún Estado, la declaración formal la hará solo el ciudadano.
-<!-- TODO (26/12/2026): se conserva del texto anterior que pueda unirse un territorio que no pertenece a ningún Estado. En ese caso no hay autoridad extranjera y la declaración formal la hace solo el ciudadano. Confirmar. -->
-<!-- TODO (26/12/2026): se ha supuesto que el Estado al que pertenece el territorio consiente cuando su autoridad hace la declaración formal. Falta decidir si hace falta algo más para dar el consentimiento, si ese Estado puede retirarlo durante el procedimiento y con qué consecuencia, y quién comprueba en la nación quién tiene la autoridad en el otro Estado. -->
-<!-- TODO (28/12/2026): por el artículo 11, la declaración formal la tramita un juez, cualquiera, ó una tecnología, y para realizarla solo podrá exigirse lo que este artículo diga expresamente. Este artículo no dice qué podrá exigirse a la autoridad del otro Estado para acreditar que lo es. Además, el motivo de rechazo escrito más abajo ("que no la haga junto con el ciudadano quien este artículo exige") deja en manos de quien tramita comprobar quién tiene esa autoridad y si el territorio es un Estado, pertenece a uno ó a ninguno, y eso el autor no lo ha decidido (TODO anterior). Confirmar ó cambiar. -->
 
 La declaración formal deberá fijar la delimitación geográfica del territorio, que no podrá modificarse durante el procedimiento, y deberá constar en un registro público.
-<!-- TODO (28/12/2026): el TODO del 26/12/2026 que había aquí preguntaba ante quién se hace la declaración formal y quién lleva el registro. Lo primero lo dice ya el artículo 11: ante un juez, cualquiera, ó mediante una tecnología. Lo segundo no lo dice con esas palabras: confirmar que queda al método que fije la ley. -->
 
 Lo único que podrá y deberá exigirse al ciudadano es un documento de identidad oficial que permita verificar que es ciudadano con derecho a voto y que no está inhabilitado conforme al artículo 12, además de la delimitación geográfica del territorio. La declaración formal solo podrá y deberá rechazarse por siete motivos: que el documento sea inválido ó incompleto, que el ciudadano no tenga derecho a voto ó esté inhabilitado conforme al artículo 12, que no se haga en la nación, que el territorio no sea exterior a la nación, que no la haga junto con el ciudadano quien este artículo exige, que no fije la delimitación geográfica del territorio, ó que un procedimiento sobre el mismo territorio haya quedado fallido y no hayan transcurrido los 21 años del artículo 95.
-<!-- TODO (28/12/2026): párrafo nuevo, para adaptar este artículo al artículo 11. Los siete motivos son el documento de la frase anterior y los límites que este artículo y el artículo 95 ya tenían. Dos necesitan confirmación: el del territorio que no es exterior sale de la primera frase, que no estaba escrita como límite; y "que no se haga en la nación" repite el segundo párrafo, que no dice si obliga a estar físicamente en la nación ó si basta con hacerla ante el Estado de la nación por el método que fije la ley. La lista cambiará si el autor pide firmas ó añade otro límite. -->
-<!-- TODO (28/12/2026): faltan tres datos que el artículo 11 deja a este artículo y que el autor no ha dicho: el tiempo que debe pasar antes de volver a presentar una declaración formal rechazada, el plazo máximo para tramitarla y la pena, con su naturaleza (artículo 13). Como referencia, los artículos 26 y 31 fijan 2 horas, 1 día y pena de prisión, y los artículos 90 y 97 lo mismo para el anuncio de sus firmas. -->
 
 Bajo ninguna circunstancia podrá establecerse un número mínimo ni máximo de personas, ni de población del territorio, para iniciar ó aprobar una unión integrante.
 
@@ -1626,20 +1511,14 @@ Bajo ninguna circunstancia podrá establecerse un número mínimo ni máximo de 
 ### Artículo 95: Votación y Resolución de la Unión Integrante
 
 Tras la declaración formal, en cada uno de 4 mandatos consecutivos del Poder Legislativo deberán celebrarse una votación nacional y una votación del territorio, ambas a la mitad del mandato.
-<!-- TODO (26/12/2026): se ha usado el mandato del Poder Legislativo, de 4 años (artículo 33). El autor dijo "a mitad de legislatura del presidente", y el mandato del Presidente es de 5 años (artículo 36). Debe decidir cuál de los dos. -->
-<!-- TODO (26/12/2026): falta decidir, y no se ha rellenado: (1) cuál es el primero de los 4 mandatos, el que está en curso cuando se hace la declaración formal ó el siguiente; (2) la fecha exacta de "la mitad del mandato"; (3) si las votaciones del territorio deben ser el mismo día que las nacionales: el autor dijo "preferiblemente sincronizadas" y aquí solo se exige que ambas sean a la mitad del mandato. -->
 
 En la votación nacional podrán votar todos los ciudadanos con derecho a voto. En la votación del territorio podrán votar todos los residentes del territorio que hayan alcanzado la edad de voto del artículo 9. En ambas se votará si el territorio se une a la nación ó no.
 
 Una votación nacional alcanza su umbral si la unión obtiene en ella consenso de Nivel N3 del censo nacional. Una votación del territorio alcanza su umbral si la unión obtiene en ella consenso de Nivel N3, calculado sobre el total de los residentes del territorio que hayan alcanzado la edad de voto del artículo 9.
-<!-- TODO (26/12/2026): se ha supuesto que el N3 se calcula sobre el censo y no sobre los votos válidos: el censo nacional en la nación y, en el territorio, todos sus residentes con edad de voto. El texto anterior ya calculaba sobre el censo. Confirmar. Falta decidir también quién cuenta como residente del territorio: el criterio de residencia del artículo 23 está escrito para los distritos. -->
 
 Todas las votaciones de este artículo deberán cumplir las propiedades del artículo 10. Ninguna decisión de un Estado ni de sus autoridades, sea cual sea su forma de gobierno, podrá sustituir a una votación del territorio.
-<!-- TODO (26/12/2026): se exige que las votaciones del territorio cumplan las propiedades del artículo 10. Falta decidir quién las organiza y cómo las verifica la nación cuando el otro Estado no es una democracia. -->
 
 La unión integrante quedará aprobada cuando las 4 votaciones nacionales y las 4 votaciones del territorio hayan alcanzado su umbral. Si una sola de ellas no lo alcanza, el procedimiento quedará fallido y no podrá iniciarse otro sobre el mismo territorio hasta transcurridos 21 años.
-<!-- TODO (26/12/2026): se ha supuesto que las 8 votaciones deben alcanzar su umbral, y que una sola que no lo alcance deja el procedimiento fallido. Confirmar. Falta decidir también qué pasa si una votación no llega a celebrarse. -->
-<!-- TODO (26/12/2026): se conserva la regla del texto anterior: tras un procedimiento fallido, 21 años sin poder iniciar otro sobre el mismo territorio. Confirmar. Ni el texto anterior ni este dicen desde cuándo se cuentan los 21 años, y "el mismo territorio" no cubre un territorio que se solape con él (el artículo 90 sí habla de solape). -->
 
 ---
 
@@ -1658,24 +1537,17 @@ La nación solo podrá integrarse en un Estado que ya existe, ó fundirse con ot
 Un procedimiento de unión desintegrante comienza con su declaración formal. Podrá hacerla cualquier ciudadano con derecho a voto que no esté inhabilitado conforme al artículo 12. La declaración formal deberá identificar el Estado ó los Estados de la unión y decir si la nación pretende integrarse en un Estado que ya existe ó fundirse con otros Estados en un Estado nuevo.
 
 Si la nación pretende integrarse en un Estado que ya existe, el jefe de ese Estado, ó quien tenga en él la autoridad para decidir la unión, deberá hacer la declaración formal junto con el ciudadano, y la unión deberá cumplir las normas que ese Estado tenga para que otro Estado se una a él.
-<!-- TODO (26/12/2026): falta decidir en qué momento y cómo debe constar el visto bueno de la autoridad del otro Estado: al anunciar la recogida de firmas ó antes de que se certifiquen. El artículo 17 solo deja exigir al anunciar lo que este artículo pida expresamente, y aquí no se ha pedido. Falta decidir también quién comprueba en la nación quién tiene la autoridad en el otro Estado y que la unión cumple las normas de ese Estado. El autor no lo ha dicho y no se ha rellenado. -->
-<!-- TODO (28/12/2026): el artículo 11 cuenta esta declaración formal entre sus trámites. Por él, a la autoridad del otro Estado solo podrá exigírsele lo que este artículo diga expresamente, y nada podrá rechazarse por un motivo que este artículo no diga. Hoy este artículo no dice qué podrá exigírsele para acreditar que lo es, ni que sea motivo de rechazo que falte su parte, y el párrafo siguiente da la declaración formal por hecha cuando se certifican las firmas. Así que hoy nadie puede comprobar esa autoridad: quien pida una acreditación exige algo que este artículo no permite (caso 2 del artículo 11), y quien rechace por su falta rechaza por un motivo no permitido (caso 5). Cuando el autor decida el TODO anterior, falta escribir aquí qué se le exige, por qué motivos se rechaza, el tiempo para volver a presentarla, el plazo para tramitarla y la pena. Si su parte se exige al anunciar la recogida de firmas, esas cosas ya las da la lista; pero el artículo 17 deja exigir a quien presenta las firmas la misma documentación que a quien anuncia, así que podría exigirse dos veces. Si se escribe como requisito sin decir quién lo comprueba, lo comprobará quien tramite: el juez que elija quien lo presenta, cualquiera de la nación, que responderá con pena si se equivoca. Ojo: el requisito solo existe si el ciudadano declara que la nación pretende integrarse en un Estado que ya existe; si declara que pretende fundirse con ese mismo Estado, no se pide. Lo que se decida debe ser igual en el artículo 94. -->
 
 La declaración formal requerirá las firmas del 10% del censo nacional y quedará hecha cuando se certifiquen. La recogida de firmas se regirá por el artículo 17 con los siguientes parámetros.
 
 - Documento exigible a quien anuncia: el que acredite que es ciudadano con derecho a voto y que no está inhabilitado conforme al artículo 12, además del contenido de la declaración formal.
-- Motivos de rechazo del anuncio: uno, que el juez que deba tramitarlo ya haya recibido 2 anuncios ese día.
+- Motivos de rechazo del anuncio: solo el que fija el artículo 17.
 - Umbral de firmas requeridas para la aceptación: el 10% del censo nacional.
 - Plazo máximo de recogida: 1 año desde el anuncio.
-- Plazo para volver a presentar un anuncio ó unas firmas rechazados: 2 horas.
 - Plazo máximo para registrar el anuncio y la presentación de firmas: 1 día, bajo pena de prisión, cuyo mínimo no podrá ser inferior a 365 días (1 año) ni su máximo superior a 730 días (2 años).
-- Plazo máximo de verificación: 14 días desde la presentación, bajo pena de multa, cuyo mínimo no podrá ser inferior al 25% de un salario anual. Si se incumple ese plazo, la misma multa se impondrá también a todos los jueces de la nación.
-<!-- TODO (26/12/2026): el texto anterior remitía a "los parámetros del artículo 59" con 1 año de recogida. Se ha copiado aquí la lista del artículo 59, con ese plazo y con sus penas. Al documento exigible se le ha añadido lo que pide este artículo: no estar inhabilitado y el contenido de la declaración formal. Confirmar que son esos parámetros: la verificación queda en 14 días, como en el artículo 59, y en la secesión (artículo 90) son 3 meses. Se ha copiado también del artículo 90 que la declaración formal queda hecha cuando se certifican las firmas. -->
-<!-- TODO (26/12/2026): la multa de este artículo solo tiene escrito el mínimo que no se puede rebajar; decidir si necesita también un máximo que no se pueda superar (artículo 13). -->
-<!-- TODO (28/12/2026): lista adaptada al artículo 11, igual que la del artículo 59, de la que se copió. Han salido "Autoridad competente: cualquier juez" y, solo en ausencia de jueces, la policía por orden de rango: el artículo 11 dice que tramita un juez y que puede acudirse a cualquiera. Las penas ya no dicen a quién alcanzan: lo dice el artículo 11. La línea de motivos es nueva. Este artículo no tiene hoy ningún límite propio para anunciar; su único motivo es el tope de anuncios al día, que decía "Una misma autoridad no estará obligada a tramitar más de 2 anuncios por día" y así no cabía en el artículo 11: el tercer anuncio del día ni se aceptaba ni se rechazaba, y eso es su caso 7. El análisis recomienda quitar el tope: escrito como motivo no protege al juez, que tiene que rechazar cada anuncio en plazo y dejar constancia; 2 anuncios cualesquiera cierran a un juez para el resto del día, y desde que todos los motivos obligan a rechazar (decisión del autor del 28/12/2026) el juez que tramite el tercero es condenado por aceptarlo; y cuando tramita una tecnología no se aplica a nadie. Decidir. Para no perder la regla de que la multa de la verificación alcanzaba a todas las autoridades del procedimiento, la línea dice ahora que, si se incumple el plazo, la multa se impone también a todos los jueces de la nación. Falta decidir si la policía deja de ser autoridad de reserva. La lista cambiará si el autor decide que no puede haber 2 procedimientos en curso a la vez (TODO del artículo 98). -->
+- Plazo máximo de verificación: 14 días desde la presentación, bajo pena de multa, cuyo mínimo no podrá ser inferior al 25% de un salario anual.
 
 Las condiciones de la unión deberán acordarse con el otro Estado ó Estados y publicarse íntegramente antes de la primera vuelta de la votación. Ninguna condición podrá mantenerse secreta.
-<!-- TODO (26/12/2026): ni el texto anterior ni este dicen quién acuerda las condiciones de la unión en nombre de la nación, ni si pueden cambiarse después de publicadas. El autor no lo ha dicho y no se ha rellenado. -->
 
 ---
 
@@ -1688,14 +1560,10 @@ La duración mínima será de 42 años solo si las condiciones de la unión, aco
 1. Que la nación podrá separarse del Estado resultante por decisión propia, mediante un procedimiento que dure como máximo 14 años.
 2. Que la nación conservará, durante al menos 14 años, el mando de sus Fuerzas Armadas y el mantenimiento de sus infraestructuras.
 3. Si la nación pretende fundirse con otros Estados en un Estado nuevo, que las instituciones de ese Estado se definirán mediante un proceso de libertad política colectiva de al menos 2 años, en el que los ciudadanos de la nación podrán hacer propuestas y votarlas.
-<!-- TODO (26/12/2026): falta decidir quién comprueba que las condiciones de la unión garantizan lo que pide esta lista, y en qué momento. El autor no lo ha dicho y no se ha rellenado. -->
-<!-- TODO (26/12/2026): el autor dijo que la nación conservaría el mando militar y el mantenimiento de sus infraestructuras "durante mínimo ese tiempo". Se ha entendido "durante al menos 14 años", el mismo plazo de la condición 1. Confirmar, y confirmar que son 14 años (dos tercios de una generación de 21) y no 21. Falta decidir también desde cuándo se cuentan: si la nación inicia su salida más tarde, el procedimiento de la condición 1 puede acabar cuando ya no conserva ese mando. -->
-<!-- TODO (26/12/2026): el artículo 93 regula el proceso de libertad política colectiva para la secesión, con un gobierno provisional. Aquí solo es una condición de la duración reducida y no se ha copiado el gobierno provisional. Decidir si hace falta decir algo más, por ejemplo cómo se vota en ese proceso. -->
 
 Ninguna condición de la unión podrá reducir la duración mínima por debajo de 42 años.
 
 Alcanzada la duración mínima, la nación dispondrá de 21 años para celebrar la votación.
-<!-- TODO (26/12/2026): la secesión deja a la ley fijar requisitos y condiciones para el procedimiento (artículo 89). El autor no ha dicho si aquí también, y no se ha puesto. Tampoco se dice, ni aquí ni en la secesión, quién convoca las 2 vueltas ni quién fija su fecha dentro de los 21 años. -->
 
 La unión desintegrante deberá aprobarse mediante una votación a doble vuelta en la que podrán votar todos los ciudadanos con derecho a voto. La primera vuelta no tendrá umbral y su resultado deberá hacerse público. Entre la primera vuelta y la segunda deberá transcurrir un periodo de reflexión de 1 año. Ambas vueltas deberán cumplir las propiedades del artículo 10.
 
@@ -1706,7 +1574,6 @@ La unión desintegrante quedará aprobada en la segunda vuelta, con independenci
 El procedimiento quedará fallido si la unión no queda aprobada en la segunda vuelta, ó si transcurren los 21 años posteriores a la duración mínima sin que haya sido aprobada.
 
 Un procedimiento fallido no impedirá iniciar uno nuevo al día siguiente. La duración mínima del nuevo procedimiento será el producto de la que le corresponda conforme a este artículo, 84 años ó 42 años, por la fracción del censo nacional que no votó a favor en la última vuelta celebrada del procedimiento anterior. Si en el procedimiento anterior no se celebró ninguna vuelta, la duración mínima del nuevo será la que le corresponda conforme a este artículo.
-<!-- TODO (26/12/2026): regla copiada de la secesión (artículo 92). Confirmar. Se ha supuesto que la duración que se multiplica es la que corresponde al nuevo procedimiento por sus propias condiciones (84 ó 42 años), no la del procedimiento fallido. Con esta regla un procedimiento nuevo puede durar menos de 42 años, y el autor dijo que la duración reducida nunca bajaría de 2 generaciones: decidir si 42 años es también el mínimo tras un fallo. Falta decidir también si la regla vale cuando el nuevo procedimiento es con otros Estados, y si puede haber 2 procedimientos en curso a la vez. -->
 
 ---
 
@@ -1730,7 +1597,6 @@ El Proceso de Transición comienza inmediatamente tras la aprobación de esta Co
 El régimen anterior publica el resultado del algoritmo de delimitación del artículo 20, junto con todos los datos utilizados para su ejecución, de manera que cualquier ciudadano pueda verificar el resultado, en un plazo máximo de 3 semanas desde la aprobación de esta Constitución. La primera distribución de distritos debe establecerse durante el Proceso de Transición, y la primera actualización periódica del artículo 21 debe realizarse 21 años después de la entrada en vigor de esta Constitución. Tras la publicación y formación de distritos, se convocan elecciones en el siguiente orden, cada una en un mes distinto y consecutivo: primero, elecciones al Poder Legislativo conforme al artículo 24; segundo, elecciones al Poder Ejecutivo conforme al artículo 29.
 
 Mientras la ley no haya fijado el método de un trámite, este se hará ante cualquier juez.
-<!-- TODO (28/12/2026): durante la Transición no hay ley que diga dónde ni en qué horario atiende el juez; el artículo 11 solo da las horas mínimas. Propuesta de los análisis: "…ante cualquier juez, en su lugar de trabajo y dentro de su horario de atención." Decidir. -->
 
 Si durante el Proceso de Transición se declara un estado de excepción conforme al artículo 74, el régimen anterior asume el control hasta el cese del estado de excepción, siempre bajo los principios de esta Constitución. Tras el cese, el Proceso de Transición se reanuda desde el punto en que fue interrumpido. Esta regla se aplica recursivamente: si se declara un nuevo estado de excepción durante el Proceso de Transición reanudado, se aplica el mismo mecanismo.
 
